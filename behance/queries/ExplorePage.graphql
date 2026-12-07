@@ -1,0 +1,24 @@
+
+    query ExplorePage {
+  galleries {
+    ...ExploreCategoryCarousel_Gallery
+  }
+}
+    fragment ExploreCategoryCarousel_Gallery on Gallery {
+  uniqueSlug
+  label
+  description
+  backgroundImage {
+    size_202 {
+      url
+    }
+  }
+  subcategories {
+    ...ExploreCategoryCarousel_Subcategory
+  }
+}
+fragment ExploreCategoryCarousel_Subcategory on Subcategory {
+  uniqueSlug
+  label
+  description
+}

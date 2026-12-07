@@ -1,0 +1,91 @@
+query GetMoreComments($projectId: ProjectId, $projectOid: ProjectOID, $endCursor: String) {
+          project(id: $projectId, oid: $projectOid) {
+            comments(first: 10, after: $endCursor) {
+              ...projectCommentFields
+            }
+          }
+        }
+
+fragment projectCommentFields on ProjectCommentConnection {
+    edges {
+      cursor
+      node {
+        comment
+        id
+        permissions {
+          canFlag
+          canRemove
+        }
+        postedOn
+        user {
+          firstName
+          lastName
+          username
+          url
+          id
+          displayName
+          isMentionInCommentsAllowed
+          creatorPro {
+            isActive
+            initialSubscriptionDate
+          }
+          recruiterPro {
+            isActive
+          }
+          images {
+            size_50 {
+              url
+            }
+            size_100 {
+              url
+            }
+            size_115 {
+              url
+            }
+          }
+        }
+      }
+    }
+    nodes {
+      comment
+      id
+      permissions {
+        canFlag
+        canRemove
+      }
+      postedOn
+      user {
+        firstName
+        lastName
+        username
+        url
+        id
+        displayName
+        isMentionInCommentsAllowed
+        creatorPro {
+          isActive
+          initialSubscriptionDate
+        }
+        recruiterPro {
+          isActive
+        }
+        images {
+          size_50 {
+            url
+          }
+          size_100 {
+            url
+          }
+          size_115 {
+            url
+          }
+        }
+      }
+    }
+    pageInfo {
+      endCursor
+      hasNextPage
+      hasPreviousPage
+      startCursor
+    }
+  }

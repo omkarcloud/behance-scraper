@@ -1,0 +1,137 @@
+{
+ "data": {
+  "job": {
+   "allowedApplyPlace": "BEHANCE",
+   "publicApplicantCount": 0,
+   "appliedOn": null,
+   "applicationUrl": "https://www.behance.net/joblist/apply/373581",
+   "archivedOn": 0,
+   "categories": null,
+   "company": {
+    "name": "Omnilojo",
+    "imageSizes": {
+     "size_180": {
+      "url": "https://mir-s3-cdn-cf.behance.net/c588bf419e4adb9f8299cdf1cf37570b/00ee757b-6c37-49aa-846f-a25d9359977f_acc_180x180.jpg?h=ec64b602b793998c1b70c2be1fab22de"
+     },
+     "size_max": {
+      "url": "https://mir-s3-cdn-cf.behance.net/c588bf419e4adb9f8299cdf1cf37570b/00ee757b-6c37-49aa-846f-a25d9359977f_acc_230x230.jpg?h=cb413ad5cf6b5bd9d85692e7c16f30af"
+     }
+    },
+    "url": "https://omnilojo.com/"
+   },
+   "companyType": "COMPANY",
+   "creativeFields": [
+    {
+     "name": "3D Motion",
+     "id": "149"
+    },
+    {
+     "name": "Animation",
+     "id": "3"
+    },
+    {
+     "name": "Game Design",
+     "id": "41"
+    }
+   ],
+   "creator": {
+    "creatorPro": {
+     "isActive": false,
+     "initialSubscriptionDate": null
+    },
+    "id": 2067883993,
+    "displayName": "dan liu",
+    "hasDefaultImage": false,
+    "isVerifiedRecruiterOrganization": true,
+    "recruiterPro": {
+     "isActive": true
+    },
+    "url": "https://www.behance.net/dandan49",
+    "username": "dandan49",
+    "images": {
+     "allAvailable": [
+      {
+       "url": "https://pps.services.adobe.com/api/profile/217822EC68F1C4230A495F95@AdobeID/image/bc232a55-df51-4655-89b3-66209b319f3f/50",
+       "width": 50,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/217822EC68F1C4230A495F95@AdobeID/image/bc232a55-df51-4655-89b3-66209b319f3f/100",
+       "width": 100,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/217822EC68F1C4230A495F95@AdobeID/image/bc232a55-df51-4655-89b3-66209b319f3f/115",
+       "width": 115,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/217822EC68F1C4230A495F95@AdobeID/image/bc232a55-df51-4655-89b3-66209b319f3f/230",
+       "width": 230,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/217822EC68F1C4230A495F95@AdobeID/image/bc232a55-df51-4655-89b3-66209b319f3f/138",
+       "width": 138,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/217822EC68F1C4230A495F95@AdobeID/image/bc232a55-df51-4655-89b3-66209b319f3f/276",
+       "width": 276,
+       "type": "JPG"
+      }
+     ]
+    },
+    "isCommissionedProjectHirer": false,
+    "socialReferences": [
+     {
+      "socialService": "LinkedIn",
+      "url": "https://www.linkedin.com/profile-thirdparty-redirect/AgGzndHjHC4r5gAAAaF7R4Ed1mu0Hy2UEU05QHHdtKX0K7EMDg5TpVc5I4kwUtFpOvVkxlvVKdnWkZOTeTS8vLp_4aZ5bUe_Ld-bL8J62DLENIxspQI_H00ZU59LW1I",
+      "attachments": [
+       {
+        "isVerified": false,
+        "name": {
+         "value": "Dan Dan",
+         "verifiedOn": null
+        },
+        "company": {
+         "value": "Omnilojo",
+         "verifiedOn": null
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "description": "<p>ABOUT OMNILOJO</p><p>Omnilojo is a mobile game development company based in Singapore. Our projects include Last Z and Dark War, covering realistic and stylised visual directions for a global audience. We are growing our Singapore art team and looking for artists who enjoy creating high-quality games and working closely with experienced developers.</p><p><br></p><p>LOCATION &amp; WORKING ARRANGEMENT</p><p>Full-time, on-site in Singapore. English communication is welcome; Chinese is not required. Applicants must be willing to work on-site in Singapore. Relocation support and work pass arrangements can be discussed for suitable candidates.</p><p><br></p><p>3D GAME ANIMATOR</p><p>We are looking for a Game Animator to bring characters and creatures to life through expressive, readable and responsive animation for our mobile game projects. We welcome portfolios in realistic or stylised game animation and will assess project fit through the work shown.</p><p><br></p><p>RESPONSIBILITIES</p><p>- Create character and creature animations, including locomotion, attacks, skills, hit reactions, idle performances and other gameplay actions.</p><p>- Build clear poses, convincing weight, strong timing and distinctive character personality while supporting gameplay readability.</p><p>- Work with game designers, character artists, riggers, VFX artists and engineers to align animation with gameplay, effects and technical requirements.</p><p>- Prepare and export animation assets, review them in-engine and iterate on transitions, responsiveness and final presentation.</p><p>- Follow production standards and contribute to efficient, reusable animation workflows.</p><p><br></p><p>REQUIREMENTS</p><p>- Professional game animation experience and a showreel demonstrating strong animation fundamentals and production quality.</p><p>- Solid understanding of posing, body mechanics, timing, spacing, weight and acting.</p><p>- Proficiency in Maya, 3ds Max, Blender or equivalent animation software.</p><p>- Ability to independently deliver gameplay animation and incorporate artistic and technical feedback.</p><p>- Understanding of rigging constraints, animation export and integration into a real-time game pipeline.</p><p>- Good collaboration skills and a practical approach to visual quality, delivery and engine constraints.</p><p><br></p><p>NICE TO HAVE</p><p>- Experience with Unity, Animator, animation state machines or animation blending.</p><p>- Experience animating creatures, combat actions or characters with distinctive personalities.</p><p>- Shipped mobile game experience, including strategy or SLG projects.</p><p>- Experience with animation polish, rigging support or workflow improvements.</p><p><br></p><p>SHOWREEL</p><p>Please include gameplay animation examples and clearly identify your own work. Brief breakdowns of your process and in-engine examples are welcome.</p><p><br></p><p>HOW TO APPLY</p><p>Apply through Behance or email omnilojodandan@gmail.com with your CV and portfolio. Please include your current location, availability and a brief explanation of your contribution to the work shown. Email subject: Country - Name - Position Applied For. Please only share work you have permission to disclose. Shortlisted candidates may be invited to a role-relevant art test and interviews.</p>",
+   "id": 373581,
+   "oid": "MZgMf_ON6truavLPxMvwAQ",
+   "expiresOn": 1798546037,
+   "jobType": "FULLTIME",
+   "location": {
+    "displayName": ""
+   },
+   "locationDisplay": "",
+   "locations": [
+    {
+     "displayName": "Singapore, Singapore",
+     "country": "Singapore",
+     "state": "",
+     "city": "Singapore"
+    }
+   ],
+   "isOwner": false,
+   "isSaved": false,
+   "postedOn": 1795954037,
+   "remoteStatus": "ONSITE",
+   "salaryMin": 0,
+   "salaryMax": 0,
+   "salaryTimeframe": "ANNUAL",
+   "salaryCurrency": "USD",
+   "title": "3D Game Animator",
+   "url": "https://www.behance.net/joblist/fulltime/373581/3D-Game-Animator",
+   "applicationsCount": 0
+  },
+  "viewer": null
+ }
+}

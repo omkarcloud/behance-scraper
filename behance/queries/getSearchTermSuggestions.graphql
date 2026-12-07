@@ -1,0 +1,16 @@
+query getSearchTermSuggestions($term: String!, $limit: Int) {
+          searchTermSuggestions(term: $term, limit: $limit) {
+            text
+          }
+          searchShortcuts(query: $term, types: [ASSET]) {
+            title
+            description
+            entity {
+              __typename
+              ... on AssetShortcut {
+                urlPath
+                isCategory
+              }
+            }
+          }
+        }

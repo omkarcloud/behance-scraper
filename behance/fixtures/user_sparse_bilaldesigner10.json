@@ -1,0 +1,177 @@
+{
+ "data": {
+  "user": {
+   "username": "bilaldesigner10",
+   "displayName": "Bilal Designer",
+   "isProfileOwner": false,
+   "bannerImageUrl": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/profile/banners/zoom.png",
+   "isBlocked": false,
+   "isSubscribable": false,
+   "hasPremiumAccess": false,
+   "features": [],
+   "profileTabs": [
+    {
+     "title": "APPRECIATIONS",
+     "hasContent": false
+    },
+    {
+     "title": "DRAFTS",
+     "hasContent": false
+    },
+    {
+     "title": "INSIGHTS",
+     "hasContent": false
+    },
+    {
+     "title": "LIVESTREAMS",
+     "hasContent": false
+    },
+    {
+     "title": "MOODBOARDS",
+     "hasContent": false
+    },
+    {
+     "title": "PROJECTS",
+     "hasContent": true
+    },
+    {
+     "title": "SERVICES",
+     "hasContent": false
+    },
+    {
+     "title": "SOURCE_FILES",
+     "hasContent": false
+    },
+    {
+     "title": "STOCK",
+     "hasContent": false
+    },
+    {
+     "title": "SUBSCRIPTION",
+     "hasContent": false
+    },
+    {
+     "title": "ANALYTICS",
+     "hasContent": false
+    },
+    {
+     "title": "MILESTONES",
+     "hasContent": false
+    }
+   ],
+   "availabilityInfo": null,
+   "id": 2174565705,
+   "isDefaultBanner": true,
+   "creatorPro": {
+    "isActive": false,
+    "initialSubscriptionDate": null
+   },
+   "isFeaturedFreelancer": false,
+   "isFollowing": false,
+   "isMessageButtonVisible": false,
+   "canBeRecruited": false,
+   "hasPortfolio": false,
+   "freelanceProjectUserInfo": {
+    "completedProjectCount": 0,
+    "fullyPaidProjectCount": 0,
+    "canceledProjectCount": 0,
+    "reviewCount": 0
+   },
+   "socialReferences": [
+    {
+     "socialService": "LinkedIn",
+     "isVerified": true,
+     "attachments": [
+      {
+       "isVerified": false,
+       "name": {
+        "value": "Bilal Afzal",
+        "verifiedOn": null
+       },
+       "company": {
+        "value": "Artify Buzz",
+        "verifiedOn": null
+       }
+      }
+     ],
+     "url": "https://www.linkedin.com/profile-thirdparty-redirect/AgECrVn8bP1PxwAAAaJFg1OmFRXrUZHLH4rzZDJxwb8aCDWTkgjXM9Dxu1oGBuldA9KsOd3dSOQtSk1CRfbXIUyM2tvurSiHGmXbxcenocdANWcF8OoAAVEi2ZjZ6Tqb",
+     "id": 394318665
+    }
+   ],
+   "firstName": "Bilal",
+   "images": {
+    "allAvailable": [
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/50",
+      "width": 50,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/100",
+      "width": 100,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/115",
+      "width": 115,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/230",
+      "width": 230,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/138",
+      "width": 138,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/276",
+      "width": 276,
+      "type": "JPG"
+     }
+    ]
+   },
+   "createdOn": 1796460434,
+   "webLinks": [],
+   "teams": [],
+   "stats": {
+    "views": 9,
+    "appreciations": 1,
+    "followers": 0,
+    "following": 0
+   },
+   "workExperiences": [],
+   "educations": [],
+   "customSections": [],
+   "adobePro": null,
+   "milestones": [],
+   "milestonesReached": {
+    "earnings": null,
+    "freelanceJobs": null
+   },
+   "recruiterPro": {
+    "isActive": false
+   },
+   "livestreams": {
+    "nodes": []
+   },
+   "occupation": "",
+   "company": "",
+   "website": "",
+   "location": "Pakistan",
+   "locationUrl": "https://www.behance.net/search/users?country=PK&city=",
+   "isCommissionedProjectHirer": false,
+   "url": "https://www.behance.net/bilaldesigner10",
+   "stripeAccount": {
+    "canBeSubscribedTo": false,
+    "canSetupSubscription": null,
+    "status": null
+   },
+   "subscription": null,
+   "subscriptionProduct": null
+  },
+  "viewer": null
+ }
+}

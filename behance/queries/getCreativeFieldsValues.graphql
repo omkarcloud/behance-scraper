@@ -1,0 +1,21 @@
+
+    query getCreativeFieldsValues {
+  searchFilters {
+    creativeFields {
+      alphabetized {
+        name
+        entries {
+          label
+          value
+          id
+        }
+      }
+      popular {
+        label
+        value
+        id
+      }
+    }
+  }
+}
+    

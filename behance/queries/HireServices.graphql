@@ -1,0 +1,107 @@
+
+    query HireServices($query: query, $serviceSearchFilter: FreelanceServiceSearchFilter, $first: Int!, $after: String) {
+  services: freelanceServices(query: $query, filter: $serviceSearchFilter, first: $first, after: $after) {
+    nodes {
+      ...ServiceCard_FreelanceService
+      user {
+        ...ServiceCard_User
+      }
+    }
+    metaContent {
+      totalEntityCount
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+  }
+}
+    fragment Avatar_UserImageSizes on UserImageSizes {
+  ...AvatarImage_UserImageSizes
+}
+fragment Avatar_User on User {
+  id
+  username
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment ReviewsCountLabel_FreelanceProjectUserInfo on FreelanceProjectUserInfo {
+  completedProjectCount
+  fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+  canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+  reviewCount
+}
+fragment ReviewsCountLabel_User on User {
+  id
+  username
+  displayName
+}
+fragment ServiceCard_User on User {
+  id
+  url
+  freelanceProjectUserInfo {
+    completedProjectCount
+    ...ReviewsCountLabel_FreelanceProjectUserInfo
+  }
+  displayName
+  location
+  isResponsiveToHiring
+  country
+  creatorPro {
+    isActive
+  }
+  ...Avatar_User
+  ...ReviewsCountLabel_User
+}
+fragment ServiceCard_FreelanceService on FreelanceService {
+  id
+  oid
+  title
+  description
+  url
+  unitAmount
+  deliveryTime
+  revisions
+  concepts
+  examples {
+    ... on Project {
+      __typename
+      covers {
+        allAvailable(useWebpWithFallback: true) {
+          url
+          width
+        }
+      }
+    }
+    ... on ImageModule {
+      __typename
+      imageSizes {
+        allAvailable(useWebpWithFallback: true) {
+          url
+          width
+        }
+      }
+    }
+  }
+}

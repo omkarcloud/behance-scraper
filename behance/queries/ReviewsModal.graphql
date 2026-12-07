@@ -1,0 +1,143 @@
+
+    query ReviewsModal($id: Int, $username: String) {
+  user(id: $id, username: $username) {
+    id
+    isFeaturedFreelancer
+    displayName
+    url
+    images {
+      ...ModalHeader_UserImageSizes
+    }
+    creatorPro {
+      ...ModalHeader_CreatorProUser
+    }
+    recruiterPro {
+      ...ModalHeader_RecruiterProUser
+    }
+    freelanceProjectUserInfo {
+      completedProjectCount
+      fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+      canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+      reviewCount
+      reviews {
+        id
+      }
+      ...ReviewsList_FreelanceProjectUserInfo
+    }
+  }
+}
+    fragment Avatar_UserImageSizes on UserImageSizes {
+  ...AvatarImage_UserImageSizes
+}
+fragment Avatar_User on User {
+  id
+  username
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment BadgedDisplayName_User on User {
+  displayName
+  username
+  isCommissionedProjectHirer
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  url
+  socialReferences {
+    socialService
+    ...VerifiedOnLinkedInPopup_SocialReference
+  }
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment ModalHeader_UserImageSizes on UserImageSizes {
+  ...Avatar_UserImageSizes
+  ...AvatarImage_UserImageSizes
+}
+fragment ModalHeader_CreatorProUser on CreatorProUser {
+  isActive
+}
+fragment ModalHeader_RecruiterProUser on RecruiterProUser {
+  isActive
+}
+fragment ReviewsList_User on User {
+  id
+  ...Avatar_User
+  ...BadgedDisplayName_User
+}
+fragment ReviewsList_FreelanceProjectUserInfo on FreelanceProjectUserInfo {
+  reviews {
+    review
+    freelanceProject {
+      id
+      status
+      modifiedOn
+    }
+    reviewer {
+      ...ReviewsList_User
+    }
+    reply
+    id
+  }
+  completedProjects {
+    id
+    modifiedOn
+    status
+    creator {
+      ...ReviewsList_User
+    }
+    hirer {
+      ...ReviewsList_User
+    }
+  }
+}
+fragment LinkedInVerificationData_LinkedInVerifiedData on LinkedInVerifiedData {
+  name {
+    value
+    verifiedOn
+  }
+  company {
+    value
+    verifiedOn
+  }
+}
+fragment VerifiedOnLinkedInPopup_SocialReference on UserSocialReference {
+  url
+  attachments {
+    ... on LinkedInVerifiedData {
+      ...VerifiedOnLinkedInPopup_LinkedInVerifiedData
+      name {
+        value
+      }
+    }
+  }
+}
+fragment VerifiedOnLinkedInPopup_LinkedInVerifiedData on LinkedInVerifiedData {
+  isVerified
+  name {
+    value
+  }
+  ...LinkedInVerificationData_LinkedInVerifiedData
+}

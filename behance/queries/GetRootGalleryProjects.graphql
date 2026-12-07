@@ -1,0 +1,159 @@
+query GetRootGalleryProjects($slug: String!, $after: String, $isWebp: Boolean!, $itemsPerPage: Int!) {
+          gallery(slug: $slug) {
+            projects(first: $itemsPerPage, after: $after) {
+              ...galleriesProjectFields
+            }
+          }
+        }
+fragment galleriesProjectFields on GalleryProjectsConnection {
+    nodes {
+      __typename
+      id
+      oid
+      name
+      canBeAddedToMoodboard
+      linkedAssetsCount
+      linkedAssets {
+        ...sourceLinkFields
+      }
+      sourceFiles {
+        ...sourceFileWithCoverFields
+      }
+      url
+      publishedOn
+      premium
+      slug
+      owners {
+        ...OwnerFields
+        images {
+          size_50 {
+            url
+          }
+        }
+      }
+
+      features {
+        featuredOn
+        url
+        name
+        ribbon {
+          image
+          image2x
+        }
+      }
+
+      colors {
+        r
+        g
+        b
+      }
+
+      covers {
+        size_202 {
+          url
+        }
+        size_404 {
+          url
+        }
+        size_808 {
+          url
+        }
+        size_max_808 {
+          url
+        }
+        size_202_webp @include(if: $isWebp) {
+          url
+        }
+        size_404_webp @include(if: $isWebp) {
+          url
+        }
+        size_808_webp @include(if: $isWebp) {
+          url
+        }
+        size_max_808_webp @include(if: $isWebp) {
+          url
+        }
+      }
+
+      stats {
+        appreciations {
+          all
+        }
+        views {
+          all
+        }
+      }
+    }
+    pageInfo {
+      endCursor
+      hasNextPage
+    }
+  }
+fragment sourceLinkFields on LinkedAsset {
+    __typename
+    name
+    premium
+    url
+    category
+    licenseType
+  }
+fragment sourceFileWithCoverFields on SourceFile {
+    __typename
+    sourceFileOid: oid
+    sourceFileId
+    projectId
+    userId
+    creator {
+      username
+    }
+    title
+    assetId
+    renditionUrl
+    mimeType
+    size
+    category
+    licenseType
+    unitAmount
+    currency
+    tier
+    hidden
+    extension
+    hasUserPurchased
+    description
+    cover {
+      coverUrl
+      coverX
+      coverY
+      coverScale
+      # width
+      # height
+    }
+  }
+fragment OwnerFields on User {
+    displayName
+    hasPremiumAccess
+    id
+    isFollowing
+    isProfileOwner
+    location
+    locationUrl
+    url
+    username
+    isMessageButtonVisible
+    availabilityInfo {
+      availabilityTimeline
+      isAvailableFullTime
+      isAvailableFreelance
+      hiringTimeline {
+        key
+        label
+      }
+    }
+    creatorPro {
+      isActive
+      initialSubscriptionDate
+    }
+    recruiterPro {
+      isActive
+    }
+  }

@@ -1,0 +1,242 @@
+query GetAssetPage($query: query, $filter: AssetSearchFilter, $first: Int!, $after: String) {
+    assets(query: $query, filter: $filter, first: $first, after: $after) {
+      pageInfo {
+        ...pageInfoFields
+      }
+      nodes {
+        ... on Asset {
+          ...assetSearchFields
+        }
+      }
+      metaContent {
+        ...assetMetaContentFields
+      }
+    }
+    searchFilters {
+      allowedAssetExtensions
+    }
+  }
+fragment pageInfoFields on PageInfo {
+  endCursor
+  hasNextPage
+  hasPreviousPage
+  startCursor
+}
+fragment assetSearchFields on Asset {
+    id
+    title
+    featuredOn
+    priceTier
+    category
+    project {
+      __typename
+      ...projectSearchFields
+    }
+  }
+fragment assetMetaContentFields on AssetMetaContent {
+    totalEntityCount
+  }
+fragment projectSearchFields on Project {
+    id
+    oid
+    colors {
+      r
+      g
+      b
+    }
+    isMatureReviewSubmitted
+    isMonaReported
+    linkedAssetsCount
+    name
+    premium
+    isPrivate
+    publishedOn
+    isFounder
+    isFeatured
+    modifiedOn
+    canBeAddedToMoodboard
+    adminFlags {
+      mature_lock
+      privacy_lock
+      dmca_lock
+      flagged_lock
+      privacy_violation_lock
+      trademark_lock
+      spam_lock
+      eu_ip_lock
+    }
+    features {
+      featuredOn
+      url
+      name
+      ribbon {
+        image
+        image2x
+        image3x
+      }
+    }
+    slug
+    stats {
+      views {
+        all
+      }
+      appreciations {
+        all
+      }
+      comments {
+        all
+      }
+    }
+    url
+    fields {
+      label
+    }
+    linkedAssets {
+      ...sourceLinkFields
+    }
+    sourceFiles {
+      ...sourceFileWithCoverFields
+    }
+    matureAccess
+    hasMatureContent
+    owners {
+      ...OwnerFields
+      images {
+        size_50 {
+          url
+        }
+        size_100 {
+          url
+        }
+        size_115 {
+          url
+        }
+        size_138 {
+          url
+        }
+        size_230 {
+          url
+        }
+        size_276 {
+          url
+        }
+      }
+    }
+    covers {
+      size_original {
+        url
+      }
+      size_max_808 {
+        url
+      }
+      size_808 {
+        url
+      }
+      size_404 {
+        url
+      }
+      size_202 {
+        url
+      }
+      size_230 {
+        url
+      }
+      size_115 {
+        url
+      }
+      size_original_webp {
+        url
+      }
+      size_max_808_webp {
+        url
+      }
+      size_808_webp {
+        url
+      }
+      size_404_webp {
+        url
+      }
+      size_202_webp {
+        url
+      }
+      size_230_webp {
+        url
+      }
+      size_115_webp {
+        url
+      }
+      allAvailable {
+        url
+        width
+        type
+      }
+    }
+  }
+fragment sourceLinkFields on LinkedAsset {
+    __typename
+    name
+    premium
+    url
+    category
+    licenseType
+  }
+fragment sourceFileWithCoverFields on SourceFile {
+    __typename
+    sourceFileOid: oid
+    sourceFileId
+    projectId
+    userId
+    creator {
+      username
+    }
+    title
+    assetId
+    renditionUrl
+    mimeType
+    size
+    category
+    licenseType
+    unitAmount
+    currency
+    tier
+    hidden
+    extension
+    hasUserPurchased
+    description
+    cover {
+      coverUrl
+      coverX
+      coverY
+      coverScale
+      # width
+      # height
+    }
+  }
+fragment OwnerFields on User {
+    displayName
+    hasPremiumAccess
+    id
+    isFollowing
+    isProfileOwner
+    location
+    locationUrl
+    url
+    username
+    isMessageButtonVisible
+    availabilityInfo {
+      availabilityTimeline
+      isAvailableFullTime
+      isAvailableFreelance
+      hiringTimeline {
+        key
+        label
+      }
+    }
+    creatorPro {
+      isActive
+      initialSubscriptionDate
+    }
+    recruiterPro {
+      isActive
+    }
+  }

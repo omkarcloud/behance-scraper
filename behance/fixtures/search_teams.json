@@ -1,0 +1,147 @@
+{
+ "data": {
+  "search": {
+   "pageInfo": {
+    "hasNextPage": true,
+    "endCursor": "Ng=="
+   },
+   "nodes": [
+    {
+     "id": 11431,
+     "displayName": "MNML",
+     "slug": "MNML",
+     "url": "https://www.behance.net/MNML",
+     "location": "Chicago, IL, USA",
+     "city": "Chicago",
+     "state": "Illinois",
+     "country": "United States",
+     "website": "www.mnml.com/work",
+     "stats": {
+      "followers": 36956,
+      "appreciations": 65423,
+      "views": 1864204,
+      "members": 10
+     },
+     "images": {
+      "size_276": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/276/bd395411431.5b4fa9054b78b.png"
+      }
+     }
+    },
+    {
+     "id": 63,
+     "displayName": "Adobe Design",
+     "slug": "AdobeDesign",
+     "url": "https://www.behance.net/AdobeDesign",
+     "location": "San Francisco, CA, USA",
+     "city": "San Francisco",
+     "state": "California",
+     "country": "United States",
+     "website": "adobe.design",
+     "stats": {
+      "followers": 17691,
+      "appreciations": 35341,
+      "views": 592582,
+      "members": 86
+     },
+     "images": {
+      "size_276": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/276/15613863.68dc009e21d43.jpg"
+      }
+     }
+    },
+    {
+     "id": 7,
+     "displayName": "Behance",
+     "slug": "behanceteam",
+     "url": "https://www.behance.net/behanceteam",
+     "location": "New York, NY, USA",
+     "city": "New York",
+     "state": "New York",
+     "country": "United States",
+     "website": "www.behance.net",
+     "stats": {
+      "followers": 11452,
+      "appreciations": 18793,
+      "views": 343679,
+      "members": 38
+     },
+     "images": {
+      "size_276": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/276/bb4d677.56b9177673dde.jpg"
+      }
+     }
+    },
+    {
+     "id": 3539,
+     "displayName": "Focus Lab",
+     "slug": "focuslabllc",
+     "url": "https://www.behance.net/focuslabllc",
+     "location": "Savannah, GA, USA",
+     "city": "Savannah",
+     "state": "Georgia",
+     "country": "United States",
+     "website": "focuslab.agency",
+     "stats": {
+      "followers": 11496,
+      "appreciations": 19312,
+      "views": 271302,
+      "members": 3
+     },
+     "images": {
+      "size_276": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/276/875b693539.606f29edc1c26.png"
+      }
+     }
+    },
+    {
+     "id": 228775,
+     "displayName": "Figma",
+     "slug": "figma",
+     "url": "https://www.behance.net/figma",
+     "location": "San Francisco, CA, USA",
+     "city": "San Francisco",
+     "state": "California",
+     "country": "United States",
+     "website": "figma.com",
+     "stats": {
+      "followers": 6751,
+      "appreciations": 1024548,
+      "views": 11264505,
+      "members": 96
+     },
+     "images": {
+      "size_276": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/276/e4e445228775.5efdb8fd1bcde.png"
+      }
+     }
+    },
+    {
+     "id": 72417,
+     "displayName": "IDEA OF GLOBAL",
+     "slug": "IDEAOFGLOBAL",
+     "url": "https://www.behance.net/IDEAOFGLOBAL",
+     "location": "New York, NY, USA",
+     "city": "New York",
+     "state": "New York",
+     "country": "United States",
+     "website": "",
+     "stats": {
+      "followers": 6223,
+      "appreciations": 1129391,
+      "views": 45212081,
+      "members": 47
+     },
+     "images": {
+      "size_276": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/276/2b929c72417.62448803d4a97.png"
+      }
+     }
+    }
+   ],
+   "metaContent": {
+    "totalEntityCount": 10000
+   }
+  }
+ }
+}

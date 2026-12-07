@@ -1,0 +1,207 @@
+
+    query JobsDoublePaneView($query: query, $first: Int, $page: Int, $filter: CombinedJobListingFilter, $sort: String, $isFetchingJobsFromFeed: Boolean!, $isFetchingSavedJobs: Boolean!, $isFetchingAppliedJobs: Boolean!) {
+  combinedJobListings(query: $query, first: $first, page: $page, filter: $filter, sort: $sort) @include(if: $isFetchingJobsFromFeed) {
+    ...JobsListView_CombinedJobListingConnection
+    ...PaginationButtons
+    metaContent {
+      totalJobs
+      isRemoteFallback
+    }
+  }
+  searchFilters @include(if: $isFetchingJobsFromFeed) {
+    creativeFields {
+      alphabetized {
+        name
+        entries {
+          label
+          value
+          id
+        }
+      }
+    }
+  }
+  viewer {
+    id
+    username
+    activeJobs: createdJobs(filter: {jobStatus: ACTIVE}) {
+      metaContent {
+        totalJobs
+      }
+    }
+    creatorPro {
+      isActive
+    }
+    recruiterPro {
+      isActive
+    }
+    ...JobsListView_Viewer
+    savedCombinedJobs(first: $first, page: $page) @include(if: $isFetchingSavedJobs) {
+      ...JobsListView_CombinedJobListingConnection
+      ...PaginationButtons
+      metaContent {
+        totalJobs
+      }
+    }
+    appliedCombinedJobs(first: $first, page: $page) @include(if: $isFetchingAppliedJobs) {
+      ...JobsListView_CombinedJobListingConnection
+      ...PaginationButtons
+      metaContent {
+        totalJobs
+      }
+    }
+  }
+}
+    fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment BadgedDisplayName_HiringContact on HiringContact {
+  displayName
+  isCommissionedProjectHirer
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  url
+  socialReferences {
+    socialService
+    ...VerifiedOnLinkedInPopup_SocialReference
+  }
+}
+fragment LinkedInVerificationData_LinkedInVerifiedData on LinkedInVerifiedData {
+  name {
+    value
+    verifiedOn
+  }
+  company {
+    value
+    verifiedOn
+  }
+}
+fragment VerifiedOnLinkedInPopup_SocialReference on UserSocialReference {
+  url
+  attachments {
+    ... on LinkedInVerifiedData {
+      ...VerifiedOnLinkedInPopup_LinkedInVerifiedData
+      name {
+        value
+      }
+    }
+  }
+}
+fragment VerifiedOnLinkedInPopup_LinkedInVerifiedData on LinkedInVerifiedData {
+  isVerified
+  name {
+    value
+  }
+  ...LinkedInVerificationData_LinkedInVerifiedData
+}
+fragment JobActionsMenu_Viewer on Viewer {
+  id
+  creatorPro {
+    isActive
+  }
+}
+fragment JobActionsMenu_CombinedJobListingItem on CombinedJobListingItem {
+  appliedOn
+  isSaved
+  jobType
+  title
+  hiringContact {
+    id
+  }
+}
+fragment JobListingBannerCard_Viewer on Viewer {
+  id
+  username
+}
+fragment JobListingCard_CombinedJobListingItem on CombinedJobListingItem {
+  id
+  oid
+  jobType
+  title
+  location
+  locations {
+    displayName
+  }
+  budgetMin
+  budgetMax
+  salaryCurrency
+  salaryTimeframe
+  companyName
+  isRemote
+  remoteStatus
+  url
+  hasApplied
+  appliedOn
+  isSaved
+  company {
+    imageSizes {
+      size_180 {
+        url
+      }
+      size_max {
+        url
+      }
+    }
+  }
+  freelanceCompanyLogo {
+    size_180 {
+      url
+    }
+  }
+  hiringContact {
+    displayName
+    hasDefaultImage
+    images {
+      ...AvatarImage_UserImageSizes
+    }
+    recruiterPro {
+      isActive
+    }
+    isVerifiedRecruiterOrganization
+    ...BadgedDisplayName_HiringContact
+  }
+  ...JobActionsMenu_CombinedJobListingItem
+}
+fragment JobListingCard_Viewer on Viewer {
+  creatorPro {
+    isActive
+  }
+  isAgeRestricted
+  ...JobActionsMenu_Viewer
+}
+fragment JobsListView_CombinedJobListingConnection on CombinedJobListingConnection {
+  nodes {
+    ...JobListingCard_CombinedJobListingItem
+    id
+    jobType
+  }
+  pageInfo {
+    hasPreviousPage
+  }
+}
+fragment JobsListView_Viewer on Viewer {
+  ...JobListingBannerCard_Viewer
+  ...JobListingCard_Viewer
+  id
+  emailNotifications {
+    freelanceJobAlertSettings {
+      enabled
+    }
+  }
+}
+fragment PaginationButtons on CombinedJobListingConnection {
+  pageInfo {
+    hasNextPage
+    hasPreviousPage
+  }
+  metaContent {
+    totalJobs
+  }
+}

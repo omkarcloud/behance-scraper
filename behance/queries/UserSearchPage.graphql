@@ -1,0 +1,219 @@
+
+    query UserSearchPage($query: query, $filter: SearchResultFilter, $first: Int! = 48, $after: String) {
+  search(query: $query, type: USER, filter: $filter, first: $first, after: $after, alwaysHasNext: true) {
+    nodes {
+      __typename
+      ...MiniprofileWithBtns_User
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+    metaContent {
+      totalEntityCount
+      csam {
+        isCSAMViolation
+        description
+        helpResource
+        reportingOption
+      }
+    }
+  }
+}
+    fragment Avatar_UserImageSizes on UserImageSizes {
+  ...AvatarImage_UserImageSizes
+}
+fragment Avatar_User on User {
+  id
+  username
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment BadgedDisplayName_User on User {
+  displayName
+  username
+  isCommissionedProjectHirer
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  url
+  socialReferences {
+    socialService
+    ...VerifiedOnLinkedInPopup_SocialReference
+  }
+}
+fragment BadgesRow_User on User {
+  availabilityInfo {
+    isAvailableFreelance
+    isAvailableFullTime
+  }
+  isAvailableForFreelanceServices
+  freelanceProjectUserInfo {
+    completedProjectCount
+    fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+    canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+    reviewCount
+    ...ReviewsCountLabel_FreelanceProjectUserInfo
+  }
+  isFeaturedFreelancer
+  ...ReviewsCountLabel_User
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment MiniprofileWithBtns_User on User {
+  id
+  username
+  url
+  firstName
+  isProfileOwner
+  isFollowing
+  stats {
+    appreciations
+    followers
+    views
+  }
+  socialReferences {
+    socialService
+    ...VerifiedOnLinkedInPopup_SocialReference
+  }
+  ...WideMessageButton_User
+  ...UserSummary_User
+}
+fragment UserSummary_User on User {
+  id
+  displayName
+  url
+  locationUrl
+  isActive
+  isDeleted
+  projects(first: 4) {
+    nodes {
+      covers {
+        allAvailable {
+          url
+          width
+          type
+        }
+      }
+      colors {
+        r
+        g
+        b
+      }
+      name
+      url
+    }
+  }
+  subscriptionProduct {
+    unitAmount
+  }
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+  ...UserSummaryInfo_User
+}
+fragment UserSummaryInfo_User on User {
+  id
+  displayName
+  company
+  country
+  location
+  isActive
+  isDeleted
+  socialReferences {
+    isVerified
+  }
+  ...Avatar_User
+  ...BadgesRow_User
+  ...BadgedDisplayName_User
+}
+fragment LinkedInVerificationData_LinkedInVerifiedData on LinkedInVerifiedData {
+  name {
+    value
+    verifiedOn
+  }
+  company {
+    value
+    verifiedOn
+  }
+}
+fragment VerifiedOnLinkedInPopup_SocialReference on UserSocialReference {
+  url
+  attachments {
+    ... on LinkedInVerifiedData {
+      ...VerifiedOnLinkedInPopup_LinkedInVerifiedData
+      name {
+        value
+      }
+    }
+  }
+}
+fragment VerifiedOnLinkedInPopup_LinkedInVerifiedData on LinkedInVerifiedData {
+  isVerified
+  name {
+    value
+  }
+  ...LinkedInVerificationData_LinkedInVerifiedData
+}
+fragment ReviewsCountLabel_FreelanceProjectUserInfo on FreelanceProjectUserInfo {
+  completedProjectCount
+  fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+  canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+  reviewCount
+}
+fragment ReviewsCountLabel_User on User {
+  id
+  username
+  displayName
+}
+fragment MessageDialogManager_User on User {
+  id
+  displayName
+  username
+  images {
+    ...AvatarImage_UserImageSizes
+  }
+  availabilityInfo {
+    isAvailableFreelance
+    budgetMin
+    enforceMinBudget
+  }
+}
+fragment MessageManager_User on User {
+  id
+  isMessageButtonVisible
+  displayName
+  username
+  ...MessageDialogManager_User
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+}
+fragment WideMessageButton_User on User {
+  firstName
+  ...MessageManager_User
+}

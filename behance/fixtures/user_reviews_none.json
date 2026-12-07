@@ -1,0 +1,58 @@
+{
+ "data": {
+  "user": {
+   "id": 2174565705,
+   "isFeaturedFreelancer": false,
+   "displayName": "Bilal Designer",
+   "url": "https://www.behance.net/bilaldesigner10",
+   "images": {
+    "allAvailable": [
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/50",
+      "width": 50,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/100",
+      "width": 100,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/115",
+      "width": 115,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/230",
+      "width": 230,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/138",
+      "width": 138,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/91CF7FC46B13CF8B0A495F8B@AdobeID/image/ff90a2b5-f40e-4a04-9536-0fdc730f6345/276",
+      "width": 276,
+      "type": "JPG"
+     }
+    ]
+   },
+   "creatorPro": {
+    "isActive": false
+   },
+   "recruiterPro": {
+    "isActive": false
+   },
+   "freelanceProjectUserInfo": {
+    "completedProjectCount": 0,
+    "fullyPaidProjectCount": 0,
+    "canceledProjectCount": 0,
+    "reviewCount": 0,
+    "reviews": [],
+    "completedProjects": []
+   }
+  }
+ }
+}

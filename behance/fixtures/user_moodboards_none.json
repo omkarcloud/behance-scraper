@@ -1,0 +1,13 @@
+{
+ "data": {
+  "user": {
+   "moodboards": {
+    "pageInfo": {
+     "endCursor": null,
+     "hasNextPage": false
+    },
+    "nodes": []
+   }
+  }
+ }
+}

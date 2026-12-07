@@ -1,0 +1,406 @@
+{
+ "data": {
+  "user": {
+   "moodboards": {
+    "pageInfo": {
+     "endCursor": "NA==",
+     "hasNextPage": true
+    },
+    "nodes": [
+     {
+      "privacy": "public",
+      "owners": [
+       {
+        "displayName": "Behance Team",
+        "hasPremiumAccess": false,
+        "id": 495306149,
+        "isFollowing": false,
+        "isProfileOwner": false,
+        "location": "New York, NY, USA",
+        "locationUrl": "https://www.behance.net/search/users?country=US&state=New+York&city=New+York",
+        "url": "https://www.behance.net/behance",
+        "username": "behance",
+        "isMessageButtonVisible": true,
+        "availabilityInfo": {
+         "availabilityTimeline": "within_three_months",
+         "isAvailableFullTime": false,
+         "isAvailableFreelance": false,
+         "hiringTimeline": {
+          "key": "over_a_month",
+          "label": "Over a month"
+         }
+        },
+        "creatorPro": {
+         "isActive": false,
+         "initialSubscriptionDate": null
+        },
+        "recruiterPro": {
+         "isActive": false
+        },
+        "images": {
+         "size_50": {
+          "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/50"
+         }
+        }
+       }
+      ],
+      "id": 222464861,
+      "label": "Best of Behance 2025",
+      "url": "/moodboard/222464861/Best-of-Behance-2025",
+      "modifiedOn": 1795498420,
+      "items": {
+       "nodes": [
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/420b5d217828251.6798293216d8d.jpg"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/420b5d217828251.6798293216d8d.jpg"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/420b5d217828251.6798293216d8d.jpg"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/420b5d217828251.6798293216d8d.jpg"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/420b5d217828251.6798293216d8d.jpg"
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "privacy": "public",
+      "owners": [
+       {
+        "displayName": "Behance Team",
+        "hasPremiumAccess": false,
+        "id": 495306149,
+        "isFollowing": false,
+        "isProfileOwner": false,
+        "location": "New York, NY, USA",
+        "locationUrl": "https://www.behance.net/search/users?country=US&state=New+York&city=New+York",
+        "url": "https://www.behance.net/behance",
+        "username": "behance",
+        "isMessageButtonVisible": true,
+        "availabilityInfo": {
+         "availabilityTimeline": "within_three_months",
+         "isAvailableFullTime": false,
+         "isAvailableFreelance": false,
+         "hiringTimeline": {
+          "key": "over_a_month",
+          "label": "Over a month"
+         }
+        },
+        "creatorPro": {
+         "isActive": false,
+         "initialSubscriptionDate": null
+        },
+        "recruiterPro": {
+         "isActive": false
+        },
+        "images": {
+         "size_50": {
+          "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/50"
+         }
+        }
+       }
+      ],
+      "id": 221375491,
+      "label": "Free Fonts on Behance",
+      "url": "/moodboard/221375491/Free-Fonts-on-Behance",
+      "modifiedOn": 1795498662,
+      "items": {
+       "nodes": [
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/2b64d0190577775.Y3JvcCwxMDgwLDg0NCwwLDEw.jpg"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/2b64d0190577775.Y3JvcCwxMDgwLDg0NCwwLDEw.jpg"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/2b64d0190577775.Y3JvcCwxMDgwLDg0NCwwLDEw.jpg"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/2b64d0190577775.Y3JvcCwxMDgwLDg0NCwwLDEw.jpg"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/2b64d0190577775.Y3JvcCwxMDgwLDg0NCwwLDEw.jpg"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/22918d212291925.Y3JvcCwxNjY3LDEzMDMsMCwxODE.png"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/22918d212291925.Y3JvcCwxNjY3LDEzMDMsMCwxODE.png"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/22918d212291925.Y3JvcCwxNjY3LDEzMDMsMCwxODE.png"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/22918d212291925.Y3JvcCwxNjY3LDEzMDMsMCwxODE.png"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/22918d212291925.Y3JvcCwxNjY3LDEzMDMsMCwxODE.png"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/d59e6775162343.Y3JvcCwxMjgwLDEwMDEsMCwxMzk.jpg"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/d59e6775162343.Y3JvcCwxMjgwLDEwMDEsMCwxMzk.jpg"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/d59e6775162343.Y3JvcCwxMjgwLDEwMDEsMCwxMzk.jpg"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/d59e6775162343.Y3JvcCwxMjgwLDEwMDEsMCwxMzk.jpg"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/d59e6775162343.Y3JvcCwxMjgwLDEwMDEsMCwxMzk.jpg"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_original": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/original/28bf0a130851695.Y3JvcCw4MDgsNjMyLDAsMA.png"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/115/28bf0a130851695.Y3JvcCw4MDgsNjMyLDAsMA.png"
+          },
+          "size_404": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/404/28bf0a130851695.Y3JvcCw4MDgsNjMyLDAsMA.png"
+          },
+          "size_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/808/28bf0a130851695.Y3JvcCw4MDgsNjMyLDAsMA.png"
+          },
+          "size_max_808": {
+           "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/28bf0a130851695.Y3JvcCw4MDgsNjMyLDAsMA.png"
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "privacy": "public",
+      "owners": [
+       {
+        "displayName": "Behance Team",
+        "hasPremiumAccess": false,
+        "id": 495306149,
+        "isFollowing": false,
+        "isProfileOwner": false,
+        "location": "New York, NY, USA",
+        "locationUrl": "https://www.behance.net/search/users?country=US&state=New+York&city=New+York",
+        "url": "https://www.behance.net/behance",
+        "username": "behance",
+        "isMessageButtonVisible": true,
+        "availabilityInfo": {
+         "availabilityTimeline": "within_three_months",
+         "isAvailableFullTime": false,
+         "isAvailableFreelance": false,
+         "hiringTimeline": {
+          "key": "over_a_month",
+          "label": "Over a month"
+         }
+        },
+        "creatorPro": {
+         "isActive": false,
+         "initialSubscriptionDate": null
+        },
+        "recruiterPro": {
+         "isActive": false
+        },
+        "images": {
+         "size_50": {
+          "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/50"
+         }
+        }
+       }
+      ],
+      "id": 221044569,
+      "label": "Golden",
+      "url": "/moodboard/221044569/Golden",
+      "modifiedOn": 1780880457,
+      "items": {
+       "nodes": [
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/6a3c5e231704817.688e1167bf2ac.jpeg"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/e1da95231810233.68908f1dc4c69.jpg"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d6f897232143081.6896268396f2f.png"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/6f68b5230216057.6872d47dd75cf.png"
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "privacy": "public",
+      "owners": [
+       {
+        "displayName": "Behance Team",
+        "hasPremiumAccess": false,
+        "id": 495306149,
+        "isFollowing": false,
+        "isProfileOwner": false,
+        "location": "New York, NY, USA",
+        "locationUrl": "https://www.behance.net/search/users?country=US&state=New+York&city=New+York",
+        "url": "https://www.behance.net/behance",
+        "username": "behance",
+        "isMessageButtonVisible": true,
+        "availabilityInfo": {
+         "availabilityTimeline": "within_three_months",
+         "isAvailableFullTime": false,
+         "isAvailableFreelance": false,
+         "hiringTimeline": {
+          "key": "over_a_month",
+          "label": "Over a month"
+         }
+        },
+        "creatorPro": {
+         "isActive": false,
+         "initialSubscriptionDate": null
+        },
+        "recruiterPro": {
+         "isActive": false
+        },
+        "images": {
+         "size_50": {
+          "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/50"
+         }
+        }
+       }
+      ],
+      "id": 188431647,
+      "label": "Squid Game",
+      "url": "/moodboard/188431647/Squid-Game",
+      "modifiedOn": 1783580398,
+      "items": {
+       "nodes": [
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/f511f2218154767.679c8574b43db.gif"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/1115ff223532279.67fa667b5b5f5.png"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/bffd82215768875.67737f2f5726a.jpg"
+          }
+         }
+        },
+        {
+         "images": {
+          "size_disp": {
+           "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/e87e12128658027.615c79602734f.png"
+          }
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ }
+}

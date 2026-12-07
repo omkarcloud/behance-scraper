@@ -1,0 +1,1536 @@
+{
+ "data": {
+  "freelanceService": {
+   "id": 397373,
+   "oid": "63LN90WjCCgbK5A9OzUZIQ",
+   "deliveryTime": "WITHIN_1_MONTH",
+   "categories": [
+    {
+     "id": 11
+    },
+    {
+     "id": 14
+    },
+    {
+     "id": 16
+    }
+   ],
+   "title": "Essential F&B Branding Package",
+   "unitAmount": 320000,
+   "currency": "USD",
+   "description": "This package is designed for businesses looking to establish a strong and impactful brand presence, with a focus on essential brand elements. This includes:\n\n✅ 𝗟𝗢𝗚𝗢 𝗗𝗘𝗦𝗜𝗚𝗡\nCrafting a unique and memorable brand mark that captures the essence of your business. This includes:\n\n* 3 initial concepts for exploration\n* 1 final refined logo concept\n* Alternative logo versions (e.g., stacked, horizontal, and icon-only)\n* Black and white version for flexible use\n* 3 rounds of revision\n* Logo usage guidelines to ensure consistency\n  (Note: Add \\$200 for mascot logo option)\n\n✅ 𝗖𝗢𝗠𝗣𝗥𝗘𝗛𝗘𝗡𝗦𝗜𝗩𝗘 𝗕𝗥𝗔𝗡𝗗 𝗕𝗢𝗢𝗞\nA complete guide to maintaining your brand's consistency across all platforms. This includes:\n\n* Logo guidelines\n* Brand color palette\n* Typography and font usage\n* Visual tone and style guide\n* Image and graphic style guidelines\n* Voice and messaging guide\n* 2 rounds of revision\n\n✅ 𝗣𝗔𝗖𝗞𝗔𝗚𝗜𝗡𝗚 𝗗𝗘𝗦𝗜𝗚𝗡 (𝘂𝗽 𝘁𝗼 𝟮 𝗶𝘁𝗲𝗺𝘀)\nCustom packaging for up to 2 items, such as product boxes, pouches, or wraps. This includes:\n\n* 3 packaging design concepts for initial review\n* 1 final approved design\n* Ready-to-print files with dielines\n* Mockups for presentation and approval\n* 2 rounds of revision\n\n✅ 𝗦𝗢𝗖𝗜𝗔𝗟 𝗠𝗘𝗗𝗜𝗔 𝗗𝗘𝗦𝗜𝗚𝗡 (𝟱 𝗽𝗼𝘀𝘁𝘀)\nEye-catching social media templates for 5 posts, optimized for platforms like Instagram, Facebook, and Pinterest. This includes:\n\n* Consistent design elements for brand recognition\n* Editable files for future updates\n* 2 rounds of revision\n\n✅ 𝗦𝗜𝗡𝗚𝗟𝗘 𝗟𝗔𝗡𝗗𝗜𝗡𝗚 𝗣𝗔𝗚𝗘\nA single, high-impact landing page to showcase your brand online. This includes:\n\n* Custom design for desktop and mobile\n* User experience (UX) and user interface (UI) design\n* Basic SEO structure\n* 2 rounds of revision\n\n✅ 𝗣𝗥𝗢𝗝𝗘𝗖𝗧 𝗧𝗘𝗥𝗠𝗦:\n\n* 50% upfront installment to secure your slot and begin the project.\n* Remaining 50% due upon final project delivery.\n* Revisions included as per the project scope (details to be discussed).\n\n✅ 𝗪𝗢𝗥𝗞 𝗣𝗥𝗢𝗖𝗘𝗦𝗦 𝗔𝗡𝗗 𝗧𝗜𝗠𝗘𝗟𝗜𝗡𝗘:\n\n* Project Initiation (Upfront Payment, Briefing, and Research)\n* Concept Development (Initial Drafts and Client Feedback)\n* Refinement (Incorporating Feedback and Finalizing Designs)\n* Final Review and Handover (Final Files Delivery)\n* Completion and Remaining Payment\n\nLooking forward to collaborating and building an impactful brand together. Please let me know if you have any questions or if there’s anything specific you’d like us to include.\n\nBest,\nStudio Moara\n",
+   "revisions": 3,
+   "concepts": 3,
+   "url": "/studiomoara/services/397373/Essential-F-B-Branding-Package",
+   "examples": [
+    {
+     "id": 1194278355,
+     "projectId": 209812585,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/23d929209812585.670cebf967a52.gif",
+     "url": "https://www.behance.net/gallery/209812585/Bakery-Brand-Identity-Logo-Design-for-Cafes/modules/1194278355",
+     "flexHeight": 56.333333333333336,
+     "flexWidth": 461.53846153846155,
+     "project": {
+      "name": "Bakery Brand Identity & Logo Design for Cafes",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/23d929209812585.670cebf967a52.gif",
+       "width": 600,
+       "height": 338
+      },
+      "size_disp_still": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp_still/23d929209812585.670cebf967a52.gif",
+       "width": 600,
+       "height": 338
+      },
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/23d929209812585.670cebf967a52.gif",
+       "width": 1124,
+       "height": 632
+      },
+      "size_632_still": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/632_still/23d929209812585.670cebf967a52.gif",
+       "width": 1124,
+       "height": 632
+      },
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/23d929209812585.670cebf967a52.gif",
+       "width": 562,
+       "height": 316
+      },
+      "size_316_still": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/316_still/23d929209812585.670cebf967a52.gif",
+       "width": 562,
+       "height": 316
+      },
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/23d929209812585.670cebf967a52.gif",
+       "width": 281,
+       "height": 158
+      },
+      "size_158_still": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/158_still/23d929209812585.670cebf967a52.gif",
+       "width": 281,
+       "height": 158
+      }
+     }
+    },
+    {
+     "id": 1194278351,
+     "projectId": 209812585,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9af400209812585.670cebf966ce3.png",
+     "url": "https://www.behance.net/gallery/209812585/Bakery-Brand-Identity-Logo-Design-for-Cafes/modules/1194278351",
+     "flexHeight": 55.50000000000001,
+     "flexWidth": 468.4684684684685,
+     "project": {
+      "name": "Bakery Brand Identity & Logo Design for Cafes",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9af400209812585.670cebf966ce3.png",
+       "width": 600,
+       "height": 333
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/9af400209812585.670cebf966ce3.png",
+       "width": 1138,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/9af400209812585.670cebf966ce3.png",
+       "width": 569,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/9af400209812585.670cebf966ce3.png",
+       "width": 284,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 206383585,
+     "__typename": "Project",
+     "url": "https://www.behance.net/gallery/206383585/Boho-Chic-Theme-Hair-Care-Branding",
+     "name": "Boho Chic Theme Hair Care Branding",
+     "covers": {
+      "size_202": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/202/fc46e8206383585.Y3JvcCwyODgwLDIyNTIsMCwxNA.png"
+      },
+      "size_404": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/404/fc46e8206383585.Y3JvcCwyODgwLDIyNTIsMCwxNA.png"
+      },
+      "size_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/808/fc46e8206383585.Y3JvcCwyODgwLDIyNTIsMCwxNA.png"
+      },
+      "size_max_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/fc46e8206383585.Y3JvcCwyODgwLDIyNTIsMCwxNA.png"
+      }
+     }
+    },
+    {
+     "id": 1202064645,
+     "projectId": 211454563,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/049d9a211454563.672331a750080.png",
+     "url": "https://www.behance.net/gallery/211454563/Sport-Branding-Visual-Identity-Mascot-Design/modules/1202064645",
+     "flexHeight": 67.66666666666666,
+     "flexWidth": 384.23645320197045,
+     "project": {
+      "name": "Sport Branding & Visual Identity Mascot Design",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/049d9a211454563.672331a750080.png",
+       "width": 600,
+       "height": 406
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/049d9a211454563.672331a750080.png",
+       "width": 933,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/049d9a211454563.672331a750080.png",
+       "width": 467,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/049d9a211454563.672331a750080.png",
+       "width": 233,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 205850213,
+     "__typename": "Project",
+     "url": "https://www.behance.net/gallery/205850213/Mens-Apparel-Brands-Clothing-Branding",
+     "name": "Men's Apparel Brands - Clothing Branding",
+     "covers": {
+      "size_202": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/202/5e163d205850213.Y3JvcCwyMTU0LDE2ODUsMzY3LDA.png"
+      },
+      "size_404": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/404/5e163d205850213.Y3JvcCwyMTU0LDE2ODUsMzY3LDA.png"
+      },
+      "size_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/808/5e163d205850213.Y3JvcCwyMTU0LDE2ODUsMzY3LDA.png"
+      },
+      "size_max_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/5e163d205850213.Y3JvcCwyMTU0LDE2ODUsMzY3LDA.png"
+      }
+     }
+    },
+    {
+     "id": 205183137,
+     "__typename": "Project",
+     "url": "https://www.behance.net/gallery/205183137/Branding-Design-for-Architecture-Firm-by-Studio-Moara",
+     "name": "Branding Design for Architecture Firm by Studio Moara",
+     "covers": {
+      "size_202": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/202/8b674e205183137.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+      },
+      "size_404": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/404/8b674e205183137.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+      },
+      "size_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/808/8b674e205183137.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+      },
+      "size_max_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/8b674e205183137.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+      }
+     }
+    },
+    {
+     "id": 1202064635,
+     "projectId": 211454563,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/3f577c211454563.672331a74dd68.png",
+     "url": "https://www.behance.net/gallery/211454563/Sport-Branding-Visual-Identity-Mascot-Design/modules/1202064635",
+     "flexHeight": 66,
+     "flexWidth": 393.93939393939394,
+     "project": {
+      "name": "Sport Branding & Visual Identity Mascot Design",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/1cd8da211454563.Y3JvcCwxMjEyLDk0OCw5Myww.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/3f577c211454563.672331a74dd68.png",
+       "width": 600,
+       "height": 396
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/3f577c211454563.672331a74dd68.png",
+       "width": 958,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/3f577c211454563.672331a74dd68.png",
+       "width": 479,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/3f577c211454563.672331a74dd68.png",
+       "width": 239,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1194278357,
+     "projectId": 209812585,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/6fd661209812585.670cebf96828a.png",
+     "url": "https://www.behance.net/gallery/209812585/Bakery-Brand-Identity-Logo-Design-for-Cafes/modules/1194278357",
+     "flexHeight": 67.66666666666666,
+     "flexWidth": 384.23645320197045,
+     "project": {
+      "name": "Bakery Brand Identity & Logo Design for Cafes",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/6fd661209812585.670cebf96828a.png",
+       "width": 600,
+       "height": 406
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/6fd661209812585.670cebf96828a.png",
+       "width": 933,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/6fd661209812585.670cebf96828a.png",
+       "width": 467,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/6fd661209812585.670cebf96828a.png",
+       "width": 233,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1194278377,
+     "projectId": 209812585,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9ebe42209812585.670cebf96c274.png",
+     "url": "https://www.behance.net/gallery/209812585/Bakery-Brand-Identity-Logo-Design-for-Cafes/modules/1194278377",
+     "flexHeight": 55.50000000000001,
+     "flexWidth": 468.4684684684685,
+     "project": {
+      "name": "Bakery Brand Identity & Logo Design for Cafes",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9ebe42209812585.670cebf96c274.png",
+       "width": 600,
+       "height": 333
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/9ebe42209812585.670cebf96c274.png",
+       "width": 1138,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/9ebe42209812585.670cebf96c274.png",
+       "width": 569,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/9ebe42209812585.670cebf96c274.png",
+       "width": 284,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1194278361,
+     "projectId": 209812585,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/285b80209812585.670cebf968d2d.png",
+     "url": "https://www.behance.net/gallery/209812585/Bakery-Brand-Identity-Logo-Design-for-Cafes/modules/1194278361",
+     "flexHeight": 67.66666666666666,
+     "flexWidth": 384.23645320197045,
+     "project": {
+      "name": "Bakery Brand Identity & Logo Design for Cafes",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/285b80209812585.670cebf968d2d.png",
+       "width": 600,
+       "height": 406
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/285b80209812585.670cebf968d2d.png",
+       "width": 933,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/285b80209812585.670cebf968d2d.png",
+       "width": 467,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/285b80209812585.670cebf968d2d.png",
+       "width": 233,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1194278387,
+     "projectId": 209812585,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/02e8ca209812585.670cebf96e003.png",
+     "url": "https://www.behance.net/gallery/209812585/Bakery-Brand-Identity-Logo-Design-for-Cafes/modules/1194278387",
+     "flexHeight": 55.50000000000001,
+     "flexWidth": 468.4684684684685,
+     "project": {
+      "name": "Bakery Brand Identity & Logo Design for Cafes",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/c00449209812585.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/02e8ca209812585.670cebf96e003.png",
+       "width": 600,
+       "height": 333
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/02e8ca209812585.670cebf96e003.png",
+       "width": 1138,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/02e8ca209812585.670cebf96e003.png",
+       "width": 569,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/02e8ca209812585.670cebf96e003.png",
+       "width": 284,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1178260889,
+     "projectId": 207476349,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/847388207476349.66deb09d2fbfa.png",
+     "url": "https://www.behance.net/gallery/207476349/Mascot-Logos-and-School-Branding/modules/1178260889",
+     "flexHeight": 50,
+     "flexWidth": 520,
+     "project": {
+      "name": "Mascot Logos and School Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/847388207476349.66deb09d2fbfa.png",
+       "width": 600,
+       "height": 233
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/847388207476349.66deb09d2fbfa.png",
+       "width": 1625,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/847388207476349.66deb09d2fbfa.png",
+       "width": 813,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/847388207476349.66deb09d2fbfa.png",
+       "width": 406,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1178260885,
+     "projectId": 207476349,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/369b3a207476349.66deb09d2ebb0.png",
+     "url": "https://www.behance.net/gallery/207476349/Mascot-Logos-and-School-Branding/modules/1178260885",
+     "flexHeight": 63.5,
+     "flexWidth": 409.4488188976378,
+     "project": {
+      "name": "Mascot Logos and School Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/369b3a207476349.66deb09d2ebb0.png",
+       "width": 600,
+       "height": 381
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/369b3a207476349.66deb09d2ebb0.png",
+       "width": 996,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/369b3a207476349.66deb09d2ebb0.png",
+       "width": 498,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/369b3a207476349.66deb09d2ebb0.png",
+       "width": 249,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1178260875,
+     "projectId": 207476349,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/899acd207476349.66deb09d2c863.png",
+     "url": "https://www.behance.net/gallery/207476349/Mascot-Logos-and-School-Branding/modules/1178260875",
+     "flexHeight": 67.66666666666666,
+     "flexWidth": 384.23645320197045,
+     "project": {
+      "name": "Mascot Logos and School Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/899acd207476349.66deb09d2c863.png",
+       "width": 600,
+       "height": 406
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/899acd207476349.66deb09d2c863.png",
+       "width": 933,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/899acd207476349.66deb09d2c863.png",
+       "width": 467,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/899acd207476349.66deb09d2c863.png",
+       "width": 233,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1178260877,
+     "projectId": 207476349,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/aec7bb207476349.66deb09d2cfde.png",
+     "url": "https://www.behance.net/gallery/207476349/Mascot-Logos-and-School-Branding/modules/1178260877",
+     "flexHeight": 57.166666666666664,
+     "flexWidth": 454.81049562682216,
+     "project": {
+      "name": "Mascot Logos and School Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/52faca207476349.Y3JvcCwxOTgzLDE1NTEsNDY2LDY4.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/aec7bb207476349.66deb09d2cfde.png",
+       "width": 600,
+       "height": 343
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/aec7bb207476349.66deb09d2cfde.png",
+       "width": 1104,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/aec7bb207476349.66deb09d2cfde.png",
+       "width": 552,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/aec7bb207476349.66deb09d2cfde.png",
+       "width": 276,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1175080717,
+     "projectId": 206937393,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/8e42b7206937393.66d56ac411f0e.png",
+     "url": "https://www.behance.net/gallery/206937393/Mascot-Logo-and-Branding-Kit-for-Gelateru/modules/1175080717",
+     "flexHeight": 70.5,
+     "flexWidth": 368.79432624113474,
+     "project": {
+      "name": "Mascot Logo and Branding Kit for Gelateru",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/8e42b7206937393.66d56ac411f0e.png",
+       "width": 600,
+       "height": 423
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/8e42b7206937393.66d56ac411f0e.png",
+       "width": 897,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/8e42b7206937393.66d56ac411f0e.png",
+       "width": 448,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/8e42b7206937393.66d56ac411f0e.png",
+       "width": 224,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1175080705,
+     "projectId": 206937393,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/801667206937393.66d56ac40f744.png",
+     "url": "https://www.behance.net/gallery/206937393/Mascot-Logo-and-Branding-Kit-for-Gelateru/modules/1175080705",
+     "flexHeight": 59,
+     "flexWidth": 440.6779661016949,
+     "project": {
+      "name": "Mascot Logo and Branding Kit for Gelateru",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/801667206937393.66d56ac40f744.png",
+       "width": 600,
+       "height": 354
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/801667206937393.66d56ac40f744.png",
+       "width": 1071,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/801667206937393.66d56ac40f744.png",
+       "width": 535,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/801667206937393.66d56ac40f744.png",
+       "width": 268,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1175080693,
+     "projectId": 206937393,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9b943c206937393.66d56ac40d154.png",
+     "url": "https://www.behance.net/gallery/206937393/Mascot-Logo-and-Branding-Kit-for-Gelateru/modules/1175080693",
+     "flexHeight": 50,
+     "flexWidth": 520,
+     "project": {
+      "name": "Mascot Logo and Branding Kit for Gelateru",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/499880206937393.Y3JvcCwxNzA5LDEzMzcsNTg0LDE3Mw.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9b943c206937393.66d56ac40d154.png",
+       "width": 600,
+       "height": 250
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/9b943c206937393.66d56ac40d154.png",
+       "width": 1516,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/9b943c206937393.66d56ac40d154.png",
+       "width": 758,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/9b943c206937393.66d56ac40d154.png",
+       "width": 379,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1178220595,
+     "projectId": 207469139,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/072f0b207469139.66de969335bb9.png",
+     "url": "https://www.behance.net/gallery/207469139/Packaging-Design-and-Mascot-Logo-Branding/modules/1178220595",
+     "flexHeight": 50,
+     "flexWidth": 520,
+     "project": {
+      "name": "Packaging Design and Mascot Logo Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/072f0b207469139.66de969335bb9.png",
+       "width": 600,
+       "height": 225
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/072f0b207469139.66de969335bb9.png",
+       "width": 1687,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/072f0b207469139.66de969335bb9.png",
+       "width": 843,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/072f0b207469139.66de969335bb9.png",
+       "width": 422,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1178220611,
+     "projectId": 207469139,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d1e52f207469139.66de96933895e.png",
+     "url": "https://www.behance.net/gallery/207469139/Packaging-Design-and-Mascot-Logo-Branding/modules/1178220611",
+     "flexHeight": 75,
+     "flexWidth": 346.6666666666667,
+     "project": {
+      "name": "Packaging Design and Mascot Logo Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/d1e52f207469139.66de96933895e.png",
+       "width": 600,
+       "height": 450
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/d1e52f207469139.66de96933895e.png",
+       "width": 843,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/d1e52f207469139.66de96933895e.png",
+       "width": 421,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/d1e52f207469139.66de96933895e.png",
+       "width": 211,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1178220581,
+     "projectId": 207469139,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/e74a84207469139.66de969332c5c.png",
+     "url": "https://www.behance.net/gallery/207469139/Packaging-Design-and-Mascot-Logo-Branding/modules/1178220581",
+     "flexHeight": 55.00000000000001,
+     "flexWidth": 472.72727272727275,
+     "project": {
+      "name": "Packaging Design and Mascot Logo Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/e74a84207469139.66de969332c5c.png",
+       "width": 600,
+       "height": 330
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/e74a84207469139.66de969332c5c.png",
+       "width": 1148,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/e74a84207469139.66de969332c5c.png",
+       "width": 574,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/e74a84207469139.66de969332c5c.png",
+       "width": 287,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1184614849,
+     "projectId": 207469139,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9e6a9c207469139.66f10c2d1cff0.png",
+     "url": "https://www.behance.net/gallery/207469139/Packaging-Design-and-Mascot-Logo-Branding/modules/1184614849",
+     "flexHeight": 58.5,
+     "flexWidth": 444.44444444444446,
+     "project": {
+      "name": "Packaging Design and Mascot Logo Branding",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/3a189d207469139.Y3JvcCw4MDgsNjMyLDAsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/9e6a9c207469139.66f10c2d1cff0.png",
+       "width": 600,
+       "height": 351
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/9e6a9c207469139.66f10c2d1cff0.png",
+       "width": 1080,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/9e6a9c207469139.66f10c2d1cff0.png",
+       "width": 540,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/9e6a9c207469139.66f10c2d1cff0.png",
+       "width": 270,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1164973455,
+     "projectId": 205212707,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/7c4154205212707.66b69a0144a88.png",
+     "url": "https://www.behance.net/gallery/205212707/Coffee-Shop-Branding-and-Illustration-Exploration/modules/1164973455",
+     "flexHeight": 112.5,
+     "flexWidth": 231.11111111111111,
+     "project": {
+      "name": "Coffee Shop Branding and Illustration Exploration",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/7c4154205212707.66b69a0144a88.png",
+       "width": 600,
+       "height": 675
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/7c4154205212707.66b69a0144a88.png",
+       "width": 562,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/7c4154205212707.66b69a0144a88.png",
+       "width": 281,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/7c4154205212707.66b69a0144a88.png",
+       "width": 140,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1164973451,
+     "projectId": 205212707,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/e788a0205212707.66b69a0143f4a.png",
+     "url": "https://www.behance.net/gallery/205212707/Coffee-Shop-Branding-and-Illustration-Exploration/modules/1164973451",
+     "flexHeight": 56.333333333333336,
+     "flexWidth": 461.53846153846155,
+     "project": {
+      "name": "Coffee Shop Branding and Illustration Exploration",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/e788a0205212707.66b69a0143f4a.png",
+       "width": 600,
+       "height": 338
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/e788a0205212707.66b69a0143f4a.png",
+       "width": 1124,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/e788a0205212707.66b69a0143f4a.png",
+       "width": 562,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/e788a0205212707.66b69a0143f4a.png",
+       "width": 281,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1164973457,
+     "projectId": 205212707,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/ff41b7205212707.66b69a0144f3b.png",
+     "url": "https://www.behance.net/gallery/205212707/Coffee-Shop-Branding-and-Illustration-Exploration/modules/1164973457",
+     "flexHeight": 74.16666666666667,
+     "flexWidth": 350.561797752809,
+     "project": {
+      "name": "Coffee Shop Branding and Illustration Exploration",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/ff41b7205212707.66b69a0144f3b.png",
+       "width": 600,
+       "height": 445
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/ff41b7205212707.66b69a0144f3b.png",
+       "width": 852,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/ff41b7205212707.66b69a0144f3b.png",
+       "width": 426,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/ff41b7205212707.66b69a0144f3b.png",
+       "width": 213,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1164973449,
+     "projectId": 205212707,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/59ccd0205212707.66b69a014388b.png",
+     "url": "https://www.behance.net/gallery/205212707/Coffee-Shop-Branding-and-Illustration-Exploration/modules/1164973449",
+     "flexHeight": 66.66666666666666,
+     "flexWidth": 390,
+     "project": {
+      "name": "Coffee Shop Branding and Illustration Exploration",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/520958205212707.Y3JvcCwxMTkyLDkzMywxMDMsMA.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/59ccd0205212707.66b69a014388b.png",
+       "width": 600,
+       "height": 400
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/59ccd0205212707.66b69a014388b.png",
+       "width": 949,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/59ccd0205212707.66b69a014388b.png",
+       "width": 474,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/59ccd0205212707.66b69a014388b.png",
+       "width": 237,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1184622233,
+     "projectId": 208549977,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/297d96208549977.66f1117da8014.png",
+     "url": "https://www.behance.net/gallery/208549977/Branding-for-Viblux-SaaS-Social-Media/modules/1184622233",
+     "flexHeight": 81.16666666666667,
+     "flexWidth": 320.3285420944558,
+     "project": {
+      "name": "Branding for Viblux - SaaS Social Media",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/297d96208549977.66f1117da8014.png",
+       "width": 600,
+       "height": 487
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/297d96208549977.66f1117da8014.png",
+       "width": 778,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/297d96208549977.66f1117da8014.png",
+       "width": 389,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/297d96208549977.66f1117da8014.png",
+       "width": 195,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1184622213,
+     "projectId": 208549977,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/82c6bd208549977.66f1117da35c4.png",
+     "url": "https://www.behance.net/gallery/208549977/Branding-for-Viblux-SaaS-Social-Media/modules/1184622213",
+     "flexHeight": 56.166666666666664,
+     "flexWidth": 462.9080118694362,
+     "project": {
+      "name": "Branding for Viblux - SaaS Social Media",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/82c6bd208549977.66f1117da35c4.png",
+       "width": 600,
+       "height": 337
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/82c6bd208549977.66f1117da35c4.png",
+       "width": 1125,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/82c6bd208549977.66f1117da35c4.png",
+       "width": 563,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/82c6bd208549977.66f1117da35c4.png",
+       "width": 281,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1184622237,
+     "projectId": 208549977,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/94b4f6208549977.66f1117da85e1.png",
+     "url": "https://www.behance.net/gallery/208549977/Branding-for-Viblux-SaaS-Social-Media/modules/1184622237",
+     "flexHeight": 67.66666666666666,
+     "flexWidth": 384.23645320197045,
+     "project": {
+      "name": "Branding for Viblux - SaaS Social Media",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/94b4f6208549977.66f1117da85e1.png",
+       "width": 600,
+       "height": 406
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/94b4f6208549977.66f1117da85e1.png",
+       "width": 934,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/94b4f6208549977.66f1117da85e1.png",
+       "width": 467,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/94b4f6208549977.66f1117da85e1.png",
+       "width": 233,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    },
+    {
+     "id": 1184622239,
+     "projectId": 208549977,
+     "__typename": "ImageModule",
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/4ec815208549977.66f1117da8bfe.png",
+     "url": "https://www.behance.net/gallery/208549977/Branding-for-Viblux-SaaS-Social-Media/modules/1184622239",
+     "flexHeight": 67.66666666666666,
+     "flexWidth": 384.23645320197045,
+     "project": {
+      "name": "Branding for Viblux - SaaS Social Media",
+      "covers": {
+       "size_202": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_404": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       },
+       "size_max_808": {
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b242c8208549977.Y3JvcCwyNzIwLDIxMjgsMCww.png"
+       }
+      }
+     },
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/4ec815208549977.66f1117da8bfe.png",
+       "width": 600,
+       "height": 406
+      },
+      "size_disp_still": null,
+      "size_max_632": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/4ec815208549977.66f1117da8bfe.png",
+       "width": 934,
+       "height": 632
+      },
+      "size_632_still": null,
+      "size_max_316": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/4ec815208549977.66f1117da8bfe.png",
+       "width": 467,
+       "height": 316
+      },
+      "size_316_still": null,
+      "size_max_158": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/4ec815208549977.66f1117da8bfe.png",
+       "width": 233,
+       "height": 158
+      },
+      "size_158_still": null
+     }
+    }
+   ],
+   "user": {
+    "id": 1260317651,
+    "username": "studiomoara",
+    "displayName": "Studio Moara",
+    "country": "Indonesia",
+    "location": "Malang, Indonesia",
+    "isResponsiveToHiring": false,
+    "url": "https://www.behance.net/studiomoara",
+    "images": {
+     "size_50": {
+      "url": "https://pps.services.adobe.com/api/profile/678B27FE6278796A0A495EF9@AdobeID/image/357fc6d8-306d-452d-96ac-b1ba11945087/50"
+     }
+    },
+    "freelanceProjectUserInfo": {
+     "completedProjectCount": 215,
+     "fullyPaidProjectCount": 215,
+     "canceledProjectCount": 0,
+     "reviewCount": 33
+    },
+    "creatorPro": {
+     "initialSubscriptionDate": "2024-08-22 10:12:19",
+     "isActive": true
+    },
+    "recruiterPro": {
+     "isActive": false
+    }
+   }
+  }
+ }
+}

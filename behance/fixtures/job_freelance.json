@@ -1,0 +1,88 @@
+{
+ "data": {
+  "freelanceBriefPublicInfo": {
+   "additionalDetails": "####",
+   "applicantCount": 0,
+   "appliedOnDate": null,
+   "isSaved": false,
+   "title": "Copywriting and Translation for Persuasive Target-Language Content",
+   "budgetMax": 250000,
+   "budgetMin": 100000,
+   "categories": [
+    {
+     "id": 42,
+     "name": "Copywriting"
+    }
+   ],
+   "candidateInfo": "####",
+   "company": "",
+   "companyLogo": null,
+   "companyUrl": "",
+   "currency": "USD",
+   "description": "I need an experienced professional to combine copywriting and translation for existing content. The work includes accurately translating source material, preserving its tone, nuance, and intent, adapting idioms and cultural references, improving readability and engagement, and proofreading for grammar and style consistency. The final copy must be clear, persuasive, natural-sounding, and appropriate for the intended audience.",
+   "deliverables": "####",
+   "designStyle": "####",
+   "expirationDate": 1797465124,
+   "id": 578521,
+   "oid": "1ZcRon5_EeI7psC-cV6g_Q",
+   "isClosed": false,
+   "type": "USER_CREATED",
+   "hiringContact": {
+    "id": null,
+    "creatorPro": {
+     "isActive": false,
+     "initialSubscriptionDate": null
+    },
+    "displayName": "",
+    "hasDefaultImage": false,
+    "isVerifiedRecruiterOrganization": false,
+    "recruiterPro": {
+     "isActive": false
+    },
+    "url": "",
+    "images": {
+     "allAvailable": [
+      {
+       "url": "https://pps.services.adobe.com/api/profile/1B2946C26B10AE4A0A495FE2@AdobeID/image/743888c5-3f09-4d4e-b053-0d2c7b555050/50",
+       "width": 50,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/1B2946C26B10AE4A0A495FE2@AdobeID/image/743888c5-3f09-4d4e-b053-0d2c7b555050/100",
+       "width": 100,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/1B2946C26B10AE4A0A495FE2@AdobeID/image/743888c5-3f09-4d4e-b053-0d2c7b555050/115",
+       "width": 115,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/1B2946C26B10AE4A0A495FE2@AdobeID/image/743888c5-3f09-4d4e-b053-0d2c7b555050/230",
+       "width": 230,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/1B2946C26B10AE4A0A495FE2@AdobeID/image/743888c5-3f09-4d4e-b053-0d2c7b555050/138",
+       "width": 138,
+       "type": "JPG"
+      },
+      {
+       "url": "https://pps.services.adobe.com/api/profile/1B2946C26B10AE4A0A495FE2@AdobeID/image/743888c5-3f09-4d4e-b053-0d2c7b555050/276",
+       "width": 276,
+       "type": "JPG"
+      }
+     ]
+    },
+    "isCommissionedProjectHirer": false,
+    "socialReferences": []
+   },
+   "aiAssistedContent": true,
+   "aiDisclosureText": "The hirer used AI assistance to help expand and refine this job description.",
+   "url": "https://www.behance.net/joblist/freelance/578521/Copywriting-and-Translation-for-Persuasive-Target-Language-Content",
+   "attachedFiles": [],
+   "appliedOn": null
+  },
+  "viewer": null
+ }
+}

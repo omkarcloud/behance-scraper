@@ -1,0 +1,78 @@
+query GetAppreciatedProjects($username: String, $after: String) {
+    user(username: $username) {
+      appreciatedProjects(first: 24, after: $after) {
+        nodes {
+          __typename
+          colors {
+            r
+            g
+            b
+          }
+          covers {
+            size_202 {
+              url
+            }
+            size_404 {
+              url
+            }
+            size_808 {
+              url
+            }
+          }
+          slug
+          id
+          oid
+          name
+          url
+          owners {
+            ...OwnerFields
+            images {
+              size_50 {
+                url
+              }
+            }
+          }
+          stats {
+            appreciations {
+              all
+            }
+            views {
+              all
+            }
+          }
+        }
+        pageInfo {
+          endCursor
+          hasNextPage
+        }
+      }
+    }
+  }
+fragment OwnerFields on User {
+    displayName
+    hasPremiumAccess
+    id
+    isFollowing
+    isProfileOwner
+    location
+    locationUrl
+    url
+    username
+    isMessageButtonVisible
+    availabilityInfo {
+      availabilityTimeline
+      isAvailableFullTime
+      isAvailableFreelance
+      hiringTimeline {
+        key
+        label
+      }
+    }
+    creatorPro {
+      isActive
+      initialSubscriptionDate
+    }
+    recruiterPro {
+      isActive
+    }
+  }

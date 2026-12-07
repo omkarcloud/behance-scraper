@@ -1,0 +1,80 @@
+{
+ "tags": [
+  {
+   "id": 185289859,
+   "title": "Adobe Photoshop",
+   "category": 9,
+   "category_label": "Software",
+   "category_id": 9,
+   "synonym": {
+    "tag_id": 185289859,
+    "synonym_id": 7,
+    "name": "photoshop",
+    "title": "Adobe Photoshop",
+    "url": "https://www.adobe.com/products/photoshop.html?promoid=JVLHW6X4&mv=other",
+    "download_url": "https://www.adobe.com/products/photoshop.html?promoid=JVLHW6X4&mv=other",
+    "gallery_url": "https://www.behance.net/galleries/photoshop?tracking_source=tool_icon&sdid=WG1BJMHZ&mv=other",
+    "authenticated": 1,
+    "type": 1,
+    "icon_url": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/1x/photoshop.png",
+    "icon_url_2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/2x/photoshop.png"
+   },
+   "approved": 1,
+   "url": "/search/projects?tools=185289859"
+  },
+  {
+   "id": 85992457,
+   "title": "Adobe Lightroom",
+   "category": 9,
+   "category_label": "Software",
+   "category_id": 9,
+   "synonym": {
+    "tag_id": 85992457,
+    "synonym_id": 6,
+    "name": "lightroom",
+    "title": "Adobe Lightroom",
+    "url": "http://www.adobe.com/products/photoshop-lightroom.html?promoid=J469WYBB&mv=other",
+    "download_url": "http://www.adobe.com/products/photoshop-lightroom.html?promoid=J469WYBB&mv=other",
+    "gallery_url": "https://www.behance.net/galleries/lightroom?tracking_source=tool_icon&sdid=VY36K4G4&mv=other",
+    "authenticated": 1,
+    "type": 1,
+    "icon_url": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/1x/lightroom.png",
+    "icon_url_2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/2x/lightroom.png"
+   },
+   "approved": 1,
+   "url": "/search/projects?tools=85992457"
+  },
+  {
+   "id": 97945,
+   "title": "Adobe Photoshop Elements (All Versions)",
+   "category": 9,
+   "category_label": "Software",
+   "category_id": 9,
+   "synonym": null,
+   "approved": 1,
+   "url": "/search/projects?tools=97945"
+  },
+  {
+   "id": 242908239,
+   "title": "Adobe Photoshop Sketch",
+   "category": 9,
+   "category_label": "Software",
+   "category_id": 9,
+   "synonym": {
+    "tag_id": 242908239,
+    "synonym_id": 10,
+    "name": "sketch",
+    "title": "Adobe Sketch",
+    "url": "http://on.be.net/1EvvBRb",
+    "download_url": "http://on.be.net/1EvvBRb",
+    "gallery_url": "https://www.behance.net/galleries/photoshop-sketch?tracking_source=tool_icon&sdid=YB1TGRHH&mv=other",
+    "authenticated": 0,
+    "type": 2,
+    "icon_url": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/1x/sketch.png",
+    "icon_url_2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/2x/sketch.png"
+   },
+   "approved": 1,
+   "url": "/search/projects?tools=242908239"
+  }
+ ]
+}

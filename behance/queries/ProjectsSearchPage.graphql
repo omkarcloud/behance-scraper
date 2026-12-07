@@ -1,0 +1,349 @@
+
+    query ProjectsSearchPage($query: query, $queryString: String!, $filter: SearchResultFilter, $shouldFetchRecommendedTags: Boolean!, $shouldFetchProjectCovers: Boolean!, $tagLimit: Int, $after: String, $first: Int! = 48) {
+  search(query: $query, type: PROJECT, filter: $filter, first: $first, after: $after, alwaysHasNext: true) {
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+    nodes {
+      ... on Project {
+        ...ProjectCover_Search_Project
+        __typename
+        covers {
+          size_115 {
+            url
+          }
+          size_808 {
+            url
+          }
+        }
+        canBeAddedToMoodboard
+      }
+    }
+    metaContent {
+      totalEntityCount
+      toolCard {
+        ...ProjectGridToolCard_ToolCard
+      }
+      csam {
+        isCSAMViolation
+        description
+        helpResource
+        reportingOption
+      }
+      followableTag {
+        tag {
+          id
+        }
+      }
+    }
+  }
+  viewer {
+    flags {
+      hasSeenCreatorProIntroModal
+      onboardedAsHirer
+    }
+    creatorPro {
+      isActive
+      initialSubscriptionDate
+    }
+    createdOn
+    ...PortfolioUpsellBanner_Viewer @include(if: $shouldFetchProjectCovers)
+  }
+  tagSuggestions(term: $queryString, limit: $tagLimit) @include(if: $shouldFetchRecommendedTags) {
+    ...SuggestedTagRow_SuggestedTerm
+  }
+}
+    fragment Avatar_UserImageSizes on UserImageSizes {
+  ...AvatarImage_UserImageSizes
+}
+fragment Avatar_User on User {
+  id
+  username
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment Feature_ProjectFeature on ProjectFeature {
+  url
+  name
+  featuredOn
+  isDeprecated
+  ribbon {
+    image
+    image2x
+  }
+}
+fragment Owners_User on User {
+  id
+  username
+  displayName
+  url
+  images {
+    size_50 {
+      url
+    }
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...UsersTooltip_User
+}
+fragment PaidAndFreeAssetsCountBadge_SourceFile on SourceFile {
+  __typename
+  projectId
+  title
+  sourceFileId
+  unitAmount
+  tier
+  hidden
+  hasUserPurchased
+  userId
+  creator {
+    username
+  }
+  ...SourceFileRowsContainer_SourceFile
+}
+fragment ProjectCoverNeue_ProjectFeature on ProjectFeature {
+  ...Feature_ProjectFeature
+}
+fragment ProjectCoverNeue_User on User {
+  hasPremiumAccess
+  id
+  isProfileOwner
+  url
+  username
+  ...TitleOwner_User
+}
+fragment ProjectCoverNeue_SourceFile on SourceFile {
+  ...PaidAndFreeAssetsCountBadge_SourceFile
+}
+fragment ProjectCoverNeue_Project on Project {
+  id
+  oid
+  sourceFiles {
+    ...ProjectCoverNeue_SourceFile
+  }
+  url
+  isBoosted
+  canBeBoosted
+  isFlagged
+  isPrivate
+  isOwner
+  publishedOn
+  modifiedOn
+  premium
+  slug
+  name
+  publishStatus
+  privacyLevel
+  owners {
+    ...ProjectCoverNeue_User
+  }
+  features {
+    ...ProjectCoverNeue_ProjectFeature
+  }
+  colors {
+    ...DominantColor_Colors
+  }
+  covers {
+    allAvailable(type: [WEBP, JPG]) {
+      url
+      width
+      type
+    }
+  }
+  stats {
+    appreciations {
+      all
+    }
+    views {
+      all
+    }
+  }
+}
+fragment SourceFileRowsContainer_SourceFile on SourceFile {
+  tier
+  hasUserPurchased
+  ...SourceFileRow_SourceFile
+}
+fragment UserInfo_User on User {
+  displayName
+  id
+  username
+  isActive
+  isDeleted
+  location
+  locationUrl
+  url
+  country
+  isProfileOwner
+  city
+  state
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...Avatar_User
+}
+fragment UsersTooltip_User on User {
+  displayName
+  id
+  username
+  isFollowing
+  isProfileOwner
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+  ...UserInfo_User
+  ...WideMessageButton_User
+}
+fragment DominantColor_Colors on Colors {
+  r
+  g
+  b
+}
+fragment TitleOwner_User on User {
+  ...Owners_User
+}
+fragment MessageDialogManager_User on User {
+  id
+  displayName
+  username
+  images {
+    ...AvatarImage_UserImageSizes
+  }
+  availabilityInfo {
+    isAvailableFreelance
+    budgetMin
+    enforceMinBudget
+  }
+}
+fragment MessageManager_User on User {
+  id
+  isMessageButtonVisible
+  displayName
+  username
+  ...MessageDialogManager_User
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+}
+fragment WideMessageButton_User on User {
+  firstName
+  ...MessageManager_User
+}
+fragment PortfolioUpsellBanner_Viewer on Viewer {
+  displayName
+  projects(first: 10) {
+    nodes {
+      name
+      covers {
+        size_404 {
+          url
+        }
+        allAvailable {
+          url
+          width
+          type
+        }
+      }
+    }
+  }
+}
+fragment ProjectCover_Search_Project on Project {
+  ...ProjectCoverNeue_Project
+  boostImpression {
+    boostId
+  }
+  id
+  oid
+  name
+  url
+  slug
+  owners {
+    ...TitleOwner_User
+  }
+  stats {
+    appreciations {
+      all
+    }
+    views {
+      all
+    }
+  }
+}
+fragment SuggestedTagRow_SuggestedTerm on SuggestedTerm {
+  text
+  concatenatedText
+  concatenatedTagId
+  isFollowingConcatenatedTag
+}
+fragment ProjectGridToolCard_ToolCard on ToolCard {
+  ...ToolCard_ToolCard
+}
+fragment ToolCard_ToolCard on ToolCard {
+  links {
+    text
+    url
+    type
+  }
+  cta {
+    text
+    url
+  }
+  description
+  slug
+  title
+}
+fragment SourceFileRow_SourceFile on SourceFile {
+  assetId
+  cover {
+    coverUrl
+  }
+  title
+  extension
+  currency
+  unitAmount
+  renditionUrl
+  hasUserPurchased
+  tier
+  sourceFileOid: oid
+  sourceFileId
+  projectId
+  mimeType
+  category
+  licenseType
+  size
+  userId
+  creator {
+    username
+  }
+}

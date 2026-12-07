@@ -1,0 +1,13 @@
+{
+ "data": {
+  "user": {
+   "profileProjects": {
+    "pageInfo": {
+     "endCursor": null,
+     "hasNextPage": false
+    },
+    "nodes": []
+   }
+  }
+ }
+}

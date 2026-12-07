@@ -1,0 +1,223 @@
+{
+ "team": {
+  "id": 473537,
+  "name": "Team Opedia",
+  "url": "https://www.behance.net/team_opedia",
+  "display_name": "Team Opedia",
+  "website": "opediastudio.com",
+  "slug": "team_opedia",
+  "images": {
+   "50": "https://mir-s3-cdn-cf.behance.net/team/50/7fbc07473537.63fef61d3738e.jpg",
+   "100": "https://mir-s3-cdn-cf.behance.net/team/100/7fbc07473537.63fef61d3738e.jpg",
+   "115": "https://mir-s3-cdn-cf.behance.net/team/115/7fbc07473537.63fef61d3738e.jpg",
+   "230": "https://mir-s3-cdn-cf.behance.net/team/230/7fbc07473537.63fef61d3738e.jpg",
+   "138": "https://mir-s3-cdn-cf.behance.net/team/138/7fbc07473537.63fef61d3738e.jpg",
+   "276": "https://mir-s3-cdn-cf.behance.net/team/276/7fbc07473537.63fef61d3738e.jpg"
+  },
+  "has_default_image": false,
+  "location": "Dhaka, Bangladesh",
+  "location_link": "/search?content=teams&sort=appreciations&country=BD&city=Dhaka",
+  "state": "",
+  "country": "Bangladesh",
+  "city": "Dhaka",
+  "created_on": 1677652499,
+  "featured_on": 0,
+  "is_following": 0,
+  "about": "Welcome to our team! 👋\r\nWe are a group of passionate and dedicated creatives who thrive on collaboration and pushing the boundaries of design. Together, we bring a diverse range of skills and experiences to every project we take on, from branding and web design to motion graphics and animation.\r\n\r\nWe believe that the best ideas come from a blend of different perspectives and backgrounds, and we work together to challenge each other and constantly improve our craft. Our process is rooted in collaboration and communication, and we always strive to exceed our clients' expectations while staying true to our creative vision.",
+  "is_verified": 0,
+  "invite_only": 1,
+  "stats": {
+   "members": 8,
+   "projects": 377,
+   "wips": 0,
+   "followers": 190,
+   "appreciations": 87146,
+   "views": 1815949,
+   "hideFollowing": true,
+   "jobs": 0
+  },
+  "features": [
+   {
+    "projects": [
+     {
+      "id": 178000641,
+      "featured_on": 1728844206
+     },
+     {
+      "id": 199017475,
+      "featured_on": 1749398413
+     },
+     {
+      "id": 206386095,
+      "featured_on": 1756058426
+     },
+     {
+      "id": 248286623,
+      "featured_on": 1793572206
+     },
+     {
+      "id": 191856583,
+      "featured_on": 1708812008
+     },
+     {
+      "id": 211291009,
+      "featured_on": 1744151445
+     }
+    ],
+    "site": {
+     "id": 29,
+     "parent_id": 2,
+     "name": "Branding",
+     "key": "branding",
+     "icon": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/square/1x/gallery-2.png?cb=264615658",
+     "app_icon": "?cb=264615658",
+     "domain": "brandingserved.com",
+     "url": "https://www.behance.net/galleries/graphic-design/branding",
+     "ribbon": {
+      "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/graphic-design.png?cb=264615658",
+      "image_2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/graphic-design@2x.png?cb=264615658",
+      "image_3x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/3x/graphic-design@3x.png?cb=264615658"
+     }
+    },
+    "num_of_projects": 6
+   },
+   {
+    "projects": [
+     {
+      "id": 178000641,
+      "featured_on": 1696888813
+     }
+    ],
+    "site": {
+     "id": 309,
+     "parent_id": 0,
+     "name": "Stock",
+     "key": "stock",
+     "icon": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/square/1x/stock.png?cb=264615658",
+     "app_icon": "?cb=264615658",
+     "domain": "",
+     "url": "https://www.behance.net/galleries/Stock",
+     "ribbon": {
+      "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/stock.png?cb=264615658",
+      "image_2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/stock@2x.png?cb=264615658",
+      "image_3x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/3x/stock@3x.png?cb=264615658"
+     }
+    }
+   },
+   {
+    "projects": [
+     {
+      "id": 191856583,
+      "featured_on": 1741339815
+     },
+     {
+      "id": 199017475,
+      "featured_on": 1761136223
+     },
+     {
+      "id": 206386095,
+      "featured_on": 1763256605
+     },
+     {
+      "id": 211291009,
+      "featured_on": 1784529015
+     }
+    ],
+    "site": {
+     "id": 297,
+     "parent_id": 0,
+     "name": "Illustrator",
+     "key": "illustrator",
+     "icon": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/square/1x/illustrator.png?cb=264615658",
+     "app_icon": "?cb=264615658",
+     "domain": "",
+     "url": "https://www.behance.net/galleries/Illustrator",
+     "ribbon": {
+      "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/illustrator.png?cb=264615658",
+      "image_2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/illustrator@2x.png?cb=264615658",
+      "image_3x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/3x/illustrator@3x.png?cb=264615658"
+     }
+    },
+    "num_of_projects": 4
+   }
+  ],
+  "is_member": 0,
+  "links": [
+   {
+    "title": "WhatsApp",
+    "url": "https://wa.me/message/IIZIS2QQIYUPG1"
+   },
+   {
+    "title": "Opedia Assets",
+    "url": "https://www.behance.net/OpediaStudio/assets"
+   },
+   {
+    "title": "Services",
+    "url": "https://www.behance.net/OpediaStudio/services"
+   }
+  ],
+  "social_links": [
+   {
+    "social_id": 2,
+    "url": "http://facebook.com/Opediatech",
+    "service_name": "Facebook",
+    "value": "Opediatech",
+    "can_be_verified": false,
+    "is_verified": false,
+    "isFacebook": true,
+    "social_network_type": "isFacebook"
+   },
+   {
+    "social_id": 3,
+    "url": "http://dribbble.com/opedia_studio",
+    "service_name": "Dribbble",
+    "value": "opedia_studio",
+    "can_be_verified": false,
+    "is_verified": false,
+    "isDribbble": true,
+    "social_network_type": "isDribbble"
+   },
+   {
+    "social_id": 4,
+    "url": "http://linkedin.com/in/company/opedia-technologies-limited/",
+    "service_name": "LinkedIn",
+    "value": "company/opedia-technologies-limited/",
+    "can_be_verified": true,
+    "is_verified": false,
+    "isLinkedIn": true,
+    "social_network_type": "isLinkedIn"
+   },
+   {
+    "social_id": 1,
+    "url": "http://twitter.com/opedia_tech",
+    "service_name": "Twitter",
+    "value": "opedia_tech",
+    "can_be_verified": true,
+    "is_verified": false,
+    "isTwitter": true,
+    "social_network_type": "isTwitter"
+   },
+   {
+    "social_id": 12,
+    "url": "http://instagram.com/opedia_technologies",
+    "service_name": "Instagram",
+    "value": "opedia_technologies",
+    "can_be_verified": true,
+    "is_verified": false,
+    "isInstagram": true,
+    "social_network_type": "isInstagram"
+   },
+   {
+    "social_id": 13,
+    "url": "http://medium.com/@OpediaStudio",
+    "service_name": "Medium",
+    "value": "OpediaStudio",
+    "can_be_verified": false,
+    "is_verified": false,
+    "isMedium": true,
+    "social_network_type": "isMedium"
+   }
+  ],
+  "has_social_links": true
+ }
+}

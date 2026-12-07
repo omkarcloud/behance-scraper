@@ -1,0 +1,234 @@
+
+    query HireFreelancersUsers($query: query, $filter: SearchResultFilter, $first: Int!, $after: String, $category: Int, $projectsCount: Int! = 4, $isFeatureHireBrowseUserRow: Boolean! = true, $includeFeaturedRibbons: Boolean = false) {
+  search(query: $query, type: USER, filter: $filter, first: $first, after: $after, alwaysHasNext: true) {
+    ...HireUsersGrid_UsersFragment
+  }
+}
+    fragment BeImage_ImageRendition on ImageRendition {
+  url
+  width
+  type
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment ProjectRibbonOverlay_ProjectFragment on Project {
+  isFeatured
+  features {
+    name
+    ribbon {
+      image
+      image2x
+    }
+  }
+}
+fragment UserRow_FreelanceUser on User {
+  id
+  displayName
+  username
+  url
+  location
+  occupation
+  isFeaturedFreelancer
+  isProfileOwner
+  topTools {
+    title
+  }
+  workExperiences {
+    position
+    organization
+    startDate
+    endDate
+  }
+  educations {
+    schoolName
+    degree
+    endDate
+  }
+  availabilityInfo {
+    hiringTimeline {
+      label
+    }
+    categories(orderByCategory: $category, orderByQuery: $query) {
+      name
+    }
+    isAvailableFullTime
+  }
+  features @include(if: $includeFeaturedRibbons) {
+    __typename
+  }
+  projects(first: $projectsCount, query: $query, filter: $filter) {
+    nodes {
+      id
+      oid
+      name
+      ...ProjectRibbonOverlay_ProjectFragment @include(if: $includeFeaturedRibbons)
+      covers {
+        allAvailable(useWebpWithFallback: true) @include(if: $isFeatureHireBrowseUserRow) {
+          ...BeImage_ImageRendition
+        }
+      }
+      slug
+    }
+  }
+  freelanceProjectUserInfo {
+    completedProjectCount
+    fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+    canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+    reviewCount
+    ...ReviewsCountLabel_FreelanceProjectUserInfo_Base_Circle
+  }
+  images {
+    allAvailable {
+      url
+    }
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+  socialReferences {
+    isVerified
+    ...VerifiedAccountsStatusPopover_UserSocialReference
+  }
+  ...ReviewsCountLabel_User
+  ...ProjectStatusButton_User
+}
+fragment UserRow_FulltimeUser on User {
+  displayName
+  occupation
+  location
+  id
+  username
+  url
+  isProfileOwner
+  images {
+    allAvailable {
+      url
+      ...BeImage_ImageRendition
+    }
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  socialReferences {
+    isVerified
+    ...VerifiedAccountsStatusPopover_UserSocialReference
+  }
+  topTools {
+    title
+  }
+  workExperiences {
+    position
+    organization
+    startDate
+    endDate
+  }
+  educations {
+    schoolName
+    degree
+    endDate
+  }
+  availabilityInfo {
+    hiringTimeline {
+      label
+    }
+    isAvailableFullTime
+  }
+  features @include(if: $includeFeaturedRibbons) {
+    __typename
+  }
+  fulltimeProjects: projects(first: 20) {
+    nodes {
+      id
+      oid
+      name
+      slug
+      ...ProjectRibbonOverlay_ProjectFragment @include(if: $includeFeaturedRibbons)
+      covers {
+        allAvailable(useWebpWithFallback: true) {
+          ...BeImage_ImageRendition
+        }
+      }
+    }
+  }
+}
+fragment VerifiedAccountsStatusPopover_UserSocialReference on UserSocialReference {
+  socialService
+  url
+}
+fragment ReviewsCountLabel_FreelanceProjectUserInfo_Base_Circle on FreelanceProjectUserInfo {
+  completedProjectCount
+  fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+  canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+  reviewCount
+}
+fragment ReviewsCountLabel_User on User {
+  id
+  username
+  displayName
+}
+fragment MessageDialogManager_User on User {
+  id
+  displayName
+  username
+  images {
+    ...AvatarImage_UserImageSizes
+  }
+  availabilityInfo {
+    isAvailableFreelance
+    budgetMin
+    enforceMinBudget
+  }
+}
+fragment MessageManager_User on User {
+  id
+  isMessageButtonVisible
+  displayName
+  username
+  ...MessageDialogManager_User
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+}
+fragment WideMessageButton_User on User {
+  firstName
+  ...MessageManager_User
+}
+fragment ProjectStatusButton_User on User {
+  displayName
+  username
+}
+fragment HireUsersGrid_UsersFragment on SearchResultItemConnection {
+  nodes {
+    ... on User {
+      __typename
+      ...UserRow_FreelanceUser
+      ...UserRow_FulltimeUser
+      ...WideMessageButton_User
+    }
+  }
+  metaContent {
+    totalEntityCount
+  }
+  pageInfo {
+    hasNextPage
+    endCursor
+  }
+}

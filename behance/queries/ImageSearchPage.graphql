@@ -1,0 +1,275 @@
+
+    query ImageSearchPage($query: query, $queryString: String!, $first: Int!, $filter: SearchResultFilter, $after: String, $tagLimit: Int, $similarStyleId: ModuleId, $similarStyleOid: ModuleOID, $shouldIncludeSimilarStyles: Boolean!, $shouldFetchRecommendedTags: Boolean!) {
+  search(query: $query, type: IMAGE, first: $first, after: $after, filter: $filter, alwaysHasNext: true) {
+    nodes {
+      ...ImageGridNew_ImageModule
+    }
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+    metaContent {
+      totalEntityCount
+      csam {
+        isCSAMViolation
+        description
+        helpResource
+        reportingOption
+      }
+      toolCard {
+        ...ImageGridToolCard_ToolCard
+      }
+    }
+  }
+  similarImage: projectModule(id: $similarStyleId, oid: $similarStyleOid) @include(if: $shouldIncludeSimilarStyles) {
+    ...Images_ImageModule
+  }
+  tagSuggestions(term: $queryString, limit: $tagLimit) @include(if: $shouldFetchRecommendedTags) {
+    ...SuggestedTagRow_SuggestedTerm
+  }
+}
+    fragment Avatar_UserImageSizes on UserImageSizes {
+  ...AvatarImage_UserImageSizes
+}
+fragment Avatar_User on User {
+  id
+  username
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment Copyright_ProjectLicense on ProjectLicense {
+  id
+  images
+  label
+  text
+  url
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment Owners_User on User {
+  id
+  username
+  displayName
+  url
+  images {
+    size_50 {
+      url
+    }
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...UsersTooltip_User
+}
+fragment UserInfo_User on User {
+  displayName
+  id
+  username
+  isActive
+  isDeleted
+  location
+  locationUrl
+  url
+  country
+  isProfileOwner
+  city
+  state
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...Avatar_User
+}
+fragment UsersTooltip_User on User {
+  displayName
+  id
+  username
+  isFollowing
+  isProfileOwner
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+  ...UserInfo_User
+  ...WideMessageButton_User
+}
+fragment DominantColor_Colors on Colors {
+  r
+  g
+  b
+}
+fragment GridItem_ImageModule on ImageModule {
+  __typename
+  id
+  oid
+  height
+  width
+  flexHeight
+  flexWidth
+  tags
+  colors {
+    ...DominantColor_Colors
+  }
+  imageSizes {
+    allAvailable {
+      url
+      width
+      height
+      type
+    }
+    size_disp_still {
+      url
+    }
+    size_disp {
+      url
+    }
+  }
+  project {
+    ...GridItem_Image_Project
+  }
+}
+fragment GridItem_Image_Project on Project {
+  id
+  oid
+  fields {
+    ...ImageInfo_ProjectFields
+  }
+  tools {
+    ...ImageInfo_Tool
+  }
+  license {
+    ...Copyright_ProjectLicense
+  }
+  name
+  matureAccess
+  owners {
+    ...Owners_User
+  }
+  stats {
+    appreciations {
+      all
+    }
+    views {
+      all
+    }
+  }
+  privacyLevel
+  isOwner
+  slug
+}
+fragment ImageGridNew_ImageModule on ImageModule {
+  ...GridItem_ImageModule
+}
+fragment ImageInfo_ProjectFields on project_fields {
+  label
+  slug
+}
+fragment ImageInfo_Tool on Tool {
+  id
+  title
+  synonym {
+    title
+    iconUrl
+  }
+}
+fragment MessageDialogManager_User on User {
+  id
+  displayName
+  username
+  images {
+    ...AvatarImage_UserImageSizes
+  }
+  availabilityInfo {
+    isAvailableFreelance
+    budgetMin
+    enforceMinBudget
+  }
+}
+fragment MessageManager_User on User {
+  id
+  isMessageButtonVisible
+  displayName
+  username
+  ...MessageDialogManager_User
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+}
+fragment WideMessageButton_User on User {
+  firstName
+  ...MessageManager_User
+}
+fragment SimilarImageCard_User on User {
+  ...Owners_User
+}
+fragment SuggestedTagRow_SuggestedTerm on SuggestedTerm {
+  text
+  concatenatedText
+  concatenatedTagId
+  isFollowingConcatenatedTag
+}
+fragment ImageGridToolCard_ToolCard on ToolCard {
+  ...ToolCard_ToolCard
+}
+fragment ToolCard_ToolCard on ToolCard {
+  links {
+    text
+    url
+    type
+  }
+  cta {
+    text
+    url
+  }
+  description
+  slug
+  title
+}
+fragment Images_ImageModule on ImageModule {
+  __typename
+  src
+  width
+  height
+  imageSizes {
+    allAvailable {
+      url
+      width
+      height
+      type
+    }
+    size_disp {
+      url
+    }
+  }
+  project {
+    url
+    owners {
+      ...SimilarImageCard_User
+    }
+  }
+}

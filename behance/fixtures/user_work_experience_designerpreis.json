@@ -1,0 +1,472 @@
+{
+ "data": {
+  "user": {
+   "username": "designerpreis",
+   "displayName": "Andreas Preis",
+   "isProfileOwner": false,
+   "bannerImageUrl": "https://mir-s3-cdn-cf.behance.net/300f97796f877424483451903389d7e6/6e1ceee6-e539-456b-886c-ea4c9bc74fd2_rwc_0x2331x2534x445x2534.jpg?h=794a7da51d4c6d4ea1373b6a6fd972a7",
+   "isBlocked": false,
+   "isSubscribable": false,
+   "hasPremiumAccess": false,
+   "features": [
+    {
+     "site": {
+      "url": "http://www.behance.net",
+      "name": "Best of Behance",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/network.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/network@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 11
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/illustration/illustration",
+      "name": "Illustration",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/illustration.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/illustration@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 38
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/motion/set-props-and-costume",
+      "name": "Set, Props & Costume",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/motion.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/motion@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 1
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/graphic-design/packaging",
+      "name": "Packaging",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/graphic-design.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/graphic-design@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 1
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Photoshop-Sketch",
+      "name": "Photoshop Sketch",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/photoshop-sketch.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/photoshop-sketch@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 3
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Illustrator-Draw",
+      "name": "Illustrator Draw",
+      "featuredOn": null,
+      "isDeprecated": true,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/illustrator-draw.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/illustrator-draw@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 5
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Capture",
+      "name": "Capture",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/capture.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/capture@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 1
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Illustrator",
+      "name": "Illustrator",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/illustrator.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/illustrator@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 3
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Photoshop",
+      "name": "Photoshop",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/photoshop.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/photoshop@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 3
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Fresco",
+      "name": "Fresco",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/fresco.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/fresco@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 5
+    }
+   ],
+   "profileTabs": [
+    {
+     "title": "APPRECIATIONS",
+     "hasContent": true
+    },
+    {
+     "title": "DRAFTS",
+     "hasContent": false
+    },
+    {
+     "title": "INSIGHTS",
+     "hasContent": false
+    },
+    {
+     "title": "LIVESTREAMS",
+     "hasContent": true
+    },
+    {
+     "title": "MOODBOARDS",
+     "hasContent": true
+    },
+    {
+     "title": "PROJECTS",
+     "hasContent": true
+    },
+    {
+     "title": "SERVICES",
+     "hasContent": false
+    },
+    {
+     "title": "SOURCE_FILES",
+     "hasContent": false
+    },
+    {
+     "title": "STOCK",
+     "hasContent": true
+    },
+    {
+     "title": "SUBSCRIPTION",
+     "hasContent": false
+    },
+    {
+     "title": "ANALYTICS",
+     "hasContent": false
+    },
+    {
+     "title": "MILESTONES",
+     "hasContent": false
+    }
+   ],
+   "availabilityInfo": {
+    "isAvailableFullTime": true,
+    "isAvailableFreelance": true,
+    "availabilityTimeline": "within_next_few_weeks",
+    "compensationMin": null,
+    "currency": "USD",
+    "hiringTimeline": {
+     "key": "within_next_few_weeks"
+    },
+    "isOpenToRelocation": false,
+    "isLookingForRemote": true,
+    "budgetMin": 250000,
+    "enforceMinBudget": false
+   },
+   "id": 123828,
+   "isDefaultBanner": false,
+   "creatorPro": {
+    "isActive": false,
+    "initialSubscriptionDate": null
+   },
+   "isFeaturedFreelancer": true,
+   "isFollowing": false,
+   "isMessageButtonVisible": true,
+   "canBeRecruited": true,
+   "hasPortfolio": true,
+   "freelanceProjectUserInfo": {
+    "completedProjectCount": 0,
+    "fullyPaidProjectCount": 0,
+    "canceledProjectCount": 0,
+    "reviewCount": 0
+   },
+   "socialReferences": [
+    {
+     "socialService": "LinkedIn",
+     "isVerified": true,
+     "attachments": [
+      {
+       "isVerified": true,
+       "name": {
+        "value": "Andreas Preis",
+        "verifiedOn": 1715331647
+       },
+       "company": {
+        "value": "Studio Andreas Preis",
+        "verifiedOn": null
+       }
+      }
+     ],
+     "url": "https://www.linkedin.com/profile-thirdparty-redirect/AgEM_wVIJDfWjAAAAaCuYk2OkVLI7KBKh5ca0o7NezR_HHrDrm4avFahI4w143ZEr2VlvgqKdGrSEc4FRi_1TJ8Z2rW30idOFpIvgTAuYG_5SH41Qa2xaTWzNgtWxWI",
+     "id": 184049279
+    },
+    {
+     "socialService": "Instagram",
+     "isVerified": true,
+     "attachments": null,
+     "url": "http://instagram.com/andreaspreis",
+     "id": 184049283
+    },
+    {
+     "socialService": "Facebook",
+     "isVerified": false,
+     "attachments": null,
+     "url": "http://facebook.com/andreaspreisillustration",
+     "id": 184049277
+    },
+    {
+     "socialService": "Pinterest",
+     "isVerified": false,
+     "attachments": null,
+     "url": "http://pinterest.com/andreaspreis",
+     "id": 184049281
+    },
+    {
+     "socialService": "Substack",
+     "isVerified": false,
+     "attachments": null,
+     "url": "http://andreaspreis284395.substack.com",
+     "id": 365715325
+    }
+   ],
+   "firstName": "Andreas",
+   "images": {
+    "allAvailable": [
+     {
+      "url": "https://pps.services.adobe.com/api/profile/AD955C8550168CDC0A490D4C@AdobeID/image/ea140072-1666-4a62-b82c-a2c53281099a/50",
+      "width": 50,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/AD955C8550168CDC0A490D4C@AdobeID/image/ea140072-1666-4a62-b82c-a2c53281099a/100",
+      "width": 100,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/AD955C8550168CDC0A490D4C@AdobeID/image/ea140072-1666-4a62-b82c-a2c53281099a/115",
+      "width": 115,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/AD955C8550168CDC0A490D4C@AdobeID/image/ea140072-1666-4a62-b82c-a2c53281099a/138",
+      "width": 138,
+      "type": "JPG"
+     }
+    ]
+   },
+   "createdOn": 1252940177,
+   "webLinks": [
+    {
+     "title": "Website",
+     "url": "http://www.andreaspreis.com",
+     "id": 110209689
+    },
+    {
+     "title": "Newsletter",
+     "url": "https://shorturl.at/J3jPY",
+     "id": 110209691
+    }
+   ],
+   "teams": [
+    {
+     "id": 86351,
+     "isFollowing": false,
+     "url": "https://www.behance.net/CreativesOfEurope",
+     "name": "Creatives of Europe",
+     "location": "Brussels, Belgium",
+     "images": {
+      "size_115": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/115/3d428086351.68a69ac0b2f5e.jpg"
+      }
+     }
+    }
+   ],
+   "stats": {
+    "views": 4117958,
+    "appreciations": 395566,
+    "followers": 264385,
+    "following": 249
+   },
+   "workExperiences": [
+    {
+     "position": "Creative Director, Illustrator & Artist",
+     "organization": "Andreas Preis",
+     "location": "Berlin, Germany",
+     "startDate": 2008,
+     "endDate": -1
+    },
+    {
+     "position": "Art Director/Founder",
+     "organization": "Elektropastete",
+     "location": "Nuremberg, Germany",
+     "startDate": 200806,
+     "endDate": 201305
+    },
+    {
+     "position": "Freelance Designer",
+     "organization": "Adidas",
+     "location": "Herzogenaurach, Germany",
+     "startDate": 201003,
+     "endDate": 201202
+    },
+    {
+     "position": "Freelance Designer",
+     "organization": "Springer & Jacoby",
+     "location": "Hamburg, Germany",
+     "startDate": 200709,
+     "endDate": 200903
+    }
+   ],
+   "educations": [
+    {
+     "schoolName": "Georg-Simon-Ohm Hochschule",
+     "degree": "Diplom-Kommunikationsdesigner (FH)",
+     "endDate": 0
+    }
+   ],
+   "customSections": [
+    {
+     "title": "About",
+     "value": "Artist from Berlin // Painter without a boss.\nhello@andreaspreis.com\n"
+    },
+    {
+     "title": "Selected Clients",
+     "value": "adidas, Adobe, Atomic, Coke, DC Comics, ESPN, Ford, Financial Times, Google, Hennessy, Hyundai, MINI, Microsoft, NAF NAF, PepsiCo, NIKE, Playstation, Samsung, Vans, Wacom, Twitter etc... "
+    }
+   ],
+   "adobePro": [
+    {
+     "id": 185289859,
+     "url": "/search/projects?tools=185289859",
+     "title": "Adobe Photoshop",
+     "synonym": {
+      "title": "Adobe Photoshop",
+      "name": "photoshop",
+      "tagId": 185289859,
+      "iconUrl": "https://a5.behance.net/2201f03eb3f383e93d5ebb0b0df67a1e1679e28c/img/project/tools/1x/photoshop.png"
+     },
+     "backgroundColor": "#001E36",
+     "backgroundImage": {
+      "size_max_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b7ba94247294161.Y3JvcCwxNDAwLDEwOTUsMCw3MDA.jpg"
+      }
+     }
+    },
+    {
+     "id": 185308071,
+     "url": "/search/projects?tools=185308071",
+     "title": "Adobe Illustrator",
+     "synonym": {
+      "title": "Adobe Illustrator",
+      "name": "illustrator",
+      "tagId": 185308071,
+      "iconUrl": "https://a5.behance.net/2201f03eb3f383e93d5ebb0b0df67a1e1679e28c/img/project/tools/1x/illustrator.png"
+     },
+     "backgroundColor": "#330000",
+     "backgroundImage": {
+      "size_max_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/043caf224679099.Y3JvcCwxMDgwLDg0NCwwLDEwMQ.jpg"
+      }
+     }
+    },
+    {
+     "id": 897287455,
+     "url": "/search/projects?tools=897287455",
+     "title": "Adobe Fresco",
+     "synonym": {
+      "title": "Adobe Fresco",
+      "name": "fresco",
+      "tagId": 897287455,
+      "iconUrl": "https://a5.behance.net/2201f03eb3f383e93d5ebb0b0df67a1e1679e28c/img/project/tools/1x/fresco.png"
+     },
+     "backgroundColor": "#001E36",
+     "backgroundImage": {
+      "size_max_808": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/077bd0241497417.Y3JvcCwzMDUxLDIzODcsMjI2LDA.jpg"
+      }
+     }
+    },
+    {
+     "id": 438039231,
+     "url": "/search/projects?tools=438039231",
+     "title": "Adobe Portfolio",
+     "synonym": {
+      "title": "Adobe Portfolio",
+      "name": "portfolio",
+      "tagId": 438039231,
+      "iconUrl": "https://a5.behance.net/2201f03eb3f383e93d5ebb0b0df67a1e1679e28c/img/project/tools/1x/portfolio.png"
+     },
+     "backgroundColor": "#000B1D",
+     "backgroundImage": null
+    }
+   ],
+   "milestones": [],
+   "milestonesReached": {
+    "earnings": null,
+    "freelanceJobs": null
+   },
+   "recruiterPro": {
+    "isActive": false
+   },
+   "livestreams": {
+    "nodes": []
+   },
+   "occupation": "Creative Director, Illustrator & Artist",
+   "company": "Andreas Preis",
+   "website": "https://www.andreaspreis.com",
+   "location": "Berlin, Germany",
+   "locationUrl": "https://www.behance.net/search/users?country=DE&city=Berlin",
+   "isCommissionedProjectHirer": false,
+   "url": "https://www.behance.net/designerpreis",
+   "stripeAccount": {
+    "canBeSubscribedTo": false,
+    "canSetupSubscription": null,
+    "status": null
+   },
+   "subscription": null,
+   "subscriptionProduct": null
+  },
+  "viewer": null
+ }
+}

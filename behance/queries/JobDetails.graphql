@@ -1,0 +1,314 @@
+
+    query JobDetails($fullTimeJobId: JobId, $fullTimeJobOid: JobOID, $freelanceJobId: Int, $freelanceJobOid: FreelanceBriefOID, $isFreelanceBrief: Boolean!) {
+  job(id: $fullTimeJobId, oid: $fullTimeJobOid) @skip(if: $isFreelanceBrief) {
+    allowedApplyPlace
+    publicApplicantCount
+    appliedOn
+    applicationUrl
+    archivedOn
+    categories {
+      name
+      id
+    }
+    company {
+      name
+      imageSizes {
+        size_180 {
+          url
+        }
+        size_max {
+          url
+        }
+      }
+      url
+    }
+    companyType
+    creativeFields {
+      name
+      id
+    }
+    creator {
+      creatorPro {
+        isActive
+      }
+      id
+      displayName
+      hasDefaultImage
+      isVerifiedRecruiterOrganization
+      recruiterPro {
+        isActive
+      }
+      url
+      ...CreatorProBadge_User
+      ...Avatar_User
+      ...BadgedDisplayName_User
+    }
+    description
+    id
+    oid
+    expiresOn
+    jobType
+    location {
+      displayName
+    }
+    locationDisplay
+    locations {
+      displayName
+      country
+      state
+      city
+    }
+    isOwner
+    isSaved
+    postedOn
+    remoteStatus
+    ...JobLocationConfirmationModal_JobItem
+    salaryMin
+    salaryMax
+    salaryTimeframe
+    salaryCurrency
+    title
+    url
+    ...JobActionsMenu_JobItem
+    ...CombinedJobCtas_JobItem
+  }
+  freelanceBriefPublicInfo(id: $freelanceJobId, oid: $freelanceJobOid) @include(if: $isFreelanceBrief) {
+    additionalDetails
+    applicantCount
+    appliedOnDate
+    isSaved
+    title
+    budgetMax
+    budgetMin
+    categories {
+      id
+      name
+    }
+    candidateInfo
+    company
+    companyLogo {
+      size_180 {
+        url
+      }
+    }
+    companyUrl
+    currency
+    description
+    deliverables
+    designStyle
+    expirationDate
+    id
+    oid
+    isClosed
+    type
+    hiringContact {
+      id
+      creatorPro {
+        isActive
+      }
+      displayName
+      hasDefaultImage
+      isVerifiedRecruiterOrganization
+      recruiterPro {
+        isActive
+      }
+      url
+      ...CreatorProBadge_HiringContact
+      ...Avatar_HiringContact
+      ...BadgedDisplayName_HiringContact
+    }
+    aiAssistedContent
+    aiDisclosureText
+    url
+    attachedFiles {
+      assetId
+      extension
+      mimeType
+      renditionUrl
+      size
+      sourceWidth
+      title
+    }
+    ...JobActionsMenu_FreelanceBriefPublicInfo
+    ...CombinedJobCtas_FreelanceBriefPublicInfo
+  }
+  viewer {
+    id
+    username
+    creatorPro {
+      isActive
+    }
+    isAgeRestricted
+    country
+    state
+    city
+    ...JobActionsMenu_Viewer
+    ...CombinedJobCtas_Viewer
+    ...JobLocationConfirmationModal_Viewer
+  }
+}
+    fragment Avatar_UserImageSizes on UserImageSizes {
+  ...AvatarImage_UserImageSizes
+}
+fragment Avatar_User on User {
+  id
+  username
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+}
+fragment Avatar_HiringContact on HiringContact {
+  id
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_HiringContact
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment BadgedDisplayName_User on User {
+  displayName
+  username
+  isCommissionedProjectHirer
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  url
+  socialReferences {
+    socialService
+    ...VerifiedOnLinkedInPopup_SocialReference
+  }
+}
+fragment BadgedDisplayName_HiringContact on HiringContact {
+  displayName
+  isCommissionedProjectHirer
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  url
+  socialReferences {
+    socialService
+    ...VerifiedOnLinkedInPopup_SocialReference
+  }
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment CreatorProBadge_HiringContact on HiringContact {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment LinkedInVerificationData_LinkedInVerifiedData on LinkedInVerifiedData {
+  name {
+    value
+    verifiedOn
+  }
+  company {
+    value
+    verifiedOn
+  }
+}
+fragment VerifiedOnLinkedInPopup_SocialReference on UserSocialReference {
+  url
+  attachments {
+    ... on LinkedInVerifiedData {
+      ...VerifiedOnLinkedInPopup_LinkedInVerifiedData
+      name {
+        value
+      }
+    }
+  }
+}
+fragment VerifiedOnLinkedInPopup_LinkedInVerifiedData on LinkedInVerifiedData {
+  isVerified
+  name {
+    value
+  }
+  ...LinkedInVerificationData_LinkedInVerifiedData
+}
+fragment CombinedJobCtas_JobItem on JobItem {
+  id
+  allowedApplyPlace
+  applicationUrl
+  applicationsCount
+  isOwner
+  isSaved
+  title
+}
+fragment CombinedJobCtas_FreelanceBriefPublicInfo on FreelanceBriefPublicInfo {
+  id
+  applicantCount
+  isSaved
+  hiringContact {
+    id
+  }
+  title
+}
+fragment CombinedJobCtas_Viewer on Viewer {
+  id
+  creatorPro {
+    isActive
+  }
+}
+fragment JobActionsMenu_Viewer on Viewer {
+  id
+  creatorPro {
+    isActive
+  }
+}
+fragment JobActionsMenu_FreelanceBriefPublicInfo on FreelanceBriefPublicInfo {
+  appliedOn: appliedOnDate
+  isSaved
+  title
+  hiringContact {
+    id
+  }
+}
+fragment JobActionsMenu_JobItem on JobItem {
+  appliedOn
+  isSaved
+  title
+  isOwner
+}
+fragment JobLocationConfirmationModal_JobLocation on JobLocation {
+  displayName
+}
+fragment JobLocationConfirmationModal_JobItem on JobItem {
+  id
+  remoteStatus
+  locations {
+    ...JobLocationConfirmationModal_JobLocation
+  }
+}
+fragment JobLocationConfirmationModal_Viewer on Viewer {
+  location
+}

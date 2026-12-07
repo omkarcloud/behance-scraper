@@ -1,0 +1,172 @@
+query GetUserFreelanceServices($username: String) {
+    freelanceServiceOptions {
+      serviceLimit
+      assetLimit
+      categoryLimit
+      categories {
+        id
+        name
+        children {
+          id
+          name
+        }
+      }
+      deliveryTimes
+      locations
+    }
+    user(username: $username) {
+      id
+      displayName
+      username
+      firstName
+      url
+      availabilityInfo {
+        availabilityTimeline
+        hiringTimeline {
+          key
+          label
+        }
+      }
+      images {
+        size_50 {
+          url
+        }
+      }
+      freelanceServices {
+        nodes {
+          ...FreelanceServiceFragment
+        }
+      }
+      publicFlags {
+        hasDisabledServicesRow
+      }
+      ...creatorProBadgeFields
+      recruiterPro {
+        isActive
+      }
+    }
+  }
+fragment FreelanceServiceFragment on FreelanceService {
+    id
+    oid
+    deliveryTime
+    categories {
+      id
+    }
+    title
+    unitAmount
+    description
+    revisions
+    concepts
+    url
+    embedTag
+    examples {
+      ... on Project {
+        id
+        __typename
+        url
+        name
+        covers {
+          size_202 {
+            url
+          }
+          size_404 {
+            url
+          }
+          size_808 {
+            url
+          }
+          size_max_808 {
+            url
+          }
+        }
+      }
+      ... on ImageModule {
+        id
+        projectId
+        __typename
+        src
+        url
+        altText
+        flexHeight
+        flexWidth
+        project {
+          name
+          covers {
+            size_202 {
+              url
+            }
+            size_404 {
+              url
+            }
+            size_808 {
+              url
+            }
+            size_max_808 {
+              url
+            }
+            size_202_webp {
+              url
+            }
+            size_404_webp {
+              url
+            }
+            size_808_webp {
+              url
+            }
+            size_max_808_webp {
+              url
+            }
+          }
+        }
+        imageSizes {
+          size_disp {
+            url
+            width
+            height
+          }
+          size_max_632 {
+            url
+            width
+            height
+          }
+          size_max_316 {
+            url
+            width
+            height
+          }
+          size_max_158 {
+            url
+            width
+            height
+          }
+          size_disp_webp {
+            url
+            width
+            height
+          }
+          size_max_632_webp {
+            url
+            width
+            height
+          }
+          size_max_316_webp {
+            url
+            width
+            height
+          }
+          size_max_158_webp {
+            url
+            width
+            height
+          }
+        }
+      }
+    }
+  }
+fragment creatorProBadgeFields on User {
+  creatorPro {
+    initialSubscriptionDate
+    isActive
+  }
+}

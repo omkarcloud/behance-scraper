@@ -1,0 +1,11 @@
+services:
+  behance-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional: leave this unset to go out from your own connection. No proxy is needed:
+      # Behance answers a home connection and a cloud server alike.
+      # - BEHANCE_PROXY=http://user:pass@host:port

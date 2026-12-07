@@ -1,0 +1,464 @@
+
+    query GetUserProfile($username: String!, $shouldIncludeDismissedLinkedInPrompt: Boolean!, $intentProjectId: ProjectId, $shouldFetchIntentProject: Boolean!) {
+  intentProject: project(id: $intentProjectId) @include(if: $shouldFetchIntentProject) {
+    id
+    oid
+  }
+  user(username: $username) {
+    username
+    displayName
+    isProfileOwner
+    bannerImageUrl
+    isBlocked
+    isSubscribable
+    hasPremiumAccess
+    features {
+      site {
+        ...Feature_ProjectFeature
+      }
+      numOfProjects
+    }
+    profileTabs {
+      title
+      hasContent
+    }
+    availabilityInfo {
+      isAvailableFullTime
+      isAvailableFreelance
+      availabilityTimeline
+      compensationMin
+      currency
+      hiringTimeline {
+        key
+      }
+    }
+    ...ProfileBanner_User
+    ...ProfileCard_User
+    ...Profile_Subscriptions
+  }
+  viewer {
+    flags {
+      shouldHideProfileChecklist
+      hasCompletedCreativesProfileChecklist
+      hasCompletedHirersProfileChecklist
+      didDismissProfileChecklist
+      ...ProfileCard_UserFlags
+    }
+    canSetAvailability
+    ...ProfileLandingChecklist_Viewer
+    canAddSubscriptions
+    draftProjects {
+      count
+    }
+    subscriptionProduct {
+      productId
+    }
+    isAdmin
+  }
+}
+    fragment BeImage_ImageRendition on ImageRendition {
+  url
+  width
+  type
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment BadgedDisplayName_User on User {
+  displayName
+  username
+  isCommissionedProjectHirer
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  url
+  socialReferences {
+    socialService
+    ...VerifiedOnLinkedInPopup_SocialReference
+  }
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment Feature_ProjectFeature on ProjectFeature {
+  url
+  name
+  featuredOn
+  isDeprecated
+  ribbon {
+    image
+    image2x
+  }
+}
+fragment ProjectTools_Tool on Tool {
+  id
+  url
+  title
+  synonym {
+    title
+    name
+    tagId
+    iconUrl
+  }
+  backgroundColor
+  backgroundImage {
+    size_max_808 {
+      url
+    }
+  }
+}
+fragment LinkedInVerificationData_LinkedInVerifiedData on LinkedInVerifiedData {
+  name {
+    value
+    verifiedOn
+  }
+  company {
+    value
+    verifiedOn
+  }
+}
+fragment VerifiedOnLinkedInPopup_SocialReference on UserSocialReference {
+  url
+  attachments {
+    ... on LinkedInVerifiedData {
+      ...VerifiedOnLinkedInPopup_LinkedInVerifiedData
+      name {
+        value
+      }
+    }
+  }
+}
+fragment VerifiedOnLinkedInPopup_LinkedInVerifiedData on LinkedInVerifiedData {
+  isVerified
+  name {
+    value
+  }
+  ...LinkedInVerificationData_LinkedInVerifiedData
+}
+fragment ReviewsCountLabel_FreelanceProjectUserInfo on FreelanceProjectUserInfo {
+  completedProjectCount
+  fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+  canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+  reviewCount
+}
+fragment ReviewsCountLabel_User on User {
+  id
+  username
+  displayName
+}
+fragment MessageDialogManager_User on User {
+  id
+  displayName
+  username
+  images {
+    ...AvatarImage_UserImageSizes
+  }
+  availabilityInfo {
+    isAvailableFreelance
+    budgetMin
+    enforceMinBudget
+  }
+}
+fragment MessageManager_User on User {
+  id
+  isMessageButtonVisible
+  displayName
+  username
+  ...MessageDialogManager_User
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+}
+fragment WideMessageButton_User on User {
+  firstName
+  ...MessageManager_User
+}
+fragment AdobeProSection_Tool on Tool {
+  ...ProjectTools_Tool
+}
+fragment AdobeProSection_User on User {
+  displayName
+}
+fragment AvailabilityBadge_User on User {
+  id
+  username
+  ...MessageManager_User
+}
+fragment AvailabilityInfoCard_User on User {
+  id
+  username
+  firstName
+  isProfileOwner
+  ...MessageManager_User
+}
+fragment AvailabilityInfoCard_HiringTimelineOption on HiringTimelineOption {
+  key
+}
+fragment Profile_Avatar_User on User {
+  images {
+    ...AvatarImage_UserImageSizes
+  }
+  displayName
+  isProfileOwner
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  livestreams(state: LIVE) {
+    nodes {
+      isLive
+      videoPageUrl
+    }
+  }
+  ...CreatorProBadge_User
+}
+fragment LinkedInVerificationCard_User on User {
+  displayName
+}
+fragment ProfileBanner_User on User {
+  id
+  displayName
+  bannerImageUrl
+  isDefaultBanner
+  isProfileOwner
+}
+fragment ProfileCard_User on User {
+  displayName
+  creatorPro {
+    isActive
+  }
+  isFeaturedFreelancer
+  isFollowing
+  isMessageButtonVisible
+  canBeRecruited
+  id
+  username
+  isBlocked
+  hasPortfolio
+  availabilityInfo {
+    availabilityTimeline
+    isAvailableFullTime
+    isAvailableFreelance
+    isOpenToRelocation
+    isLookingForRemote
+    hiringTimeline {
+      key
+      ...AvailabilityInfoCard_HiringTimelineOption
+    }
+  }
+  freelanceProjectUserInfo {
+    ...ProfileCard_FreelanceProjectUserInfo
+  }
+  isProfileOwner
+  socialReferences {
+    socialService
+    isVerified
+    attachments {
+      ... on LinkedInVerifiedData {
+        isVerified
+      }
+    }
+  }
+  ...AvailabilityInfoCard_User
+  ...AvailabilityBadge_User
+  ...WideMessageButton_User
+  ...ReviewsCountLabel_User
+  ...Profile_UserInfo_User
+  ...Profile_Avatar_User
+  ...ProfileDetails_User
+  ...LinkedInVerificationCard_User
+  ...BadgedDisplayName_User
+}
+fragment ProfileCard_FreelanceProjectUserInfo on FreelanceProjectUserInfo {
+  completedProjectCount
+  fullyPaidProjectCount: completedProjectCount(statuses: [COMPLETE])
+  canceledProjectCount: completedProjectCount(statuses: [CANCELED])
+  reviewCount
+  ...ReviewsCountLabel_FreelanceProjectUserInfo
+}
+fragment ProfileCard_UserFlags on UserFlags {
+  isHireMeOnboardingSet
+  ...UserInfo_UserFlags
+  ...ProfileDetails_UserFlags
+}
+fragment ProfileDetails_User on User {
+  occupation
+  company
+  website
+  location
+  locationUrl
+  displayName
+  isProfileOwner
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+  socialReferences {
+    socialService
+    attachments {
+      ... on LinkedInVerifiedData {
+        isVerified
+      }
+    }
+  }
+}
+fragment ProfileDetails_UserFlags on UserFlags {
+  dismissedLinkedInPrompt @include(if: $shouldIncludeDismissedLinkedInPrompt)
+}
+fragment ProfileInfoRow_TeamImageSizes on TeamImageSizes {
+  size_115 {
+    url
+  }
+}
+fragment ProfileLandingChecklist_Viewer on Viewer {
+  workExperiences {
+    __typename
+  }
+  socialReferences {
+    socialService
+    attachments {
+      ... on LinkedInVerifiedData {
+        isVerified
+      }
+    }
+  }
+  profileChecklist {
+    hasProfilePhoto
+    hasEditedAvailability
+    hasPublishedProject
+  }
+  createdJobs(first: 1) {
+    nodes {
+      id
+    }
+  }
+  freelanceBriefs(first: 1, statuses: [CREATED, COMPLETED, CLOSED, REJECTED, RESTRICTED_TO_OWNER]) {
+    nodes {
+      id
+    }
+  }
+  flags {
+    hasCompletedCreativesProfileChecklist
+    hasCompletedHirersProfileChecklist
+    hasSeenProgressiveProfileChecklist
+  }
+  creatorPro {
+    isActive
+  }
+}
+fragment Profile_UserInfo_UserMilestone on UserMilestone {
+  title
+  type
+  galleryFeatureId
+  project {
+    id
+  }
+  iconImages {
+    sizeMini {
+      ...BeImage_ImageRendition
+    }
+  }
+}
+fragment Profile_UserInfo_User on User {
+  username
+  isProfileOwner
+  createdOn
+  id
+  webLinks {
+    title
+    url
+    id
+  }
+  teams {
+    id
+    isFollowing
+    url
+    name
+    location
+    images {
+      ...ProfileInfoRow_TeamImageSizes
+    }
+  }
+  stats {
+    views
+    appreciations
+    followers
+    following
+  }
+  socialReferences {
+    ...VerifiedSocial_UserSocialReference
+  }
+  workExperiences {
+    position
+    organization
+    location
+  }
+  customSections {
+    title
+    value
+  }
+  adobePro {
+    ...AdobeProSection_Tool
+  }
+  ...AdobeProSection_User
+  milestones {
+    type
+    level
+  }
+  milestonesReached {
+    earnings {
+      ...Profile_UserInfo_UserMilestone
+    }
+    freelanceJobs {
+      ...Profile_UserInfo_UserMilestone
+    }
+  }
+}
+fragment UserInfo_UserFlags on UserFlags {
+  isAdminDemoMode
+  disabledMilestonesOnProfile
+  disabledEarningsMilestonesOnProfile
+  disabledFreelanceJobMilestonesOnProfile
+}
+fragment VerifiedSocial_UserSocialReference on UserSocialReference {
+  socialService
+  isVerified
+  url
+  id
+  attachments {
+    ... on LinkedInVerifiedData {
+      isVerified
+    }
+  }
+  ...VerifiedOnLinkedInPopup_SocialReference
+}
+fragment Profile_Subscriptions on User {
+  stripeAccount {
+    canBeSubscribedTo
+    canSetupSubscription
+    status
+  }
+  subscription {
+    cancelAtPeriodEnd
+    endsOn
+    status
+  }
+  subscriptionProduct {
+    currency
+    numSubscribers
+    productId
+    unitAmount
+  }
+}

@@ -1,0 +1,303 @@
+{
+ "data": {
+  "user": {
+   "username": "OpediaDesignAgency",
+   "displayName": "Opedia Design Agency",
+   "isProfileOwner": false,
+   "bannerImageUrl": "https://mir-s3-cdn-cf.behance.net/ffdbb3957cd12ca3b7cfa7f74d9ce651/e0bf1b9c-7cd8-4a01-9815-96464d3e96c4_rwc_211x0x2933x410x3200.jpg?h=8c8f32c0b900adabd57d0ea7228459a4",
+   "isBlocked": false,
+   "isSubscribable": false,
+   "hasPremiumAccess": false,
+   "features": [
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/graphic-design/branding",
+      "name": "Branding",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/graphic-design.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/graphic-design@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 6
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Stock",
+      "name": "Stock",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/stock.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/stock@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 1
+    },
+    {
+     "site": {
+      "url": "https://www.behance.net/galleries/Illustrator",
+      "name": "Illustrator",
+      "featuredOn": null,
+      "isDeprecated": false,
+      "ribbon": {
+       "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/illustrator.png?cb=264615658",
+       "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/illustrator@2x.png?cb=264615658"
+      }
+     },
+     "numOfProjects": 4
+    }
+   ],
+   "profileTabs": [
+    {
+     "title": "APPRECIATIONS",
+     "hasContent": true
+    },
+    {
+     "title": "DRAFTS",
+     "hasContent": false
+    },
+    {
+     "title": "INSIGHTS",
+     "hasContent": false
+    },
+    {
+     "title": "LIVESTREAMS",
+     "hasContent": false
+    },
+    {
+     "title": "MOODBOARDS",
+     "hasContent": false
+    },
+    {
+     "title": "PROJECTS",
+     "hasContent": true
+    },
+    {
+     "title": "SERVICES",
+     "hasContent": true
+    },
+    {
+     "title": "SOURCE_FILES",
+     "hasContent": false
+    },
+    {
+     "title": "STOCK",
+     "hasContent": false
+    },
+    {
+     "title": "SUBSCRIPTION",
+     "hasContent": false
+    },
+    {
+     "title": "ANALYTICS",
+     "hasContent": false
+    },
+    {
+     "title": "MILESTONES",
+     "hasContent": false
+    }
+   ],
+   "availabilityInfo": {
+    "isAvailableFullTime": true,
+    "isAvailableFreelance": true,
+    "availabilityTimeline": null,
+    "compensationMin": null,
+    "currency": "USD",
+    "hiringTimeline": null,
+    "isOpenToRelocation": false,
+    "isLookingForRemote": true,
+    "budgetMin": 10000,
+    "enforceMinBudget": false
+   },
+   "id": 1373025983,
+   "isDefaultBanner": false,
+   "creatorPro": {
+    "isActive": true,
+    "initialSubscriptionDate": "2024-12-27 14:09:15"
+   },
+   "isFeaturedFreelancer": false,
+   "isFollowing": false,
+   "isMessageButtonVisible": true,
+   "canBeRecruited": true,
+   "hasPortfolio": false,
+   "freelanceProjectUserInfo": {
+    "completedProjectCount": 45,
+    "fullyPaidProjectCount": 45,
+    "canceledProjectCount": 0,
+    "reviewCount": 3
+   },
+   "socialReferences": [
+    {
+     "socialService": "Instagram",
+     "isVerified": true,
+     "attachments": null,
+     "url": "http://instagram.com/opedia_design_agency",
+     "id": 321424167
+    },
+    {
+     "socialService": "Facebook",
+     "isVerified": false,
+     "attachments": null,
+     "url": "http://facebook.com/OpediaDesignAgency",
+     "id": 321424257
+    },
+    {
+     "socialService": "Pinterest",
+     "isVerified": false,
+     "attachments": null,
+     "url": "http://pinterest.com/opedia_design_agency",
+     "id": 388516025
+    },
+    {
+     "socialService": "Medium",
+     "isVerified": false,
+     "attachments": null,
+     "url": "http://medium.com/@opediaDesign",
+     "id": 388516129
+    }
+   ],
+   "firstName": "Opedia",
+   "images": {
+    "allAvailable": [
+     {
+      "url": "https://pps.services.adobe.com/api/profile/288C476E6348DCA40A495E2B@AdobeID/image/0872dc0b-163b-4977-90bc-6f68a2f723cd/50",
+      "width": 50,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/288C476E6348DCA40A495E2B@AdobeID/image/0872dc0b-163b-4977-90bc-6f68a2f723cd/100",
+      "width": 100,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/288C476E6348DCA40A495E2B@AdobeID/image/0872dc0b-163b-4977-90bc-6f68a2f723cd/115",
+      "width": 115,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/288C476E6348DCA40A495E2B@AdobeID/image/0872dc0b-163b-4977-90bc-6f68a2f723cd/230",
+      "width": 230,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/288C476E6348DCA40A495E2B@AdobeID/image/0872dc0b-163b-4977-90bc-6f68a2f723cd/138",
+      "width": 138,
+      "type": "JPG"
+     },
+     {
+      "url": "https://pps.services.adobe.com/api/profile/288C476E6348DCA40A495E2B@AdobeID/image/0872dc0b-163b-4977-90bc-6f68a2f723cd/276",
+      "width": 276,
+      "type": "JPG"
+     }
+    ]
+   },
+   "createdOn": 1665719529,
+   "webLinks": [
+    {
+     "title": "Google Calendar",
+     "url": "https://calendar.app.google/ihHEEbcFMBxBPEf2A",
+     "id": 111255999
+    },
+    {
+     "title": "WhatsApp Official",
+     "url": "https://wa.me/message/IIZIS2QQIYUPG1",
+     "id": 111256001
+    },
+    {
+     "title": "WhatsApp",
+     "url": "https://wa.me/message/MWYPBDZPLBHLN1",
+     "id": 111256003
+    },
+    {
+     "title": "Opedia Studio",
+     "url": "https://opediastudio.com/",
+     "id": 111256005
+    },
+    {
+     "title": "LinkedIn",
+     "url": "https://www.linkedin.com/showcase/opedia-design-agency",
+     "id": 111256007
+    }
+   ],
+   "teams": [
+    {
+     "id": 473537,
+     "isFollowing": false,
+     "url": "https://www.behance.net/team_opedia",
+     "name": "Team Opedia",
+     "location": "Dhaka, Bangladesh",
+     "images": {
+      "size_115": {
+       "url": "https://mir-s3-cdn-cf.behance.net/team/115/7fbc07473537.63fef61d3738e.jpg"
+      }
+     }
+    }
+   ],
+   "stats": {
+    "views": 720500,
+    "appreciations": 41153,
+    "followers": 5502,
+    "following": 289
+   },
+   "workExperiences": [],
+   "educations": [],
+   "customSections": [
+    {
+     "title": "Defining Your Brand Voice.",
+     "value": "We are Opedia Design Agency — a global logo and branding specialist agency and an affiliate of Opedia Studio, built to help businesses establish powerful identities, stand out in competitive markets and grow with confidence through strategic design.\n\nFrom brand foundations to complete visual identity systems, we craft logos and branding that are distinctive, scalable and built for long-term impact. Whether launching a startup or refining an established brand, we transform vision into identity with clarity, precision, and purpose.\n\nWe believe branding should do more than look good — it should build trust, create recognition, and drive business growth. Our process is collaborative, fast and results-focused.\n\nWhy Brands Trust Opedia Design Agency\n\n➤ Specialists in Logo Design & Brand Identity Systems\n➤ Affiliate of Opedia Studio — a globally recognized design leader\n➤ 400+ successful projects delivered worldwide\n➤ Clients across the USA, UK, Germany, France & Australia\n➤ Helped startups raise millions through branding and investor-ready visuals\n➤ 40+ experienced designers and strategists\n➤ Flexible, high-quality, project-based collaborations\n\nLet’s build a brand that lasts.\n\nBuild bold. Brand smart. Grow with Opedia."
+    },
+    {
+     "title": "Your Brand, Designed to Stand Out.",
+     "value": "We help businesses stand out through thoughtfully crafted logos and cohesive brand identities—building recognition, trust, and lasting impact.\n\nOur Logo & Branding Expertise:\n➤ Logo Design & Visual Identity\n➤ Brand Guidelines & Style Systems\n➤ Brand Refresh & Rebranding\n➤ Creative Direction & Design Strategy"
+    },
+    {
+     "title": "☎️ Official Contacts -Only for Emergency",
+     "value": "WhatsApp : +8801978159172\n\nEmail Us: info@opediastudio.com"
+    }
+   ],
+   "adobePro": null,
+   "milestones": [],
+   "milestonesReached": {
+    "earnings": null,
+    "freelanceJobs": [
+     {
+      "title": "25 Completed Jobs",
+      "type": "FREELANCE_JOB_25",
+      "galleryFeatureId": null,
+      "project": null,
+      "iconImages": {
+       "sizeMini": {
+        "url": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/milestones/freelance_jobs/mini_webp/freelance_job_25.webp?cb=264615658",
+        "width": 60,
+        "type": "WEBP"
+       }
+      }
+     }
+    ]
+   },
+   "recruiterPro": {
+    "isActive": false
+   },
+   "livestreams": {
+    "nodes": []
+   },
+   "occupation": "Logo & Branding Solutions - From Quick Sketches to Full Brand Makeovers, We Build Purpose-Driven Identities!",
+   "company": "Affiliates of Opedia Studio",
+   "website": "https://calendar.app.google/ihHEEbcFMBxBPEf2A",
+   "location": "Dhaka, Bangladesh",
+   "locationUrl": "https://www.behance.net/search/users?country=BD&city=Dhaka",
+   "isCommissionedProjectHirer": false,
+   "url": "https://www.behance.net/OpediaDesignAgency",
+   "stripeAccount": {
+    "canBeSubscribedTo": false,
+    "canSetupSubscription": null,
+    "status": null
+   },
+   "subscription": null,
+   "subscriptionProduct": null
+  },
+  "viewer": null
+ }
+}

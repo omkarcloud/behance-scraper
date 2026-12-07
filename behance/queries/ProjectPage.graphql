@@ -1,0 +1,791 @@
+
+    query ProjectPage($projectId: ProjectId, $projectOid: ProjectOID) {
+  viewer {
+    ...Project_Viewer
+  }
+  project(id: $projectId, oid: $projectOid) {
+    id
+    oid
+    slug
+    premium
+    isPrivate
+    isOwner
+    canvasWidth
+    embedTag
+    url
+    stylesInline
+    ...Project_Project
+    ...EmbedShareModal_Project
+    creator {
+      hasPremiumAccess
+    }
+    owners {
+      id
+      username
+      displayName
+    }
+    allModules {
+      __typename
+    }
+  }
+}
+    fragment BeImage_ImageRendition on ImageRendition {
+  url
+  width
+  type
+}
+fragment Avatar_UserImageSizes on UserImageSizes {
+  ...AvatarImage_UserImageSizes
+}
+fragment Avatar_User on User {
+  id
+  username
+  url
+  images {
+    ...Avatar_UserImageSizes
+  }
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...CreatorProBadge_User
+}
+fragment AvatarImage_UserImageSizes on UserImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment CreatorProBadge_User on User {
+  creatorPro {
+    initialSubscriptionDate
+  }
+}
+fragment EmbedShareModal_Project on Project {
+  ...EmbedShareProjectCover_Project
+  name
+  shortUrl
+  url
+  embedTag
+  covers {
+    allAvailable {
+      url
+    }
+  }
+}
+fragment Feature_ProjectFeature on ProjectFeature {
+  url
+  name
+  featuredOn
+  isDeprecated
+  ribbon {
+    image
+    image2x
+  }
+}
+fragment HireOverlay_User on User {
+  id
+  firstName
+  isResponsiveToHiring
+  username
+  isMessageButtonVisible
+  ...Avatar_User
+  ...WideMessageButton_User
+  availabilityInfo {
+    hiringTimeline {
+      key
+    }
+  }
+}
+fragment ProjectInfoBox_User on User {
+  id
+  displayName
+  url
+  isFollowing
+  ...MultipleOwners_User
+}
+fragment ProjectInfoBox_Project on Project {
+  id
+  name
+  url
+  isOwner
+  covers {
+    allAvailable {
+      url
+      width
+      type
+    }
+  }
+  owners {
+    ...ProjectInfoBox_User
+  }
+}
+fragment SourceAssetsPane_SourceFile on SourceFile {
+  ...SourceFileRowsContainer_SourceFile
+}
+fragment SourceFileRowsContainer_SourceFile on SourceFile {
+  tier
+  hasUserPurchased
+  ...SourceFileRow_SourceFile
+}
+fragment UserInfo_User on User {
+  displayName
+  id
+  username
+  isActive
+  isDeleted
+  location
+  locationUrl
+  url
+  country
+  isProfileOwner
+  city
+  state
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...Avatar_User
+}
+fragment UsersTooltip_User on User {
+  displayName
+  id
+  username
+  isFollowing
+  isProfileOwner
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+  ...UserInfo_User
+  ...WideMessageButton_User
+}
+fragment DominantColor_Colors on Colors {
+  r
+  g
+  b
+}
+fragment Tools_Tool on Tool {
+  id
+  title
+  url
+  backgroundImage {
+    size_original {
+      url
+    }
+  }
+  backgroundColor
+  synonym {
+    tagId
+    name
+    title
+    downloadUrl
+    iconUrl
+  }
+}
+fragment MessageDialogManager_User on User {
+  id
+  displayName
+  username
+  images {
+    ...AvatarImage_UserImageSizes
+  }
+  availabilityInfo {
+    isAvailableFreelance
+    budgetMin
+    enforceMinBudget
+  }
+}
+fragment MessageManager_User on User {
+  id
+  isMessageButtonVisible
+  displayName
+  username
+  ...MessageDialogManager_User
+  availabilityInfo {
+    isAvailableFullTime
+    isAvailableFreelance
+  }
+}
+fragment WideMessageButton_User on User {
+  firstName
+  ...MessageManager_User
+}
+fragment AdvancedAnalyticsOverlay_Viewer on Viewer {
+  url
+  creatorPro {
+    isActive
+  }
+}
+fragment AdvancedAnalyticsOverlay_Project on Project {
+  id
+}
+fragment AppreciationNotification_Viewer on Viewer {
+  url
+}
+fragment Avatar_Project_User on User {
+  id
+  username
+  ...Avatar_User
+}
+fragment ImageElement_ImageModule on ImageModule {
+  id
+  altText
+  height
+  width
+  fullBleed
+  imageSizes {
+    size_1400 {
+      width
+      height
+    }
+    size_max_1200 {
+      width
+      height
+    }
+    size_disp {
+      width
+      height
+    }
+    allAvailable {
+      ...BeImage_ImageRendition
+    }
+  }
+}
+fragment Module_ProjectModule on ProjectModule {
+  ...Embed_ProjectModule
+  ... on AudioModule {
+    id
+    caption
+    captionAlignment
+  }
+  ... on VideoModule {
+    id
+    caption
+    captionAlignment
+  }
+  ... on EmbedModule {
+    id
+    caption
+    captionAlignment
+  }
+  ... on ImageModule {
+    id
+    ...ThreeD_ImageModule
+    ...SingleImage_ImageModule
+    ...Image_ImageModule
+  }
+  ... on MediaCollectionModule {
+    id
+    caption: captionPlain
+    captionAlignment
+    components {
+      ...Actions_MediaCollectionComponent
+      filename
+      flexHeight
+      flexWidth
+      height
+      width
+      id
+      imageSizes {
+        allAvailable(type: [JPG, WEBP], maxRenditions: 8) {
+          url
+          width
+          height
+          type
+        }
+      }
+    }
+    fullBleed
+  }
+  ... on TextModule {
+    id
+    text
+    alignment
+  }
+}
+fragment MultipleOwners_User on User {
+  ...UsersTooltip_User
+}
+fragment MultipleOwners_Project on Project {
+  id
+  name
+}
+fragment Project_Owners_User on User {
+  id
+  displayName
+  username
+  firstName
+  url
+  isFollowing
+  isMessageButtonVisible
+  creatorPro {
+    isActive
+  }
+  recruiterPro {
+    isActive
+  }
+  ...UsersTooltip_User
+  ...MultipleOwners_User
+  ...Avatar_Project_User
+  ...Avatar_User
+  ...HireOverlay_User
+}
+fragment Project_Creator_User on User {
+  id
+  isProfileOwner
+  isFollowing
+  hasPremiumAccess
+  hasAllowEmbeds
+  url
+  ...PaneHeader_User
+}
+fragment Project_ProjectCoverImageSizes on ProjectCoverImageSizes {
+  allAvailable {
+    url
+    width
+    type
+  }
+}
+fragment Project_Tool on Tool {
+  ...Tools_Tool
+}
+fragment Project_SourceFile on SourceFile {
+  ...SourceFileRowsContainer_SourceFile
+  ...SourceFilesProjectOverlay_SourceFile
+  ...ProjectExtras_SourceFile
+}
+fragment Project_ProjectFeature on ProjectFeature {
+  ...Feature_ProjectFeature
+}
+fragment Project_Project on Project {
+  id
+  oid
+  slug
+  name
+  url
+  description
+  tags {
+    id
+    title
+  }
+  privacyLevel
+  matureAccess
+  canvasWidth
+  isOwner
+  hasMatureContent
+  isPrivate
+  publishedOn
+  canBeAddedToMoodboard
+  isMonaReported
+  isAppreciated
+  stylesInline
+  projectCTA {
+    ctaType
+    link {
+      description
+      url
+      title
+    }
+    isDefaultCTA
+  }
+  ...MultipleOwners_Project
+  ...ProjectInfoBox_Project
+  ...ProjectLightbox_Project
+  ...ProjectExtras_Project
+  ...AdvancedAnalyticsOverlay_Project
+  covers {
+    ...Project_ProjectCoverImageSizes
+  }
+  sourceFiles {
+    ...Project_SourceFile
+  }
+  creator {
+    ...Project_Creator_User
+  }
+  owners {
+    ...Project_Owners_User
+  }
+  tools {
+    ...Project_Tool
+  }
+  allModules {
+    ... on AudioModule {
+      id
+      oid
+      fullBleed
+      caption
+    }
+    ... on EmbedModule {
+      id
+      oid
+      caption
+    }
+    ... on ImageModule {
+      id
+      oid
+      fullBleed
+      caption
+      imageSizes {
+        size_disp {
+          url
+        }
+        size_disp_still {
+          url
+        }
+      }
+      width
+      height
+      ...Actions_ImageModule
+    }
+    ... on MediaCollectionModule {
+      id
+      oid
+      fullBleed
+      caption: captionPlain
+      components {
+        id
+        imageSizes {
+          size_disp {
+            url
+          }
+          size_disp_still {
+            url
+          }
+        }
+        ...Actions_MediaCollectionComponent
+      }
+    }
+    ... on TextModule {
+      id
+      oid
+      fullBleed
+    }
+    ... on VideoModule {
+      id
+      oid
+      fullBleed
+      caption
+    }
+    ...Module_ProjectModule
+  }
+  aeroData {
+    externalUrl
+  }
+  adminNotices {
+    title
+    body
+    isReviewable
+  }
+  license {
+    license
+  }
+  features {
+    ...Project_ProjectFeature
+  }
+  stats {
+    appreciations {
+      all
+    }
+    views {
+      all
+    }
+    comments {
+      all
+    }
+  }
+  styles {
+    spacing {
+      projectTopMargin
+    }
+  }
+  colors {
+    r
+    g
+    b
+  }
+}
+fragment Project_Viewer on Viewer {
+  stats {
+    appreciations
+  }
+  pulsePoints {
+    displayFollow
+    displayAppreciate
+  }
+  flags {
+    hasSeenCreatorProIntroModal
+    onboardedAsHirer
+  }
+  creatorPro {
+    isActive
+    initialSubscriptionDate
+  }
+  recruiterPro {
+    isActive
+  }
+  createdOn
+  ...AppreciationNotification_Viewer
+  ...ProjectExtras_Viewer
+  ...AdvancedAnalyticsOverlay_Viewer
+}
+fragment ProjectComments_Viewer on Viewer {
+  ...ProjectCommentInput_Viewer
+  id
+}
+fragment ProjectCommentInput_Viewer on Viewer {
+  url
+  images {
+    size_50 {
+      url
+    }
+  }
+}
+fragment ProjectExtras_SourceFile on SourceFile {
+  ...ProjectInfo_SourceFile
+}
+fragment ProjectExtras_Project on Project {
+  isCommentingAllowed
+}
+fragment ProjectExtras_Viewer on Viewer {
+  ...ProjectInfo_Viewer
+}
+fragment ProjectInfo_SourceFile on SourceFile {
+  ...SourceAssetsPane_SourceFile
+}
+fragment ProjectInfo_Viewer on Viewer {
+  id
+  ...ProjectComments_Viewer
+}
+fragment ProjectLightbox_Project on Project {
+  id
+  slug
+  isOwner
+  ...ProjectInfoBox_Project
+}
+fragment SourceFilesProjectOverlay_SourceFile on SourceFile {
+  hasUserPurchased
+  ...SourceFileRow_SourceFile
+}
+fragment Video_VideoDisplay on VideoModule {
+  captionPlain
+  embed
+  height
+  id
+  width
+}
+fragment Actions_ImageModule on ImageModule {
+  id
+  hasCaiData
+  projectId
+  src
+  width
+  projectId
+  exifData {
+    lens {
+      ...Actions_exifDataValue
+    }
+    software {
+      ...Actions_exifDataValue
+    }
+    makeAndModel {
+      ...Actions_exifDataValue
+    }
+    focalLength {
+      ...Actions_exifDataValue
+    }
+    iso {
+      ...Actions_exifDataValue
+    }
+    location {
+      ...Actions_exifDataValue
+    }
+    flash {
+      ...Actions_exifDataValue
+    }
+    exposureMode {
+      ...Actions_exifDataValue
+    }
+    shutterSpeed {
+      ...Actions_exifDataValue
+    }
+    aperture {
+      ...Actions_exifDataValue
+    }
+  }
+}
+fragment Actions_exifDataValue on exifDataValue {
+  id
+  searchValue
+  label
+  value
+}
+fragment Actions_MediaCollectionComponent on MediaCollectionComponent {
+  id
+}
+fragment Audio_AudioModule on AudioModule {
+  captionPlain
+  embed
+  fullBleed
+  id
+}
+fragment Embed_ProjectModule on ProjectModule {
+  ... on EmbedModule {
+    ...ExternalEmbed_EmbedModule
+  }
+  ... on AudioModule {
+    isDoneProcessing
+    ...Audio_AudioModule
+  }
+  ... on VideoModule {
+    isDoneProcessing
+    ...Video_VideoModule
+  }
+}
+fragment ExternalEmbed_EmbedModule on EmbedModule {
+  captionPlain
+  fluidEmbed
+  embedModuleFullBleed: fullBleed
+  height
+  id
+  originalEmbed
+  originalHeight
+  originalWidth
+  width
+  widthUnit
+}
+fragment Image_ImageModule on ImageModule {
+  id
+  caption
+  captionAlignment
+  fullBleed
+  height
+  width
+  altText
+  ...Actions_ImageModule
+  ...ImageElement_ImageModule
+}
+fragment SingleImage_ImageModule on ImageModule {
+  id
+  caption
+  captionAlignment
+  fullBleed
+  height
+  width
+  imageSizes {
+    size_disp {
+      height
+      width
+    }
+  }
+  ...Actions_ImageModule
+  ...ImageElement_ImageModule
+}
+fragment ThreeD_ImageModule on ImageModule {
+  id
+  altText
+  threeDData {
+    iframeUrl
+  }
+}
+fragment Video_VideoModule on VideoModule {
+  fullBleed
+  id
+  ...Video_VideoDisplay
+}
+fragment Avatar_EmbedFragment on User {
+  id
+  images {
+    allAvailable {
+      url
+      width
+    }
+  }
+  displayName
+}
+fragment EmbedShareProjectCover_SourceFile on SourceFile {
+  ...PaidAndFreeAssetsCountBadge_Embed_SourceFile
+}
+fragment EmbedShareProjectCover_User on User {
+  ...Avatar_EmbedFragment
+}
+fragment EmbedShareProjectCover_Project on Project {
+  id
+  isPrivate
+  isPublished
+  isOwner
+  hasMatureContent
+  creator {
+    hasAllowEmbeds
+  }
+  colors {
+    ...DominantColor_Colors
+  }
+  sourceFiles {
+    ...EmbedShareProjectCover_SourceFile
+  }
+  name
+  url
+  covers {
+    allAvailable {
+      url
+      width
+      type
+    }
+    size_original_webp {
+      url
+      width
+      type
+    }
+  }
+  owners {
+    url
+    ...EmbedShareProjectCover_User
+  }
+}
+fragment PaidAndFreeAssetsCountBadge_Embed_SourceFile on SourceFile {
+  unitAmount
+  tier
+  hidden
+}
+fragment SourceFileRow_SourceFile on SourceFile {
+  assetId
+  cover {
+    coverUrl
+  }
+  title
+  extension
+  currency
+  unitAmount
+  renditionUrl
+  hasUserPurchased
+  tier
+  sourceFileOid: oid
+  sourceFileId
+  projectId
+  mimeType
+  category
+  licenseType
+  size
+  userId
+  creator {
+    username
+  }
+}
+fragment PaneHeader_User on User {
+  id
+  url
+  displayName
+  images {
+    allAvailable {
+      width
+      url
+      type
+    }
+  }
+}

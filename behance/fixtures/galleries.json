@@ -1,0 +1,606 @@
+{
+ "data": {
+  "galleries": [
+   {
+    "uniqueSlug": "best-of-behance",
+    "label": "Best of Behance",
+    "description": "Projects featured today by our curators",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/3bd3f0259027993.Y3JvcCwxMTIyLDg3OCwxNjMsMA.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "graphic-design",
+    "label": "Graphic Design",
+    "description": "The best graphic design work, including poster, logo, branding, music packaging and more",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/d22ed5250163489.Y3JvcCw5NjAxLDc1MDksMCwyMw.jpg"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "typography",
+      "label": "Typography",
+      "description": "The art and technique of arranging type, including type design, lettering, and calligraphy"
+     },
+     {
+      "uniqueSlug": "packaging",
+      "label": "Packaging",
+      "description": "Label and form design of containers for food, drinks, and other consumer products"
+     },
+     {
+      "uniqueSlug": "branding",
+      "label": "Branding",
+      "description": "The design of distinct brand identities for business, marketing, and advertising"
+     },
+     {
+      "uniqueSlug": "editorial",
+      "label": "Editorial",
+      "description": "Creative editorial spreads, magazine layouts, and book displays"
+     },
+     {
+      "uniqueSlug": "infographic",
+      "label": "Infographic",
+      "description": "Graphic visual representations of data for fast and easy comprehension"
+     },
+     {
+      "uniqueSlug": "poster",
+      "label": "Poster",
+      "description": "Eye-catching and informative graphic design that promotes an idea, product, or event in a public space"
+     },
+     {
+      "uniqueSlug": "graphic-design",
+      "label": "Graphic Design",
+      "description": "Visual communication and problem-solving through the use of typography, photography, illustration, and more"
+     },
+     {
+      "uniqueSlug": "exhibition-and-signage",
+      "label": "Exhibition & Signage",
+      "description": "Creative work, imagery, and graphics shown in public spaces"
+     },
+     {
+      "uniqueSlug": "logo",
+      "label": "Logo",
+      "description": "Graphic marks, emblems, or symbols used for branding, public identification, and recognition"
+     },
+     {
+      "uniqueSlug": "music-packaging",
+      "label": "Music Packaging",
+      "description": "Packaging and design for album covers, vinyl records jackets, and more"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "photography",
+    "label": "Photography",
+    "description": "From studio portraits to epic alpine landscapes, browse the best photography, retouching and photojournalism today",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/98899c257051323.Y3JvcCwzNzQ5LDI5MzIsMCw1MDE.jpg"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "photography",
+      "label": "Photography",
+      "description": "The art and practice of taking and processing photographs"
+     },
+     {
+      "uniqueSlug": "retouching",
+      "label": "Retouching",
+      "description": "Production processes for refining and altering digital images"
+     },
+     {
+      "uniqueSlug": "photojournalism",
+      "label": "Photojournalism",
+      "description": "Storytelling through the medium of photography, including documentaries, street, and travel photography"
+     },
+     {
+      "uniqueSlug": "automotive-photography",
+      "label": "Automotive Photography",
+      "description": "Capturing the design and ergonomics of cars and other motor vehicles on camera"
+     },
+     {
+      "uniqueSlug": "landscape-photography",
+      "label": "Landscape Photography",
+      "description": "Natural wonders of the world, captured on camera"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "illustration",
+    "label": "Illustration",
+    "description": "View illustration work in its many forms — including everything from sketchbooks to murals to character design and more",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/29db75256656123.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.png"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "illustration",
+      "label": "Illustration",
+      "description": "Editorial, commercial, artistic and other types of illustration"
+     },
+     {
+      "uniqueSlug": "character-design",
+      "label": "Character Design",
+      "description": "Fan art, cartooning, caricature, and character design for movies, games, 3D and more"
+     },
+     {
+      "uniqueSlug": "digital-art",
+      "label": "Digital Art",
+      "description": "Creative work made with digital tools, including digital painting, matte painting, CGI, and more"
+     },
+     {
+      "uniqueSlug": "street-art",
+      "label": "Street Art",
+      "description": "Visual art created in public locations outside of the context of traditional art venues, including graffiti and non-sanctioned public art"
+     },
+     {
+      "uniqueSlug": "sketching",
+      "label": "Sketching",
+      "description": "Rapidly executed freehand drawings, used as a quick way of graphically demonstrating an idea"
+     },
+     {
+      "uniqueSlug": "comic",
+      "label": "Comic",
+      "description": "Sequential art in the form of comic strips, editorial cartoons, graphic novels, and more"
+     },
+     {
+      "uniqueSlug": "t-shirt",
+      "label": "T-Shirt",
+      "description": "Design and graphic application of imagery on tees and other clothing items"
+     },
+     {
+      "uniqueSlug": "surface-design",
+      "label": "Surface Design",
+      "description": "Murals, pattern design on objects, hand-painted objects, and more"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "3d-art",
+    "label": "3D Art",
+    "description": "Three dimensional digital art, produced with specialized software",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/89425d258632603.Y3JvcCwxMzgwLDEwODAsMzU4LDA.png"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "ar-vr",
+      "label": "AR/VR",
+      "description": "Augmented reality and virtual reality experiences that bridge the digital and physical worlds"
+     },
+     {
+      "uniqueSlug": "3d-art",
+      "label": "3D Art",
+      "description": "Three dimensional digital art, produced with specialized software"
+     },
+     {
+      "uniqueSlug": "3d-motion",
+      "label": "3D Motion",
+      "description": "Three dimensional digital animation, produced with specialized software"
+     },
+     {
+      "uniqueSlug": "cgi",
+      "label": "CGI",
+      "description": "Computer generated imagery to visualize new worlds in a digital format"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "ui-ux",
+    "label": "UI/UX",
+    "description": "Find curated interaction design work from cutting edge UI/UX design to detailed iconography",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/048fd2258896237.Y3JvcCwzMDY4LDI0MDAsMCww.png"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "icon-design",
+      "label": "Icon Design",
+      "description": "Design of a graphic symbol for user interfaces"
+     },
+     {
+      "uniqueSlug": "ui-ux",
+      "label": "UI/UX",
+      "description": "Design of a user interface and experience, designed for mobile devices, desktop screens, and more"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "motion",
+    "label": "Motion",
+    "description": "Watch amazing short films, motion graphics reels, and endlessly entertaining animated GIFs",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/d2ca18256583265.6b006030cf171.jpg"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "motion-graphics",
+      "label": "Motion Graphics",
+      "description": "Animation or digital footage creating the illusion of motion"
+     },
+     {
+      "uniqueSlug": "film",
+      "label": "Film",
+      "description": "The art of making and editing motion pictures, including cinematography, film photography, and film direction"
+     },
+     {
+      "uniqueSlug": "set-props-and-costume",
+      "label": "Set, Props & Costume",
+      "description": "Theatrical, film, and television design, including the designs for the setting, wardrobe, and other objects used on set"
+     },
+     {
+      "uniqueSlug": "gif",
+      "label": "GIF",
+      "description": "Engaging and clever use of motion in short, looping animated images"
+     },
+     {
+      "uniqueSlug": "styleframing",
+      "label": "Styleframing",
+      "description": "Digital illustrations of a scene's mood, color, or background to visualize scenes for film and motion"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "architecture",
+    "label": "Architecture",
+    "description": "From residential interiors to the cities of the future, browse the best interior design, architectural photography and visualization today",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/e48c56259207169.Y3JvcCwxODY5LDE0NjEsMCw2NzA.png"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "architecture",
+      "label": "Architecture",
+      "description": "The art and practice of designing and constructing buildings and structures"
+     },
+     {
+      "uniqueSlug": "interior-design",
+      "label": "Interior Design",
+      "description": "Enhancing the interior of a building to achieve a more aesthetically and functionally pleasing environment for the people using the space"
+     },
+     {
+      "uniqueSlug": "architecture-photography",
+      "label": "Architecture Photography",
+      "description": "Photography that captures the material form of buildings and other structures"
+     },
+     {
+      "uniqueSlug": "architecture-visualization",
+      "label": "Architecture Visualization",
+      "description": "Digital and realistic representations of architecture"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "product-design",
+    "label": "Product Design",
+    "description": "Browse tangible real-world products from fields including automotive, jewelry, toy and industrial design",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/5d258a257995697.Y3JvcCwxMDgwLDg0NCwwLDExNw.png"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "industrial-design",
+      "label": "Industrial Design",
+      "description": "Concepts and designs for manufactured products"
+     },
+     {
+      "uniqueSlug": "jewelry",
+      "label": "Jewelry",
+      "description": "Fine, costume, and experimental jewelry and metal work"
+     },
+     {
+      "uniqueSlug": "furniture",
+      "label": "Furniture",
+      "description": "Designing objects for the home and office that combine aesthetics, function, and practicality"
+     },
+     {
+      "uniqueSlug": "toy-design",
+      "label": "Toy Design",
+      "description": "The creative process behind art toys, figurines, and collectible dolls"
+     },
+     {
+      "uniqueSlug": "automotive-design",
+      "label": "Automotive Design",
+      "description": "Interior and exterior design processes of automotive vehicles, including cars, bicycles, free-motor flying, and more"
+     },
+     {
+      "uniqueSlug": "visualization",
+      "label": "Visualization",
+      "description": "Sketching, concept modelling, surfacing, and other visualization tools for industrial, product, and automotive design"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "fashion",
+    "label": "Fashion",
+    "description": "Explore the most cutting-edge fashion in the field today, from styling to models to makeup",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/a651d6258821917.Y3JvcCwxMjgwLDEwMDEsMCw0MDg.jpg"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "textile-design",
+      "label": "Textile Design",
+      "description": "Design of textiles with painting, screen printing, weaving, and knitting"
+     },
+     {
+      "uniqueSlug": "fashion",
+      "label": "Fashion",
+      "description": "A showcase of trend-setting photography, styling, fashion design, textiles, and more"
+     },
+     {
+      "uniqueSlug": "apparel",
+      "label": "Apparel",
+      "description": "Design, production, and presentation of contemporary accessories, including footwear, bags, pins, and patches"
+     },
+     {
+      "uniqueSlug": "makeup-arts",
+      "label": "Makeup Arts",
+      "description": "Transforming or enhancing the appearance of the body via makeup, hair styling, and beauty photography"
+     },
+     {
+      "uniqueSlug": "modeling",
+      "label": "Modeling",
+      "description": "Model test photography and model portfolios in fashion and beauty photoshoots"
+     },
+     {
+      "uniqueSlug": "fashion-design",
+      "label": "Fashion Design",
+      "description": "Inspirational clothing and accessory design, from the classic to the avant garde"
+     },
+     {
+      "uniqueSlug": "fashion-retouching",
+      "label": "Fashion Retouching",
+      "description": "Postproduction processes for refining and altering digital images in beauty and fashion"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "advertising",
+    "label": "Advertising",
+    "description": "The most engaging copywriting, art direction and creative direction across print, interactive, broadcast media and more",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/47c932248449471.Y3JvcCw4MDgsNjMyLDAsMA.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "fine-arts",
+    "label": "Fine Arts",
+    "description": "A diverse collection of the most creative fine arts projects: sculpture, painting, drawing, and more",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/e70435258850103.Y3JvcCw4NzYsNjg1LDI2MCwxNDM.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "crafts",
+    "label": "Crafts",
+    "description": "Find the best craft work by top artisans, including woodworking, ceramics and paper works",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/2f1704161545221.Y3JvcCwxNTQzLDEyMDcsMTc4OCw1MTU.jpg"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "paper-works",
+      "label": "Paper Works",
+      "description": "Art forms using paper as the primary artistic medium for the creation of one, two or three-dimensional objects"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "game-design",
+    "label": "Game Design",
+    "description": "Discover how well-designed games are put together, from the animation to the character designs",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/7f85ef166397261.Y3JvcCw5NTgsNzUwLDE5OSww.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "sound",
+    "label": "Sound",
+    "description": "Listen to full-length studio albums, video game soundtracks, or sound design for motion pieces",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/7af645247702143.Y3JvcCwyNzM4LDIxNDIsNTI4LDA.png"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "photoshop",
+    "label": "Photoshop",
+    "description": "Create anything you can imagine with Photoshop, the world’s best imaging and design app",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/1f0d6a248849731.Y3JvcCw5NTMsNzQ1LDMyNSw0NjI.jpg"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "photoshop",
+      "label": "Photoshop",
+      "description": "Create anything you can imagine with Photoshop, the world’s best imaging and design app"
+     },
+     {
+      "uniqueSlug": "photoshop-on-the-ipad",
+      "label": "Photoshop on the iPad",
+      "description": "Create anything you can imagine with Photoshop, the world’s best imaging and design app"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "lightroom",
+    "label": "Lightroom",
+    "description": "With Lightroom, your photography goes where you go. Organize, edit, and share your photos from anywhere",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/afb86b258400817.Y3JvcCwxOTYzLDE1MzYsMzg4LDA.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "illustrator",
+    "label": "Illustrator",
+    "description": "Create beautiful vector art in Illustrator. Make logos, icons, sketches, typography, and complex illustrations",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/7acba1227736817.Y3JvcCw4MDgsNjMyLDAsMA.jpg"
+     }
+    },
+    "subcategories": [
+     {
+      "uniqueSlug": "illustrator",
+      "label": "Illustrator",
+      "description": "Create beautiful vector art in Illustrator. Make logos, icons, sketches, typography, and complex illustrations"
+     },
+     {
+      "uniqueSlug": "illustrator-on-the-ipad",
+      "label": "Illustrator on the iPad",
+      "description": "Create beautiful graphics and illustrations with Pencil and touch on your iPad Pro"
+     }
+    ]
+   },
+   {
+    "uniqueSlug": "indesign",
+    "label": "InDesign",
+    "description": "Craft elegant layouts at your desk or on the go with InDesign, the industry-leading page design and layout toolset",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/d178d3253964287.Y3JvcCwxMDUyLDgyMywxNjksMzY.png"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "premiere-pro",
+    "label": "Premiere Pro",
+    "description": "Make stunning videos virtually anywhere with Premiere Pro. Edit and create professional productions for film, television, and web",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/7d59dc257747953.Y3JvcCw4NjUsNjc2LDI0OCw1OQ.png"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "after-effects",
+    "label": "After Effects",
+    "description": "Create incredible motion graphics and visual effects with After Effects for film, TV, video, and web",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/5d9175250197785.Y3JvcCwyMjkxLDE3OTEsNTYsMA.png"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "stock",
+    "label": "Stock",
+    "description": "Access stunning, high-quality images, graphics, videos, templates, and 3D assets contributed by the Adobe creative community",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/02c6f3210973045.Y3JvcCw0MDQxLDMxNjAsMCww.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "capture",
+    "label": "Capture",
+    "description": "Transform the world around you into assets for all your creative projects with Capture. Make brushes, vector shapes, materials, patterns, and more",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/035a49134632431.Y3JvcCw0NDgwLDM1MDQsMCw4NTM.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "substance-3d-designer",
+    "label": "Substance 3D Designer",
+    "description": "Design 3D materials, models and lighting environments with the total control of node-based authoring",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/7e8e78198943557.Y3JvcCw4MDgsNjMyLDAsMA.png"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "substance-3d-painter",
+    "label": "Substance 3D Painter",
+    "description": "Texture 3D models in real time with this industry standard app",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/b13539229341347.Y3JvcCwyNzYxLDIxNjAsNTQwLDA.jpg"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "substance-3d-sampler",
+    "label": "Substance 3D Sampler",
+    "description": "Create 3D materials and lighting environments from real-life images with Sampler’s AI-powered scan processor",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/69026d209116567.Y3JvcCwyMDY0LDE2MTUsNSww.png"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "substance-3d-stager",
+    "label": "Substance 3D Stager",
+    "description": "Compose and render state-of-the-art 3D scenes in your own virtual studio",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/69026d209116567.Y3JvcCwyMDY0LDE2MTUsNSww.png"
+     }
+    },
+    "subcategories": []
+   },
+   {
+    "uniqueSlug": "fresco",
+    "label": "Fresco",
+    "description": "Built especially for artists and focused on their needs, Adobe Fresco combines vector and raster brushes with favorites from Photoshop",
+    "backgroundImage": {
+     "size_202": {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/077bd0241497417.Y3JvcCwzMDUxLDIzODcsMjI2LDA.jpg"
+     }
+    },
+    "subcategories": []
+   }
+  ]
+ }
+}

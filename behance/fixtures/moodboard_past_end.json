@@ -1,0 +1,72 @@
+{
+ "data": {
+  "viewer": null,
+  "moodboard": {
+   "id": 222464861,
+   "label": "Best of Behance 2025",
+   "privacy": "public",
+   "followerCount": 709,
+   "isFollowing": false,
+   "projectCount": 201,
+   "url": "/moodboard/222464861/Best-of-Behance-2025",
+   "isOwner": false,
+   "owners": [
+    {
+     "displayName": "Behance Team",
+     "hasPremiumAccess": false,
+     "id": 495306149,
+     "isFollowing": false,
+     "isProfileOwner": false,
+     "location": "New York, NY, USA",
+     "locationUrl": "https://www.behance.net/search/users?country=US&state=New+York&city=New+York",
+     "url": "https://www.behance.net/behance",
+     "username": "behance",
+     "isMessageButtonVisible": true,
+     "availabilityInfo": {
+      "availabilityTimeline": "within_three_months",
+      "isAvailableFullTime": false,
+      "isAvailableFreelance": false,
+      "hiringTimeline": {
+       "key": "over_a_month",
+       "label": "Over a month"
+      }
+     },
+     "creatorPro": {
+      "isActive": false,
+      "initialSubscriptionDate": null
+     },
+     "recruiterPro": {
+      "isActive": false
+     },
+     "images": {
+      "size_50": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/50"
+      },
+      "size_100": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/100"
+      },
+      "size_115": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/115"
+      },
+      "size_230": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/230"
+      },
+      "size_138": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/138"
+      },
+      "size_276": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/276"
+      }
+     }
+    }
+   ],
+   "items": {
+    "pageInfo": {
+     "endCursor": null,
+     "hasNextPage": false
+    },
+    "nodes": []
+   }
+  }
+ }
+}

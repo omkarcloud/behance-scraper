@@ -1,0 +1,85 @@
+query GetUserFollowing($username: String, $first: Int, $after: String) {
+          user(username: $username) {
+            following(first: $first, after: $after) {
+              pageInfo {
+                endCursor
+                hasNextPage
+              }
+              nodes {
+                user {
+                  ...UserProfileRowFields
+                }
+              }
+            }
+          }
+        }
+fragment UserProfileRowFields on User {
+    username
+    displayName
+    creativeFields {
+      name
+      id
+      url
+    }
+    creatorPro {
+      initialSubscriptionDate
+      isActive
+    }
+    recruiterPro {
+      isActive
+    }
+    firstName
+    id
+    city
+    images {
+      size_50 {
+        url
+      }
+      size_100 {
+        url
+      }
+      size_115 {
+        url
+      }
+      size_230 {
+        url
+      }
+      size_138 {
+        url
+      }
+      size_276 {
+        url
+      }
+    }
+    url
+    location
+    locationUrl
+    isProfileOwner
+    isFollowing
+    hasPremiumAccess
+    bannerImageUrl
+    creativeFields {
+      name
+      id
+    }
+    stats {
+      appreciations
+      views
+    }
+    profileProjects {
+      nodes {
+        url
+        covers {
+          size_202 {
+            url
+          }
+          size_404 {
+            url
+          }
+          size_808 {
+            url
+          }
+        }
+      }
+    }
+  }

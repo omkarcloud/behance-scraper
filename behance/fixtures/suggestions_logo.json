@@ -1,0 +1,50 @@
+{
+ "data": {
+  "searchTermSuggestions": [
+   {
+    "text": "logo design"
+   },
+   {
+    "text": "logo design branding"
+   },
+   {
+    "text": "logo design brand identity"
+   },
+   {
+    "text": "logo design visual identity"
+   },
+   {
+    "text": "logo design graphic designer"
+   },
+   {
+    "text": "logo design adobe illustrator"
+   },
+   {
+    "text": "logo design social media post"
+   },
+   {
+    "text": "logo design photoshop"
+   },
+   {
+    "text": "logo design advertising"
+   },
+   {
+    "text": "logo design poster"
+   },
+   {
+    "text": "logo design socialmedia"
+   }
+  ],
+  "searchShortcuts": [
+   {
+    "title": "logo",
+    "description": "Downloadable Assets",
+    "entity": {
+     "__typename": "AssetShortcut",
+     "urlPath": "/assets?search=logo",
+     "isCategory": false
+    }
+   }
+  ]
+ }
+}

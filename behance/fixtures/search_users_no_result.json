@@ -1,0 +1,20 @@
+{
+ "data": {
+  "search": {
+   "nodes": [],
+   "pageInfo": {
+    "hasNextPage": false,
+    "endCursor": null
+   },
+   "metaContent": {
+    "totalEntityCount": 0,
+    "csam": {
+     "isCSAMViolation": false,
+     "description": "",
+     "helpResource": "",
+     "reportingOption": ""
+    }
+   }
+  }
+ }
+}

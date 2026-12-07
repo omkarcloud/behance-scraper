@@ -1,0 +1,1415 @@
+{
+ "data": {
+  "viewer": null,
+  "moodboard": {
+   "id": 222464861,
+   "label": "Best of Behance 2025",
+   "privacy": "public",
+   "followerCount": 709,
+   "isFollowing": false,
+   "projectCount": 201,
+   "url": "/moodboard/222464861/Best-of-Behance-2025",
+   "isOwner": false,
+   "owners": [
+    {
+     "displayName": "Behance Team",
+     "hasPremiumAccess": false,
+     "id": 495306149,
+     "isFollowing": false,
+     "isProfileOwner": false,
+     "location": "New York, NY, USA",
+     "locationUrl": "https://www.behance.net/search/users?country=US&state=New+York&city=New+York",
+     "url": "https://www.behance.net/behance",
+     "username": "behance",
+     "isMessageButtonVisible": true,
+     "availabilityInfo": {
+      "availabilityTimeline": "within_three_months",
+      "isAvailableFullTime": false,
+      "isAvailableFreelance": false,
+      "hiringTimeline": {
+       "key": "over_a_month",
+       "label": "Over a month"
+      }
+     },
+     "creatorPro": {
+      "isActive": false,
+      "initialSubscriptionDate": null
+     },
+     "recruiterPro": {
+      "isActive": false
+     },
+     "images": {
+      "size_50": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/50"
+      },
+      "size_100": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/100"
+      },
+      "size_115": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/115"
+      },
+      "size_230": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/230"
+      },
+      "size_138": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/138"
+      },
+      "size_276": {
+       "url": "https://pps.services.adobe.com/api/profile/E49B178A5E54416E0A495ED1@AdobeID/image/658a3ff5-a833-473c-ab59-076040d35b50/276"
+      }
+     }
+    }
+   ],
+   "items": {
+    "pageInfo": {
+     "endCursor": "Ng==",
+     "hasNextPage": true
+    },
+    "nodes": [
+     {
+      "id": 225052801,
+      "entityType": "project",
+      "width": 404,
+      "height": 316,
+      "flexWidth": 332.40506329113924,
+      "flexHeight": 78.21782178217822,
+      "images": [
+       {
+        "size": "808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "404",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "404_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404_webp/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "202",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "202_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202_webp/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "230",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "230_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230_webp/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "115",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "115_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115_webp/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "original",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "original_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "max_808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       },
+       {
+        "size": "max_808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+       }
+      ],
+      "entity": {
+       "__typename": "Project",
+       "id": 225052801,
+       "oid": "Q9Le9q4JD_iyxPcetCveMQ",
+       "isOwner": 0,
+       "publishedOn": 1747077157,
+       "matureAccess": "allowed",
+       "hasMatureContent": false,
+       "modifiedOn": 1792845039,
+       "name": "Noodlz",
+       "url": "https://www.behance.net/gallery/225052801/Noodlz",
+       "isPrivate": false,
+       "slug": "Noodlz",
+       "privacyLevel": "PUBLIC",
+       "license": {
+        "license": "no-use",
+        "description": "No-use",
+        "id": 7,
+        "label": "All Rights Reserved",
+        "url": null,
+        "text": "No use is allowed without explicit permission from owner",
+        "images": [
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/zero.svg?cb=264615658"
+        ]
+       },
+       "fields": [
+        {
+         "label": "Motion Graphics"
+        },
+        {
+         "label": "Animation"
+        },
+        {
+         "label": "3D Art"
+        }
+       ],
+       "colors": {
+        "r": 215,
+        "g": 185,
+        "b": 167
+       },
+       "owners": [
+        {
+         "displayName": "Abraham E.",
+         "hasPremiumAccess": false,
+         "id": 88673697,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Brighton, United Kingdom",
+         "locationUrl": "https://www.behance.net/search/users?country=GB&city=Brighton",
+         "url": "https://www.behance.net/abraham-e",
+         "username": "abraham-e",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": null,
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/CA26A7D2598192ED0A495C80@AdobeID/image/8a58fbdc-9e23-4083-996c-df48d753ccb6/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/CA26A7D2598192ED0A495C80@AdobeID/image/8a58fbdc-9e23-4083-996c-df48d753ccb6/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/CA26A7D2598192ED0A495C80@AdobeID/image/8a58fbdc-9e23-4083-996c-df48d753ccb6/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/CA26A7D2598192ED0A495C80@AdobeID/image/8a58fbdc-9e23-4083-996c-df48d753ccb6/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/CA26A7D2598192ED0A495C80@AdobeID/image/8a58fbdc-9e23-4083-996c-df48d753ccb6/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/CA26A7D2598192ED0A495C80@AdobeID/image/8a58fbdc-9e23-4083-996c-df48d753ccb6/276"
+          }
+         }
+        }
+       ],
+       "covers": {
+        "size_original": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/original/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+        },
+        "size_max_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+        },
+        "size_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/808/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+        },
+        "size_404": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/404/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+        },
+        "size_202": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/202/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+        },
+        "size_230": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/230/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+        },
+        "size_115": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/115/70c350225052801.Y3JvcCwyMjM4LDE3NTEsOTM2LDI0Mw.jpg"
+        }
+       },
+       "stats": {
+        "views": {
+         "all": 16006
+        },
+        "appreciations": {
+         "all": 2235
+        },
+        "comments": {
+         "all": 168
+        }
+       }
+      }
+     },
+     {
+      "id": 218793253,
+      "entityType": "project",
+      "width": 404,
+      "height": 316,
+      "flexWidth": 332.40506329113924,
+      "flexHeight": 78.21782178217822,
+      "images": [
+       {
+        "size": "808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "404",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "404_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404_webp/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "202",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "202_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202_webp/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "230",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "230_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230_webp/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "115",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "115_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115_webp/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "original",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "original_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "max_808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       },
+       {
+        "size": "max_808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+       }
+      ],
+      "entity": {
+       "__typename": "Project",
+       "id": 218793253,
+       "oid": "Ww0_M7ZXWsN7rbQ9_Fw6Ww",
+       "isOwner": 0,
+       "publishedOn": 1739013639,
+       "matureAccess": "allowed",
+       "hasMatureContent": false,
+       "modifiedOn": 1793356225,
+       "name": "Plastic Flowers",
+       "url": "https://www.behance.net/gallery/218793253/Plastic-Flowers",
+       "isPrivate": false,
+       "slug": "Plastic-Flowers",
+       "privacyLevel": "PUBLIC",
+       "license": {
+        "license": "no-use",
+        "description": "No-use",
+        "id": 7,
+        "label": "All Rights Reserved",
+        "url": null,
+        "text": "No use is allowed without explicit permission from owner",
+        "images": [
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/zero.svg?cb=264615658"
+        ]
+       },
+       "fields": [
+        {
+         "label": "3D Art"
+        }
+       ],
+       "colors": {
+        "r": 83,
+        "g": 91,
+        "b": 116
+       },
+       "owners": [
+        {
+         "displayName": "Maximilien Vert",
+         "hasPremiumAccess": false,
+         "id": 364417721,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Paris, France",
+         "locationUrl": "https://www.behance.net/search/users?country=FR&city=Paris",
+         "url": "https://www.behance.net/maximilienvert",
+         "username": "maximilienvert",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": {
+          "availabilityTimeline": null,
+          "isAvailableFullTime": false,
+          "isAvailableFreelance": true,
+          "hiringTimeline": {
+           "key": "in_a_month",
+           "label": "In a month"
+          }
+         },
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/F6396C8D5CB0864F0A495C73@adobe.com/image/4400acf7-e945-45f8-8dfd-5b997ba0abf9/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/F6396C8D5CB0864F0A495C73@adobe.com/image/4400acf7-e945-45f8-8dfd-5b997ba0abf9/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/F6396C8D5CB0864F0A495C73@adobe.com/image/4400acf7-e945-45f8-8dfd-5b997ba0abf9/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/F6396C8D5CB0864F0A495C73@adobe.com/image/4400acf7-e945-45f8-8dfd-5b997ba0abf9/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/F6396C8D5CB0864F0A495C73@adobe.com/image/4400acf7-e945-45f8-8dfd-5b997ba0abf9/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/F6396C8D5CB0864F0A495C73@adobe.com/image/4400acf7-e945-45f8-8dfd-5b997ba0abf9/276"
+          }
+         }
+        }
+       ],
+       "covers": {
+        "size_original": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/original/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+        },
+        "size_max_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+        },
+        "size_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/808/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+        },
+        "size_404": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/404/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+        },
+        "size_202": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/202/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+        },
+        "size_230": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/230/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+        },
+        "size_115": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/115/b1fe06218793253.Y3JvcCwxNDAwLDEwOTUsMCwyMDQ.jpg"
+        }
+       },
+       "stats": {
+        "views": {
+         "all": 18499
+        },
+        "appreciations": {
+         "all": 2180
+        },
+        "comments": {
+         "all": 74
+        }
+       }
+      }
+     },
+     {
+      "id": 234845949,
+      "entityType": "project",
+      "width": 404,
+      "height": 316,
+      "flexWidth": 332.40506329113924,
+      "flexHeight": 78.21782178217822,
+      "images": [
+       {
+        "size": "808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "404",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "404_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404_webp/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "202",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "202_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202_webp/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "230",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "230_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230_webp/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "115",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "115_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115_webp/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "original",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "original_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "max_808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       },
+       {
+        "size": "max_808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+       }
+      ],
+      "entity": {
+       "__typename": "Project",
+       "id": 234845949,
+       "oid": "qzQprht_lQ-5mGNVBiZ-Cg",
+       "isOwner": 0,
+       "publishedOn": 1758230714,
+       "matureAccess": "allowed",
+       "hasMatureContent": false,
+       "modifiedOn": 1789534856,
+       "name": "MOTI VID KOTI | MOCHI PACKAGING DESIGN",
+       "url": "https://www.behance.net/gallery/234845949/MOTI-VID-KOTI-MOCHI-PACKAGING-DESIGN",
+       "isPrivate": false,
+       "slug": "MOTI-VID-KOTI-MOCHI-PACKAGING-DESIGN",
+       "privacyLevel": "PUBLIC",
+       "license": {
+        "license": "no-use",
+        "description": "No-use",
+        "id": 7,
+        "label": "All Rights Reserved",
+        "url": null,
+        "text": "No use is allowed without explicit permission from owner",
+        "images": [
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/zero.svg?cb=264615658"
+        ]
+       },
+       "fields": [
+        {
+         "label": "Graphic Design"
+        },
+        {
+         "label": "Packaging"
+        },
+        {
+         "label": "Branding"
+        }
+       ],
+       "colors": {
+        "r": 201,
+        "g": 213,
+        "b": 218
+       },
+       "owners": [
+        {
+         "displayName": "Kateryna Kravchuk",
+         "hasPremiumAccess": false,
+         "id": 93676939,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Kyiv, Ukraine",
+         "locationUrl": "https://www.behance.net/search/users?country=UA&city=Kyiv",
+         "url": "https://www.behance.net/kravchukk",
+         "username": "kravchukk",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": {
+          "availabilityTimeline": "within_next_few_weeks",
+          "isAvailableFullTime": true,
+          "isAvailableFreelance": true,
+          "hiringTimeline": {
+           "key": "now",
+           "label": "Now"
+          }
+         },
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://mir-s3-cdn-cf.behance.net/user/50/3d8bc793676939.68cb0c33eb8c4.png"
+          },
+          "size_100": {
+           "url": "https://mir-s3-cdn-cf.behance.net/user/100/3d8bc793676939.68cb0c33eb8c4.png"
+          },
+          "size_115": {
+           "url": "https://mir-s3-cdn-cf.behance.net/user/115/3d8bc793676939.68cb0c33eb8c4.png"
+          },
+          "size_230": {
+           "url": "https://mir-s3-cdn-cf.behance.net/user/230/3d8bc793676939.68cb0c33eb8c4.png"
+          },
+          "size_138": {
+           "url": "https://mir-s3-cdn-cf.behance.net/user/138/3d8bc793676939.68cb0c33eb8c4.png"
+          },
+          "size_276": {
+           "url": "https://mir-s3-cdn-cf.behance.net/user/276/3d8bc793676939.68cb0c33eb8c4.png"
+          }
+         }
+        }
+       ],
+       "covers": {
+        "size_original": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/original/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+        },
+        "size_max_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+        },
+        "size_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/808/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+        },
+        "size_404": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/404/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+        },
+        "size_202": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/202/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+        },
+        "size_230": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/230/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+        },
+        "size_115": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/115/85daf3234845949.Y3JvcCwxMzYyLDEwNjYsMTA3LDA.png"
+        }
+       },
+       "stats": {
+        "views": {
+         "all": 33247
+        },
+        "appreciations": {
+         "all": 3329
+        },
+        "comments": {
+         "all": 206
+        }
+       }
+      }
+     },
+     {
+      "id": 217828251,
+      "entityType": "project",
+      "width": 404,
+      "height": 316,
+      "flexWidth": 332.40506329113924,
+      "flexHeight": 78.21782178217822,
+      "images": [
+       {
+        "size": "808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "404",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "404_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404_webp/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "202",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "202_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202_webp/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "230",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "230_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230_webp/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "115",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "115_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115_webp/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "original",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "original_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "max_808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/420b5d217828251.6798293216d8d.jpg"
+       },
+       {
+        "size": "max_808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/420b5d217828251.6798293216d8d.jpg"
+       }
+      ],
+      "entity": {
+       "__typename": "Project",
+       "id": 217828251,
+       "oid": "_5130HMGV5vPqEvo8G4MOA",
+       "isOwner": 0,
+       "publishedOn": 1737996809,
+       "matureAccess": "allowed",
+       "hasMatureContent": false,
+       "modifiedOn": 1784563146,
+       "name": "Hamilton® | Goodbye Mercedes",
+       "url": "https://www.behance.net/gallery/217828251/Hamilton-Goodbye-Mercedes",
+       "isPrivate": false,
+       "slug": "Hamilton-Goodbye-Mercedes",
+       "privacyLevel": "PUBLIC",
+       "license": {
+        "license": "no-use",
+        "description": "No-use",
+        "id": 7,
+        "label": "All Rights Reserved",
+        "url": null,
+        "text": "No use is allowed without explicit permission from owner",
+        "images": [
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/zero.svg?cb=264615658"
+        ]
+       },
+       "fields": [
+        {
+         "label": "3D Art"
+        },
+        {
+         "label": "Art Direction"
+        },
+        {
+         "label": "Graphic Design"
+        }
+       ],
+       "colors": {
+        "r": 190,
+        "g": 196,
+        "b": 205
+       },
+       "owners": [
+        {
+         "displayName": "ClydeStudio® ‎",
+         "hasPremiumAccess": false,
+         "id": 144815109,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Paris, France",
+         "locationUrl": "https://www.behance.net/search/users?country=FR&city=Paris",
+         "url": "https://www.behance.net/clydestudio",
+         "username": "clydestudio",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": {
+          "availabilityTimeline": null,
+          "isAvailableFullTime": true,
+          "isAvailableFreelance": true,
+          "hiringTimeline": null
+         },
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/D8A840415A91F5EA0A495D70@AdobeID/image/3957f5a1-89fe-4d7c-863e-80b6ffb6ad52/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/D8A840415A91F5EA0A495D70@AdobeID/image/3957f5a1-89fe-4d7c-863e-80b6ffb6ad52/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/D8A840415A91F5EA0A495D70@AdobeID/image/3957f5a1-89fe-4d7c-863e-80b6ffb6ad52/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/D8A840415A91F5EA0A495D70@AdobeID/image/3957f5a1-89fe-4d7c-863e-80b6ffb6ad52/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/D8A840415A91F5EA0A495D70@AdobeID/image/3957f5a1-89fe-4d7c-863e-80b6ffb6ad52/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/D8A840415A91F5EA0A495D70@AdobeID/image/3957f5a1-89fe-4d7c-863e-80b6ffb6ad52/276"
+          }
+         }
+        }
+       ],
+       "covers": {
+        "size_original": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/original/420b5d217828251.6798293216d8d.jpg"
+        },
+        "size_max_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/420b5d217828251.6798293216d8d.jpg"
+        },
+        "size_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/808/420b5d217828251.6798293216d8d.jpg"
+        },
+        "size_404": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/404/420b5d217828251.6798293216d8d.jpg"
+        },
+        "size_202": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/202/420b5d217828251.6798293216d8d.jpg"
+        },
+        "size_230": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/230/420b5d217828251.6798293216d8d.jpg"
+        },
+        "size_115": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/115/420b5d217828251.6798293216d8d.jpg"
+        }
+       },
+       "stats": {
+        "views": {
+         "all": 13058
+        },
+        "appreciations": {
+         "all": 1657
+        },
+        "comments": {
+         "all": 88
+        }
+       }
+      }
+     },
+     {
+      "id": 230040925,
+      "entityType": "project",
+      "width": 404,
+      "height": 316,
+      "flexWidth": 332.40506329113924,
+      "flexHeight": 78.21782178217822,
+      "images": [
+       {
+        "size": "808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "404",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "404_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404_webp/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "202",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "202_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202_webp/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "230",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "230_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230_webp/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "115",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "115_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115_webp/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "original",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "original_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "max_808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       },
+       {
+        "size": "max_808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+       }
+      ],
+      "entity": {
+       "__typename": "Project",
+       "id": 230040925,
+       "oid": "T74Eot_fO5T8TrAYY7xPig",
+       "isOwner": 0,
+       "publishedOn": 1752144072,
+       "matureAccess": "allowed",
+       "hasMatureContent": false,
+       "modifiedOn": 1790949136,
+       "name": "Mondo | Branding",
+       "url": "https://www.behance.net/gallery/230040925/Mondo-Branding",
+       "isPrivate": false,
+       "slug": "Mondo-Branding",
+       "privacyLevel": "PUBLIC",
+       "license": {
+        "license": "no-use",
+        "description": "No-use",
+        "id": 7,
+        "label": "All Rights Reserved",
+        "url": null,
+        "text": "No use is allowed without explicit permission from owner",
+        "images": [
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/zero.svg?cb=264615658"
+        ]
+       },
+       "fields": [
+        {
+         "label": "Branding"
+        },
+        {
+         "label": "Logo Design"
+        },
+        {
+         "label": "Graphic Design"
+        }
+       ],
+       "colors": {
+        "r": 167,
+        "g": 0,
+        "b": 0
+       },
+       "owners": [
+        {
+         "displayName": "DOMINGO. ™",
+         "hasPremiumAccess": false,
+         "id": 673535449,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Barcelona, Spain",
+         "locationUrl": "https://www.behance.net/search/users?country=ES&city=Barcelona",
+         "url": "https://www.behance.net/thisisdomingo",
+         "username": "thisisdomingo",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": {
+          "availabilityTimeline": null,
+          "isAvailableFullTime": true,
+          "isAvailableFreelance": true,
+          "hiringTimeline": null
+         },
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/FC49735A5F47808F0A495FEB@AdobeID/image/1164f573-0b40-4305-b197-b6b131b980fa/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/FC49735A5F47808F0A495FEB@AdobeID/image/1164f573-0b40-4305-b197-b6b131b980fa/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/FC49735A5F47808F0A495FEB@AdobeID/image/1164f573-0b40-4305-b197-b6b131b980fa/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/FC49735A5F47808F0A495FEB@AdobeID/image/1164f573-0b40-4305-b197-b6b131b980fa/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/FC49735A5F47808F0A495FEB@AdobeID/image/1164f573-0b40-4305-b197-b6b131b980fa/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/FC49735A5F47808F0A495FEB@AdobeID/image/1164f573-0b40-4305-b197-b6b131b980fa/276"
+          }
+         }
+        },
+        {
+         "displayName": "Agostina Benaglia",
+         "hasPremiumAccess": false,
+         "id": 1546313,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Barcelona, Spain",
+         "locationUrl": "https://www.behance.net/search/users?country=ES&city=Barcelona",
+         "url": "https://www.behance.net/soybengala",
+         "username": "soybengala",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": {
+          "availabilityTimeline": "within_next_few_weeks",
+          "isAvailableFullTime": false,
+          "isAvailableFreelance": false,
+          "hiringTimeline": {
+           "key": "within_next_few_weeks",
+           "label": "Within the next few weeks"
+          }
+         },
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/44CB4A6D4D9229EF0A746C1A@AdobeID/image/d216957f-21e9-4e2a-b781-5807a5c39169/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/44CB4A6D4D9229EF0A746C1A@AdobeID/image/d216957f-21e9-4e2a-b781-5807a5c39169/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/44CB4A6D4D9229EF0A746C1A@AdobeID/image/d216957f-21e9-4e2a-b781-5807a5c39169/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/44CB4A6D4D9229EF0A746C1A@AdobeID/image/d216957f-21e9-4e2a-b781-5807a5c39169/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/44CB4A6D4D9229EF0A746C1A@AdobeID/image/d216957f-21e9-4e2a-b781-5807a5c39169/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/44CB4A6D4D9229EF0A746C1A@AdobeID/image/d216957f-21e9-4e2a-b781-5807a5c39169/276"
+          }
+         }
+        }
+       ],
+       "covers": {
+        "size_original": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/original/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+        },
+        "size_max_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+        },
+        "size_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/808/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+        },
+        "size_404": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/404/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+        },
+        "size_202": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/202/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+        },
+        "size_230": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/230/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+        },
+        "size_115": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/115/8b0cbe230040925.Y3JvcCw5OTYsNzc5LDI3LDUyNQ.png"
+        }
+       },
+       "stats": {
+        "views": {
+         "all": 21470
+        },
+        "appreciations": {
+         "all": 2412
+        },
+        "comments": {
+         "all": 248
+        }
+       }
+      }
+     },
+     {
+      "id": 229317823,
+      "entityType": "project",
+      "width": 404,
+      "height": 316,
+      "flexWidth": 332.40506329113924,
+      "flexHeight": 78.21782178217822,
+      "images": [
+       {
+        "size": "808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/808_webp/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "404",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "404_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/404_webp/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "202",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "202_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/202_webp/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "230",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "230_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/230_webp/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "115",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "115_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/115_webp/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "original",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "original_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "max_808",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       },
+       {
+        "size": "max_808_webp",
+        "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+       }
+      ],
+      "entity": {
+       "__typename": "Project",
+       "id": 229317823,
+       "oid": "fWC4YHzu5zFCQPv9AWfLjA",
+       "isOwner": 0,
+       "publishedOn": 1751363695,
+       "matureAccess": "allowed",
+       "hasMatureContent": false,
+       "modifiedOn": 1784050873,
+       "name": "Prose - Serum",
+       "url": "https://www.behance.net/gallery/229317823/Prose-Serum",
+       "isPrivate": false,
+       "slug": "Prose-Serum",
+       "privacyLevel": "PUBLIC",
+       "license": {
+        "license": "cc by-nc-nd",
+        "description": "Attribution-NonCommercial-NoDerivs",
+        "id": 1,
+        "label": "Attribution Non-commercial\\nNo Derivatives",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US",
+        "text": "Attribution, Non-commercial, No Derivatives",
+        "images": [
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/by.svg?cb=264615658",
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/nc.svg?cb=264615658",
+         "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/cc/nd.svg?cb=264615658"
+        ]
+       },
+       "fields": [
+        {
+         "label": "Advertising"
+        },
+        {
+         "label": "Animation"
+        },
+        {
+         "label": "Motion Graphics"
+        }
+       ],
+       "colors": {
+        "r": 188,
+        "g": 202,
+        "b": 44
+       },
+       "owners": [
+        {
+         "displayName": "DissEmbargo .",
+         "hasPremiumAccess": false,
+         "id": 1736123079,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "United Kingdom",
+         "locationUrl": "https://www.behance.net/search/users?country=GB&city=",
+         "url": "https://www.behance.net/dissembargo",
+         "username": "dissembargo",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": null,
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/17A11E2F658594A30A495F84@AdobeID/image/0a0398d5-dbc7-4418-affe-fd402bd9d07e/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/17A11E2F658594A30A495F84@AdobeID/image/0a0398d5-dbc7-4418-affe-fd402bd9d07e/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/17A11E2F658594A30A495F84@AdobeID/image/0a0398d5-dbc7-4418-affe-fd402bd9d07e/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/17A11E2F658594A30A495F84@AdobeID/image/0a0398d5-dbc7-4418-affe-fd402bd9d07e/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/17A11E2F658594A30A495F84@AdobeID/image/0a0398d5-dbc7-4418-affe-fd402bd9d07e/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/17A11E2F658594A30A495F84@AdobeID/image/0a0398d5-dbc7-4418-affe-fd402bd9d07e/276"
+          }
+         }
+        },
+        {
+         "displayName": "The Dink",
+         "hasPremiumAccess": false,
+         "id": 1146799,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "London, United Kingdom",
+         "locationUrl": "https://www.behance.net/search/users?country=GB&city=London",
+         "url": "https://www.behance.net/Thedink",
+         "username": "Thedink",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": null,
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/4B865A0C535F06E60A490D44@AdobeID/image/d4c98323-26ab-453d-963b-e2ddb1f73b34/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/4B865A0C535F06E60A490D44@AdobeID/image/d4c98323-26ab-453d-963b-e2ddb1f73b34/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/4B865A0C535F06E60A490D44@AdobeID/image/d4c98323-26ab-453d-963b-e2ddb1f73b34/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/4B865A0C535F06E60A490D44@AdobeID/image/d4c98323-26ab-453d-963b-e2ddb1f73b34/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/4B865A0C535F06E60A490D44@AdobeID/image/d4c98323-26ab-453d-963b-e2ddb1f73b34/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/4B865A0C535F06E60A490D44@AdobeID/image/d4c98323-26ab-453d-963b-e2ddb1f73b34/276"
+          }
+         }
+        },
+        {
+         "displayName": "Sebastian Helene",
+         "hasPremiumAccess": false,
+         "id": 4048877,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Ireland",
+         "locationUrl": "https://www.behance.net/search/users?country=IE&city=",
+         "url": "https://www.behance.net/sebastianhelene",
+         "username": "sebastianhelene",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": null,
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/2C332B315361753F0A490D4C@AdobeID/image/300e4f39-f932-4b8b-aa49-b9a99f262d99/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/2C332B315361753F0A490D4C@AdobeID/image/300e4f39-f932-4b8b-aa49-b9a99f262d99/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/2C332B315361753F0A490D4C@AdobeID/image/300e4f39-f932-4b8b-aa49-b9a99f262d99/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/2C332B315361753F0A490D4C@AdobeID/image/300e4f39-f932-4b8b-aa49-b9a99f262d99/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/2C332B315361753F0A490D4C@AdobeID/image/300e4f39-f932-4b8b-aa49-b9a99f262d99/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/2C332B315361753F0A490D4C@AdobeID/image/300e4f39-f932-4b8b-aa49-b9a99f262d99/276"
+          }
+         }
+        },
+        {
+         "displayName": "Christoph Strohfeld",
+         "hasPremiumAccess": false,
+         "id": 115422259,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "Leipzig, Germany",
+         "locationUrl": "https://www.behance.net/search/users?country=DE&city=Leipzig",
+         "url": "https://www.behance.net/christoph-strohfeld",
+         "username": "christoph-strohfeld",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": null,
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/456D26F449F084A5992015C3@AdobeID/image/98a142e7-7b08-4d86-85bb-3b0b7694509d/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/456D26F449F084A5992015C3@AdobeID/image/98a142e7-7b08-4d86-85bb-3b0b7694509d/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/456D26F449F084A5992015C3@AdobeID/image/98a142e7-7b08-4d86-85bb-3b0b7694509d/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/456D26F449F084A5992015C3@AdobeID/image/98a142e7-7b08-4d86-85bb-3b0b7694509d/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/456D26F449F084A5992015C3@AdobeID/image/98a142e7-7b08-4d86-85bb-3b0b7694509d/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/456D26F449F084A5992015C3@AdobeID/image/98a142e7-7b08-4d86-85bb-3b0b7694509d/276"
+          }
+         }
+        },
+        {
+         "displayName": "pelican sound",
+         "hasPremiumAccess": false,
+         "id": 712742509,
+         "isFollowing": false,
+         "isProfileOwner": false,
+         "location": "USA",
+         "locationUrl": "https://www.behance.net/search/users?country=US&city=",
+         "url": "https://www.behance.net/pelicansound",
+         "username": "pelicansound",
+         "isMessageButtonVisible": true,
+         "availabilityInfo": {
+          "availabilityTimeline": "within_three_months",
+          "isAvailableFullTime": false,
+          "isAvailableFreelance": true,
+          "hiringTimeline": {
+           "key": "over_a_month",
+           "label": "Over a month"
+          }
+         },
+         "creatorPro": {
+          "isActive": false,
+          "initialSubscriptionDate": null
+         },
+         "recruiterPro": {
+          "isActive": false
+         },
+         "images": {
+          "size_50": {
+           "url": "https://pps.services.adobe.com/api/profile/75AC56445F7757E00A495EBA@AdobeID/image/f7c9bb65-884d-4e52-91d1-5ff57f0d354b/50"
+          },
+          "size_100": {
+           "url": "https://pps.services.adobe.com/api/profile/75AC56445F7757E00A495EBA@AdobeID/image/f7c9bb65-884d-4e52-91d1-5ff57f0d354b/100"
+          },
+          "size_115": {
+           "url": "https://pps.services.adobe.com/api/profile/75AC56445F7757E00A495EBA@AdobeID/image/f7c9bb65-884d-4e52-91d1-5ff57f0d354b/115"
+          },
+          "size_230": {
+           "url": "https://pps.services.adobe.com/api/profile/75AC56445F7757E00A495EBA@AdobeID/image/f7c9bb65-884d-4e52-91d1-5ff57f0d354b/230"
+          },
+          "size_138": {
+           "url": "https://pps.services.adobe.com/api/profile/75AC56445F7757E00A495EBA@AdobeID/image/f7c9bb65-884d-4e52-91d1-5ff57f0d354b/138"
+          },
+          "size_276": {
+           "url": "https://pps.services.adobe.com/api/profile/75AC56445F7757E00A495EBA@AdobeID/image/f7c9bb65-884d-4e52-91d1-5ff57f0d354b/276"
+          }
+         }
+        }
+       ],
+       "covers": {
+        "size_original": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/original/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        },
+        "size_max_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        },
+        "size_808": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/808/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        },
+        "size_404": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/404/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        },
+        "size_202": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/202/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        },
+        "size_230": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/230/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        },
+        "size_115": {
+         "url": "https://mir-s3-cdn-cf.behance.net/projects/115/4b51bf229317823.Y3JvcCwxODQxLDE0NDAsMzYwLDA.png"
+        }
+       },
+       "stats": {
+        "views": {
+         "all": 13718
+        },
+        "appreciations": {
+         "all": 1941
+        },
+        "comments": {
+         "all": 59
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

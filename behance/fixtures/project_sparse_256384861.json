@@ -1,0 +1,581 @@
+{
+ "data": {
+  "viewer": null,
+  "project": {
+   "id": 256384861,
+   "oid": "JchxylhyKcxp6uZlDkDOJg",
+   "slug": "TSUM",
+   "premium": 0,
+   "isPrivate": false,
+   "isOwner": 0,
+   "canvasWidth": 1400,
+   "embedTag": "<iframe src=\"https://www.behance.net/embed/project/256384861?ilo0=1\" height=\"316\" width=\"404\" allowfullscreen lazyload frameborder=\"0\" allow=\"clipboard-write\" refererPolicy=\"strict-origin-when-cross-origin\"></iframe>",
+   "url": "https://www.behance.net/gallery/256384861/TSUM",
+   "stylesInline": "#project-modules .title { color: #191919;font-family: helvetica,arial,sans-serif;font-size: 36px;font-style: normal;font-weight: bold;line-height: 1.1em;text-align: left;text-decoration: none; }\r\n#project-modules .sub-title { color: #a4a4a4;font-family: helvetica,arial,sans-serif;font-size: 20px;font-style: normal;font-weight: normal;line-height: 1.4em;text-align: left;text-decoration: none; }\r\n#project-modules .editor-text .main-text, #primary-project-content.project-styles .main-text { color: #696969;font-family: helvetica,arial,sans-serif;font-size: 20px;font-style: normal;font-weight: normal;line-height: 1.4em;text-align: left;text-decoration: none; }\r\n#project-modules .caption, #project-modules .caption-text-wrap { color: #a4a4a4;font-family: helvetica,arial,sans-serif;font-size: 14px;font-style: italic;font-weight: normal;line-height: 1.4em;text-align: left;text-decoration: none; }\r\n#project-modules .caption-text-wrap a { font-size: 14px !important; }\r\n#project-modules .main-text a { color: #1769FF;text-align: left;text-decoration: none; }\r\n#primary-project-content .module { padding-bottom: 0px; }\r\n#primary-project-content { padding-top: 0px; background-color: #1F66FF;  }\r\n.spacer { height: 40px; }.divider { display: none; }.module.last .divider { display: none; }",
+   "modifiedOn": 1796355069,
+   "isFeatured": true,
+   "fields": [
+    {
+     "id": 5,
+     "label": "Art Direction",
+     "slug": "Art Direction",
+     "url": "/search/projects?field=5"
+    },
+    {
+     "id": 63,
+     "label": "Motion Graphics",
+     "slug": "Motion Graphics",
+     "url": "/search/projects?field=63"
+    },
+    {
+     "id": 48,
+     "label": "Illustration",
+     "slug": "Illustration",
+     "url": "/search/projects?field=48"
+    }
+   ],
+   "name": "TSUM",
+   "description": "Animation city for TSUM",
+   "tags": [],
+   "privacyLevel": "PUBLIC",
+   "matureAccess": "allowed",
+   "hasMatureContent": false,
+   "publishedOn": 1794878807,
+   "canBeAddedToMoodboard": true,
+   "isMonaReported": false,
+   "isAppreciated": false,
+   "projectCTA": {
+    "ctaType": "GET_HIRED",
+    "link": null,
+    "isDefaultCTA": true
+   },
+   "covers": {
+    "allAvailable": [
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/original/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": null,
+      "type": "JPG"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": null,
+      "type": "WEBP"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 808,
+      "type": "JPG"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 808,
+      "type": "WEBP"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/404/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 404,
+      "type": "JPG"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/404_webp/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 404,
+      "type": "WEBP"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 202,
+      "type": "JPG"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/202_webp/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 202,
+      "type": "WEBP"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/230/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 230,
+      "type": "JPG"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/230_webp/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 230,
+      "type": "WEBP"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/115/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 115,
+      "type": "JPG"
+     },
+     {
+      "url": "https://mir-s3-cdn-cf.behance.net/projects/115_webp/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+      "width": 115,
+      "type": "WEBP"
+     }
+    ],
+    "size_original_webp": {
+     "url": "https://mir-s3-cdn-cf.behance.net/projects/original_webp/1df505256384861.Y3JvcCw4MDAsNjI1LDUsMA.png",
+     "width": null,
+     "type": "WEBP"
+    }
+   },
+   "owners": [
+    {
+     "id": 147338,
+     "displayName": "Alex Frukta",
+     "url": "https://www.behance.net/MRfrukta",
+     "isFollowing": false,
+     "username": "MRfrukta",
+     "isProfileOwner": false,
+     "availabilityInfo": {
+      "isAvailableFullTime": true,
+      "isAvailableFreelance": true,
+      "budgetMin": 50000,
+      "enforceMinBudget": false,
+      "hiringTimeline": null
+     },
+     "isActive": true,
+     "isDeleted": false,
+     "location": "Saint Petersburg, Russian Federation",
+     "locationUrl": "https://www.behance.net/search/users?country=RU&city=Saint+Petersburg",
+     "country": "Russian Federation",
+     "city": "Saint Petersburg",
+     "state": "",
+     "creatorPro": {
+      "isActive": false,
+      "initialSubscriptionDate": null
+     },
+     "recruiterPro": {
+      "isActive": false
+     },
+     "images": {
+      "allAvailable": [
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/user/50/fc127f147338.6a46cad24d8f6.png",
+        "width": 50,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/user/100/fc127f147338.6a46cad24d8f6.png",
+        "width": 100,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/user/115/fc127f147338.6a46cad24d8f6.png",
+        "width": 115,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/user/230/fc127f147338.6a46cad24d8f6.png",
+        "width": 230,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/user/138/fc127f147338.6a46cad24d8f6.png",
+        "width": 138,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/user/276/fc127f147338.6a46cad24d8f6.png",
+        "width": 276,
+        "type": "JPG"
+       }
+      ]
+     },
+     "firstName": "Alex",
+     "isMessageButtonVisible": true,
+     "isResponsiveToHiring": false
+    }
+   ],
+   "isCommentingAllowed": true,
+   "sourceFiles": [],
+   "creator": {
+    "id": 147338,
+    "isProfileOwner": false,
+    "isFollowing": false,
+    "hasPremiumAccess": false,
+    "hasAllowEmbeds": true,
+    "url": "https://www.behance.net/MRfrukta",
+    "displayName": "Alex Frukta",
+    "images": {
+     "allAvailable": [
+      {
+       "width": 50,
+       "url": "https://mir-s3-cdn-cf.behance.net/user/50/fc127f147338.6a46cad24d8f6.png",
+       "type": "JPG"
+      },
+      {
+       "width": 100,
+       "url": "https://mir-s3-cdn-cf.behance.net/user/100/fc127f147338.6a46cad24d8f6.png",
+       "type": "JPG"
+      },
+      {
+       "width": 115,
+       "url": "https://mir-s3-cdn-cf.behance.net/user/115/fc127f147338.6a46cad24d8f6.png",
+       "type": "JPG"
+      },
+      {
+       "width": 230,
+       "url": "https://mir-s3-cdn-cf.behance.net/user/230/fc127f147338.6a46cad24d8f6.png",
+       "type": "JPG"
+      },
+      {
+       "width": 138,
+       "url": "https://mir-s3-cdn-cf.behance.net/user/138/fc127f147338.6a46cad24d8f6.png",
+       "type": "JPG"
+      },
+      {
+       "width": 276,
+       "url": "https://mir-s3-cdn-cf.behance.net/user/276/fc127f147338.6a46cad24d8f6.png",
+       "type": "JPG"
+      }
+     ]
+    }
+   },
+   "tools": [
+    {
+     "id": 185308071,
+     "title": "Adobe Illustrator",
+     "url": "/search/projects?tools=185308071",
+     "backgroundImage": {
+      "size_original": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/original/4d72e9227699319.Y3JvcCwxNDAwLDEwOTUsMCww.jpg"
+      }
+     },
+     "backgroundColor": "#330000",
+     "synonym": {
+      "tagId": 185308071,
+      "name": "illustrator",
+      "title": "Adobe Illustrator",
+      "downloadUrl": "https://www.adobe.com/products/illustrator.html?promoid=HZG8X32C&mv=other",
+      "iconUrl": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/1x/illustrator.png"
+     }
+    },
+    {
+     "id": 185681947,
+     "title": "Adobe After Effects",
+     "url": "/search/projects?tools=185681947",
+     "backgroundImage": {
+      "size_original": {
+       "url": "https://mir-s3-cdn-cf.behance.net/projects/original/598359216214451.Y3JvcCw4NjIsNjc1LDE5OCww.jpg"
+      }
+     },
+     "backgroundColor": "#00005B",
+     "synonym": {
+      "tagId": 185681947,
+      "name": "after_effects",
+      "title": "Adobe After Effects",
+      "downloadUrl": "http://www.adobe.com/products/aftereffects.html?promoid=HHJ4XKZH&mv=other",
+      "iconUrl": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/project/tools/1x/after_effects.png"
+     }
+    }
+   ],
+   "allModules": [
+    {
+     "id": 1516417525,
+     "oid": "uaovOviyZSRh_0XBWuNRVQ",
+     "caption": "",
+     "captionPlain": "",
+     "fluidEmbed": "<div class=\"embed-dimensions\" style=\"max-width: 1000px; max-height: 540px; margin: 0 auto;\">\n                 <div class=\"embed-aspect-ratio\" style=\"padding-bottom: 54%; position: relative; height: 0;\">\n                   <iframe src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=2-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\" style=\"position:absolute; top:0; left:0; width:100%; height:100%;\" class=\"embed-content\"></iframe>\n                 </div>\n               </div>",
+     "embedModuleFullBleed": 1,
+     "height": 540,
+     "originalEmbed": "<iframe width=\"1000\" height=\"540\" src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=2-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\"></iframe>",
+     "originalHeight": 540,
+     "originalWidth": 1000,
+     "width": 1000,
+     "widthUnit": "px",
+     "captionAlignment": "left",
+     "__typename": "EmbedModule"
+    },
+    {
+     "id": 1512753391,
+     "oid": "gcTTzjImHUG-pYUYxTPWTg",
+     "fullBleed": 0,
+     "text": "<div class=\"title\"><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">ЦУМ </span></div><div><br></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">Центральный универмаг в Ульяновске, Россия. </span></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">На фасаде универмага установлен LED-экран общей длиной 84 метра, который стал новой частью городского пространства. </span></div><div><br></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">Концепция и задача: Создать флет–медиаоформление для повседневной трансляции на экран парадного фасада ЦУМ. </span></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">Визуализировать узнаваемые достопримечательности и архитектурные образы города. </span>​​​​​​​</div>",
+     "alignment": "center",
+     "__typename": "TextModule"
+    },
+    {
+     "id": 1512753387,
+     "oid": "nVKg5UrcjO0yq4-CA5AVHg",
+     "fullBleed": 0,
+     "text": "<div class=\"title\"><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">TSUM</span></div><div><br></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">Central Department Store in Ulyanovsk, Russia. </span></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">An LED screen, spanning a total length of 84 meters, has been installed on the department store’s facade, becoming a new feature of the urban landscape. </span></div><div><br></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">Concept and Objective: To create a flat-style media design for daily broadcast on the screen on the main facade of TSUM. </span></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">To visualize the city’s recognizable landmarks and architectural features.</span></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\"><br></span></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">–</span></div><div><span style=\"color:#ffffff;\" class=\"texteditor-inline-color\">Illustration/Animation – Alex Frukta</span></div><div></div>",
+     "alignment": "center",
+     "__typename": "TextModule"
+    },
+    {
+     "id": 1516401457,
+     "oid": "mE6SfLLtUUU4qiI3DIDraA",
+     "caption": "",
+     "captionPlain": "",
+     "fluidEmbed": "<div class=\"embed-dimensions\" style=\"max-width: 1920px; max-height: 1080px; margin: 0 auto;\">\n                 <div class=\"embed-aspect-ratio\" style=\"padding-bottom: 56.25%; position: relative; height: 0;\">\n                   <iframe src=\"https://www.youtube.com/embed/mhCFqIqVXRw\" frameborder=\"0\" allow=\" autoplay; picture-in-picture\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\" style=\"position:absolute; top:0; left:0; width:100%; height:100%;\" class=\"embed-content\"></iframe>\n                 </div>\n               </div>",
+     "embedModuleFullBleed": 1,
+     "height": 1080,
+     "originalEmbed": "<iframe width=\"1920\" height=\"1080\" src=\"https://www.youtube.com/embed/mhCFqIqVXRw\" frameborder=\"0\" allow=\" autoplay; picture-in-picture\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\"></iframe>",
+     "originalHeight": 1080,
+     "originalWidth": 1920,
+     "width": 1920,
+     "widthUnit": "px",
+     "captionAlignment": "left",
+     "__typename": "EmbedModule"
+    },
+    {
+     "id": 1516417529,
+     "oid": "wJSWeGJ026h9zFwOE52l3Q",
+     "caption": "",
+     "captionPlain": "",
+     "fluidEmbed": "<div class=\"embed-dimensions\" style=\"max-width: 1000px; max-height: 540px; margin: 0 auto;\">\n                 <div class=\"embed-aspect-ratio\" style=\"padding-bottom: 54%; position: relative; height: 0;\">\n                   <iframe src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=3-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\" style=\"position:absolute; top:0; left:0; width:100%; height:100%;\" class=\"embed-content\"></iframe>\n                 </div>\n               </div>",
+     "embedModuleFullBleed": 1,
+     "height": 540,
+     "originalEmbed": "<iframe width=\"1000\" height=\"540\" src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=3-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\"></iframe>",
+     "originalHeight": 540,
+     "originalWidth": 1000,
+     "width": 1000,
+     "widthUnit": "px",
+     "captionAlignment": "left",
+     "__typename": "EmbedModule"
+    },
+    {
+     "id": 1516417531,
+     "oid": "SpsKFbb0P9nK-q8kZjRM4w",
+     "caption": "",
+     "captionPlain": "",
+     "fluidEmbed": "<div class=\"embed-dimensions\" style=\"max-width: 1000px; max-height: 675px; margin: 0 auto;\">\n                 <div class=\"embed-aspect-ratio\" style=\"padding-bottom: 67.5%; position: relative; height: 0;\">\n                   <iframe src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=5-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\" style=\"position:absolute; top:0; left:0; width:100%; height:100%;\" class=\"embed-content\"></iframe>\n                 </div>\n               </div>",
+     "embedModuleFullBleed": 1,
+     "height": 675,
+     "originalEmbed": "<iframe width=\"1000\" height=\"675\" src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=5-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\"></iframe>",
+     "originalHeight": 675,
+     "originalWidth": 1000,
+     "width": 1000,
+     "widthUnit": "px",
+     "captionAlignment": "left",
+     "__typename": "EmbedModule"
+    },
+    {
+     "id": 1516417527,
+     "oid": "eJnT8zOvIqMaUpwHNsaCsg",
+     "caption": "",
+     "captionPlain": "",
+     "fluidEmbed": "<div class=\"embed-dimensions\" style=\"max-width: 1000px; max-height: 540px; margin: 0 auto;\">\n                 <div class=\"embed-aspect-ratio\" style=\"padding-bottom: 54%; position: relative; height: 0;\">\n                   <iframe src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=4-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\" style=\"position:absolute; top:0; left:0; width:100%; height:100%;\" class=\"embed-content\"></iframe>\n                 </div>\n               </div>",
+     "embedModuleFullBleed": 1,
+     "height": 540,
+     "originalEmbed": "<iframe width=\"1000\" height=\"540\" src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=4-tsum\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\"></iframe>",
+     "originalHeight": 540,
+     "originalWidth": 1000,
+     "width": 1000,
+     "widthUnit": "px",
+     "captionAlignment": "left",
+     "__typename": "EmbedModule"
+    },
+    {
+     "id": 1505177045,
+     "oid": "ItvX7jdj3-wRqpkflXC1dw",
+     "caption": "",
+     "captionPlain": "",
+     "fluidEmbed": "<div class=\"embed-dimensions\" style=\"max-width: 1400px; max-height: 249px; margin: 0 auto;\">\n                 <div class=\"embed-aspect-ratio\" style=\"padding-bottom: 17.79%; position: relative; height: 0;\">\n                   <iframe src=\"https://kinescope.io/embed/2irbyx14UrEx2XMRPKLvSD?autopause=0&amp;preload=0&amp;quality=720\" allow=\"autoplay; picture-in-picture\" frameborder=\"0\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\" style=\"position:absolute; top:0; left:0; width:100%; height:100%;\" class=\"embed-content\"></iframe>\n                 </div>\n               </div>",
+     "embedModuleFullBleed": 1,
+     "height": 249,
+     "originalEmbed": "<iframe src=\"https://kinescope.io/embed/2irbyx14UrEx2XMRPKLvSD?autopause=0&amp;preload=0&amp;quality=720\" allow=\"autoplay; picture-in-picture\" frameborder=\"0\" allowfullscreen width=\"1400\" height=\"249\" sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\"></iframe>",
+     "originalHeight": 249,
+     "originalWidth": 1400,
+     "width": 1400,
+     "widthUnit": "px",
+     "captionAlignment": "left",
+     "__typename": "EmbedModule"
+    },
+    {
+     "id": 1516417533,
+     "oid": "y8ZXiCDxPhzRkQnQpHKaow",
+     "caption": "",
+     "captionPlain": "",
+     "fluidEmbed": "<div class=\"embed-dimensions\" style=\"max-width: 1000px; max-height: 143px; margin: 0 auto;\">\n                 <div class=\"embed-aspect-ratio\" style=\"padding-bottom: 14.3%; position: relative; height: 0;\">\n                   <iframe src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=tsum-logo\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\" style=\"position:absolute; top:0; left:0; width:100%; height:100%;\" class=\"embed-content\"></iframe>\n                 </div>\n               </div>",
+     "embedModuleFullBleed": 1,
+     "height": 143,
+     "originalEmbed": "<iframe width=\"1000\" height=\"143\" src=\"https://script.google.com/macros/s/AKfycbx2MPyUEGJZ2e4o4AG7rSI04TtixDq2Q6GlUGBaMM2oqBARzWbwtu2YeFkstcY93M38/exec?id=tsum-logo\" frameborder=\"0\" scrolling=\"no\" allow=\"autoplay\" allowfullscreen sandbox=\"allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox\"></iframe>",
+     "originalHeight": 143,
+     "originalWidth": 1000,
+     "width": 1000,
+     "widthUnit": "px",
+     "captionAlignment": "left",
+     "__typename": "EmbedModule"
+    },
+    {
+     "id": 1513188581,
+     "oid": "H7pN67sAdXaz9wEDC1eHUQ",
+     "fullBleed": 1,
+     "caption": "",
+     "imageSizes": {
+      "size_disp": {
+       "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/6914a9256384861.6afcea97001d1.png",
+       "height": 338,
+       "width": 600
+      },
+      "size_disp_still": null,
+      "size_1400": {
+       "width": 1400,
+       "height": 788
+      },
+      "size_max_1200": {
+       "width": 1200,
+       "height": 675
+      },
+      "allAvailable": [
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/source/6914a9256384861.6afcea97001d1.png",
+        "width": 1920,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632/6914a9256384861.6afcea97001d1.png",
+        "width": 1124,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 1124,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316/6914a9256384861.6afcea97001d1.png",
+        "width": 562,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_316_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 562,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158/6914a9256384861.6afcea97001d1.png",
+        "width": 281,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_158_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 281,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/6914a9256384861.6afcea97001d1.png",
+        "width": 600,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/disp_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 600,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/hd/6914a9256384861.6afcea97001d1.png",
+        "width": 1240,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 1240,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/6914a9256384861.6afcea97001d1.png",
+        "width": 1920,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 1920,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/6914a9256384861.6afcea97001d1.png",
+        "width": 1200,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 1200,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/6914a9256384861.6afcea97001d1.png",
+        "width": 1400,
+        "type": "JPG"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6914a9256384861.6afcea97001d1.png",
+        "width": 1400,
+        "type": "WEBP"
+       },
+       {
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/6914a9256384861.6afcea97001d1.png",
+        "width": 1400,
+        "type": "OPT1"
+       }
+      ]
+     },
+     "width": 600,
+     "height": 338,
+     "hasCaiData": false,
+     "projectId": 256384861,
+     "src": "https://mir-s3-cdn-cf.behance.net/project_modules/disp/6914a9256384861.6afcea97001d1.png",
+     "exifData": {
+      "lens": null,
+      "software": null,
+      "makeAndModel": null,
+      "focalLength": null,
+      "iso": null,
+      "location": null,
+      "flash": null,
+      "exposureMode": null,
+      "shutterSpeed": null,
+      "aperture": null
+     },
+     "altText": "Image may contain: building, majorelle blue and skyscraper",
+     "threeDData": {
+      "iframeUrl": null
+     },
+     "captionAlignment": "left",
+     "__typename": "ImageModule"
+    }
+   ],
+   "aeroData": null,
+   "adminNotices": [],
+   "license": {
+    "license": "no-use"
+   },
+   "features": [
+    {
+     "url": "https://www.behance.net/galleries/motion/motion-graphics",
+     "name": "Motion Graphics",
+     "featuredOn": 1795473007,
+     "isDeprecated": false,
+     "ribbon": {
+      "image": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/1x/motion.png?cb=264615658",
+      "image2x": "https://a5.behance.net/0d414923aee99083f60ecfb835ff291fb5926f43/img/galleries/icons/ribbons/2x/motion@2x.png?cb=264615658"
+     }
+    }
+   ],
+   "stats": {
+    "appreciations": {
+     "all": 108
+    },
+    "views": {
+     "all": 2213
+    },
+    "comments": {
+     "all": 15
+    }
+   },
+   "styles": {
+    "spacing": {
+     "projectTopMargin": "0"
+    }
+   },
+   "colors": {
+    "r": 9,
+    "g": 213,
+    "b": 255
+   },
+   "isPublished": true,
+   "shortUrl": "http://be.net/gallery/256384861/TSUM"
+  }
+ }
+}

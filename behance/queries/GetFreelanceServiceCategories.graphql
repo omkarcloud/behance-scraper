@@ -1,0 +1,12 @@
+query GetFreelanceServiceCategories {
+    freelanceServiceOptions {
+      categories {
+        id
+        name
+        children {
+          id
+          name
+        }
+      }
+    }
+  }

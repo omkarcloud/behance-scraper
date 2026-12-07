@@ -1,0 +1,300 @@
+{
+ "data": {
+  "freelanceServiceOptions": {
+   "categories": [
+    {
+     "id": 1,
+     "name": "Graphic Design",
+     "children": [
+      {
+       "id": 11,
+       "name": "Logo Design"
+      },
+      {
+       "id": 12,
+       "name": "Stationery Design"
+      },
+      {
+       "id": 13,
+       "name": "Fonts & Typography"
+      },
+      {
+       "id": 14,
+       "name": "Branding Services"
+      },
+      {
+       "id": 15,
+       "name": "Book Design"
+      },
+      {
+       "id": 16,
+       "name": "Packaging Design"
+      },
+      {
+       "id": 17,
+       "name": "Album Cover Design"
+      },
+      {
+       "id": 18,
+       "name": "Signage Design"
+      },
+      {
+       "id": 19,
+       "name": "Invitation Design"
+      },
+      {
+       "id": 20,
+       "name": "T-Shirt & Merchandise"
+      },
+      {
+       "id": 21,
+       "name": "Flyer & Brochure Design"
+      },
+      {
+       "id": 22,
+       "name": "Poster Design"
+      },
+      {
+       "id": 70,
+       "name": "Identity Design"
+      },
+      {
+       "id": 71,
+       "name": "Brand Guidelines"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Web & App Design",
+     "children": [
+      {
+       "id": 23,
+       "name": "Website Design"
+      },
+      {
+       "id": 24,
+       "name": "App Design"
+      },
+      {
+       "id": 25,
+       "name": "UI/UX Design"
+      },
+      {
+       "id": 26,
+       "name": "Landing Page Design"
+      },
+      {
+       "id": 27,
+       "name": "Icon Design"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Drawing & Illustration",
+     "children": [
+      {
+       "id": 28,
+       "name": "Illustrations"
+      },
+      {
+       "id": 29,
+       "name": "Portraits"
+      },
+      {
+       "id": 30,
+       "name": "Comics & Character Design"
+      },
+      {
+       "id": 31,
+       "name": "Fashion Design"
+      },
+      {
+       "id": 32,
+       "name": "Pattern Design"
+      },
+      {
+       "id": 33,
+       "name": "Storyboards"
+      },
+      {
+       "id": 34,
+       "name": "Tattoo Design"
+      },
+      {
+       "id": 35,
+       "name": "NFT Art"
+      },
+      {
+       "id": 68,
+       "name": "3D Illustration"
+      },
+      {
+       "id": 69,
+       "name": "Children's Illustration"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "name": "Marketing Design",
+     "children": [
+      {
+       "id": 36,
+       "name": "Social Media Design"
+      },
+      {
+       "id": 39,
+       "name": "Presentation Design"
+      },
+      {
+       "id": 40,
+       "name": "Infographic Design"
+      },
+      {
+       "id": 41,
+       "name": "Resume Design"
+      },
+      {
+       "id": 42,
+       "name": "Copywriting"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "name": "Photography & Editing",
+     "children": [
+      {
+       "id": 43,
+       "name": "Product Photography"
+      },
+      {
+       "id": 44,
+       "name": "Landscape Photography"
+      },
+      {
+       "id": 45,
+       "name": "Image Editing & Retouching"
+      },
+      {
+       "id": 46,
+       "name": "Portrait Photography"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "name": "Architecture & Interior Design",
+     "children": [
+      {
+       "id": 47,
+       "name": "Architecture & Interior Design"
+      },
+      {
+       "id": 48,
+       "name": "Landscape Design"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "name": "Product & Game Design",
+     "children": [
+      {
+       "id": 49,
+       "name": "Industrial Design"
+      },
+      {
+       "id": 50,
+       "name": "Graphics for Streamers"
+      },
+      {
+       "id": 51,
+       "name": "Game Design"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "name": "Career & Learning",
+     "children": [
+      {
+       "id": 59,
+       "name": "Creative Tool Coaching"
+      },
+      {
+       "id": 61,
+       "name": "Mentorship & Career Advice"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "name": "3D",
+     "children": [
+      {
+       "id": 62,
+       "name": "Modeling Projects"
+      },
+      {
+       "id": 63,
+       "name": "Architecture Renderings"
+      }
+     ]
+    },
+    {
+     "id": 64,
+     "name": "Audio & Music",
+     "children": [
+      {
+       "id": 66,
+       "name": "Music Composition & Production"
+      },
+      {
+       "id": 67,
+       "name": "Sound Design"
+      }
+     ]
+    },
+    {
+     "id": 72,
+     "name": "Animation & Motion Graphics",
+     "children": [
+      {
+       "id": 73,
+       "name": "Animated Gifs"
+      },
+      {
+       "id": 74,
+       "name": "Logo Animation"
+      },
+      {
+       "id": 75,
+       "name": "Motion Graphics"
+      }
+     ]
+    },
+    {
+     "id": 76,
+     "name": "Video Production & Editing",
+     "children": [
+      {
+       "id": 77,
+       "name": "Video Production & Editing"
+      },
+      {
+       "id": 78,
+       "name": "Explainer Videos"
+      },
+      {
+       "id": 79,
+       "name": "Short Video Ads"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
