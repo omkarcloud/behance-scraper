@@ -106,10 +106,14 @@ PROJECT = _patched(
     "    stylesInline\n    modifiedOn\n    isFeatured\n    fields {\n      id\n      label\n      slug\n      url\n    }\n")
 
 USER = _patched(
-    _read("GetUserProfile").replace("query GetUserProfile(", "query UserProfile(", 1),
-    "  workExperiences {\n    position\n    organization\n    location\n  }\n",
-    "  workExperiences {\n    position\n    organization\n    location\n    startDate\n    endDate\n  }\n"
-    "  educations {\n    schoolName\n    degree\n    endDate\n  }\n")
+    _patched(
+        _read("GetUserProfile").replace("query GetUserProfile(", "query UserProfile(", 1),
+        "  workExperiences {\n    position\n    organization\n    location\n  }\n",
+        "  workExperiences {\n    position\n    organization\n    location\n    startDate\n    endDate\n  }\n"
+        "  educations {\n    schoolName\n    degree\n    endDate\n  }\n"),
+    # + the place and the creative fields the page shows but its document does not ask (the bulk document does)
+    "  location\n  locationUrl\n",
+    "  location\n  locationUrl\n  city\n  state\n  country\n  creativeFields {\n    id\n    name\n  }\n")
 
 PROJECT_COMMENTS = _patched(
     _patched(_read("GetMoreComments").replace("query GetMoreComments(", "query ProjectComments(", 1),

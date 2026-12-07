@@ -213,12 +213,15 @@ def test_user_in_full():
     assert user["name"] == "Opedia Design Agency" and user["first_name"] == "Opedia"
     assert user["link"] == "https://www.behance.net/OpediaDesignAgency"
     assert user["company"] == "Affiliates of Opedia Studio" and user["location"] == "Dhaka, Bangladesh"
+    # the place and the creative fields the page's own document does not ask for (queries.USER adds them)
+    assert (user["city"], user["state"], user["country"]) == ("Dhaka", None, "Bangladesh")
+    assert user["creative_fields"] == ["Branding", "Logo Design", "Graphic Design"]
     assert user["website"] == "https://calendar.app.google/ihHEEbcFMBxBPEf2A"
     assert user["emails"] == ["info@opediastudio.com"]
     assert user["web_links"][3] == {"title": "Opedia Studio", "link": "https://opediastudio.com/"}
     assert len(user["social_links"]) == 4 and user["social_links"][0]["service"] == "Instagram"
     assert user["created_at"] == "2022-10-14T03:52:09Z"
-    assert user["stats"]["views"] == 720500 and user["stats"]["appreciations"] == 41153
+    assert user["stats"]["views"] == 721086 and user["stats"]["appreciations"] == 41167
     assert user["has_pro"] is True and len(user["about"]) == 3
     assert user["teams"][0] == {"id": 473537, "name": "Team Opedia", "link": "https://www.behance.net/team_opedia",
                                 "location": "Dhaka, Bangladesh",
@@ -512,6 +515,11 @@ def test_freelance_job_masks_come_back_null():
     # both kinds answer the same keys
     assert list(job) == list(parsers.parse_job(load("job_fulltime_373581")))
     assert parsers.parse_job(load("job_not_found")) is None
+    # a full-time salary is sent in whole units, not cents: job 360149 answered salaryMin 6000,
+    # salaryMax 12000, MONTHLY, SGD (2026-12-07); here on the 373581 answer
+    data = load("job_fulltime_373581")
+    data["job"].update({"salaryMin": 6000, "salaryMax": 12000, "salaryTimeframe": "MONTHLY", "salaryCurrency": "SGD"})
+    assert parsers.parse_job(data)["salary"] == {"min": 6000, "max": 12000, "currency": "SGD", "timeframe": "monthly"}
 
 
 # ---- freelancers and services --------------------------------------------------------

@@ -650,6 +650,9 @@ def parse_user(data):
         "occupation": clean(user.get("occupation")),
         "company": clean(user.get("company")),
         "location": person["location"],
+        "city": person["city"],
+        "state": clean(user.get("state")),
+        "country": person["country"],
         "website": user.get("website") or None,
         "emails": emails_in(written),
         "web_links": [{"title": clean(w.get("title")), "link": w.get("url") or None}
@@ -659,6 +662,7 @@ def parse_user(data):
         "created_at": epoch_utc(user.get("createdOn")),
         "stats": {"views": to_int(stats.get("views")), "appreciations": to_int(stats.get("appreciations")),
                   "followers": to_int(stats.get("followers")), "following": to_int(stats.get("following"))},
+        "creative_fields": _fields(user.get("creativeFields")),
         "has_pro": person["has_pro"],
         "is_featured_freelancer": _flag(user.get("isFeaturedFreelancer")),
         "can_be_recruited": _flag(user.get("canBeRecruited")),
@@ -1015,8 +1019,18 @@ def _contact(user):
             "social_links": parse_social_links(user.get("socialReferences"))}
 
 
-def _money_range(low, high, currency, timeframe=None):
-    low, high = _cents(low), _cents(high)
+def _units(value):
+    """An amount the site sends in whole units (a salary: 6000 -> 6000); None for nothing and for 0."""
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not value:
+        return None
+    return int(value) if value == int(value) else value
+
+
+def _money_range(low, high, currency, timeframe=None, in_cents=True):
+    """A budget (cents on the site) or, with in_cents=False, a salary (whole units:
+    job 360149 sends salaryMin 6000 for SGD 6,000 a month, 2026-12-07)."""
+    read = _cents if in_cents else _units
+    low, high = read(low), read(high)
     if low is None and high is None:
         return None
     out = {"min": low, "max": high, "currency": clean(currency)}
@@ -1076,7 +1090,7 @@ def parse_job(data):
             "locations": locations,
             "remote_status": _lower(job.get("remoteStatus")),
             "salary": _money_range(job.get("salaryMin"), job.get("salaryMax"), job.get("salaryCurrency"),
-                                   job.get("salaryTimeframe") or ""),
+                                   job.get("salaryTimeframe") or "", in_cents=False),
             "budget": None,
             "applicants": to_int(job.get("publicApplicantCount")),
             "apply_link": job.get("applicationUrl") or None,

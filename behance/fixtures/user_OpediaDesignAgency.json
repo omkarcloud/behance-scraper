@@ -236,9 +236,9 @@
     }
    ],
    "stats": {
-    "views": 720500,
-    "appreciations": 41153,
-    "followers": 5502,
+    "views": 721086,
+    "appreciations": 41167,
+    "followers": 5506,
     "following": 289
    },
    "workExperiences": [],
@@ -288,6 +288,23 @@
    "website": "https://calendar.app.google/ihHEEbcFMBxBPEf2A",
    "location": "Dhaka, Bangladesh",
    "locationUrl": "https://www.behance.net/search/users?country=BD&city=Dhaka",
+   "city": "Dhaka",
+   "state": "",
+   "country": "Bangladesh",
+   "creativeFields": [
+    {
+     "id": "109",
+     "name": "Branding"
+    },
+    {
+     "id": "199",
+     "name": "Logo Design"
+    },
+    {
+     "id": "44",
+     "name": "Graphic Design"
+    }
+   ],
    "isCommissionedProjectHirer": false,
    "url": "https://www.behance.net/OpediaDesignAgency",
    "stripeAccount": {

@@ -67,6 +67,8 @@ def test_resolve_many():
     ("https://www.behance.net/OpediaDesignAgency", "OpediaDesignAgency"),
     ("https://www.behance.net/OpediaDesignAgency/appreciated", "OpediaDesignAgency"),
     ("behance.net/team_opedia", "team_opedia"),
+    ("_ui_designer", "_ui_designer"),                                  # a username the user search lists
+    ("https://www.behance.net/_ui_designer", "_ui_designer"),
 ])
 def test_resolve_username(value, expected):
     assert refs.resolve_username(value) == expected

@@ -25,7 +25,8 @@ SITE = "https://www.behance.net"
 _HOSTS = ("behance.net", "www.behance.net", "be.net", "www.be.net")
 
 ID_RE = re.compile(r"^\d{1,12}$")
-USERNAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_\-.]{0,79}$")
+# A username may start with "_": the user search lists "_ui_designer" (2026-12-07).
+USERNAME_RE = re.compile(r"^[A-Za-z0-9_][A-Za-z0-9_\-.]{0,79}$")
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9\-]{0,79}$")
 COLOR_RE = re.compile(r"^#?([0-9a-fA-F]{6})$")
 
